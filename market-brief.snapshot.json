@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-11-30T20:00:00.000Z",
-  "generatedAt": "2026-11-30T21:40:45.761Z",
-  "window": "pre-close",
+  "asOf": "2026-11-30T22:00:00.000Z",
+  "generatedAt": "2026-11-30T22:43:35.082Z",
+  "window": "after-hours",
   "marketClosed": false,
-  "nextSessionDate": "2026-11-30",
+  "nextSessionDate": "2026-12-01",
   "dataFreshness": {
     "bars": {
       "updated": "2026-11-27T19:34:41.236Z",
@@ -627,7 +627,7 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-11-30T21:40:43.315Z",
+      "asOf": "2026-11-30T22:43:32.415Z",
       "read": "Rotate toward XLE as XLC weakens.",
       "metrics": {
         "into": {
@@ -1341,7 +1341,7 @@
           "benchmarkReturn": -0.05682094871914667,
           "usdRelativeReturn": 0.13187124016738605,
           "asOf": "2026-11-30T00:00:00.000Z",
-          "computedAt": "2026-11-30T21:40:43.482Z",
+          "computedAt": "2026-11-30T22:43:32.578Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1930,7 +1930,7 @@
           "interaction": 0.001450208433302506,
           "relationship": "Joint Support",
           "asOf": "2026-11-30T00:00:00.000Z",
-          "computedAt": "2026-11-30T21:40:43.482Z",
+          "computedAt": "2026-11-30T22:43:32.578Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1954,7 +1954,7 @@
               "usdLeadership": {
                 "asOf": "2026-11-30T00:00:00.000Z",
                 "benchmarkReturn": -0.05682094871914667,
-                "computedAt": "2026-11-30T21:40:43.482Z",
+                "computedAt": "2026-11-30T22:43:32.578Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2463,7 +2463,7 @@
                 "approximateLocalReturn": 0.03931723397981601,
                 "asOf": "2026-11-30T00:00:00.000Z",
                 "benchmarkReturnOnDecompositionDates": -0.06352344227264395,
-                "computedAt": "2026-11-30T21:40:43.482Z",
+                "computedAt": "2026-11-30T22:43:32.578Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
@@ -3055,7 +3055,7 @@
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-11-30T21:40:43.482Z",
+          "computedAt": "2026-11-30T22:43:32.578Z",
           "freshUntil": null
         }
       },
@@ -3065,7 +3065,7 @@
     "real-assets-lab": {
       "id": "real-assets-lab",
       "asOf": "2026-11-30T14:30:00.000Z",
-      "read": "BNO leads real assets at 38.9/100; GLD 5, BTC 5.8, SLV 0.",
+      "read": "BNO leads real assets at 38.9/100; GLD 5, BTC 5.9, SLV 0.",
       "metrics": {
         "leader": {
           "ticker": "BNO",
@@ -3384,14 +3384,14 @@
           "BTC-USD": {
             "ticker": "BTC-USD",
             "model": "bitcoin",
-            "score": 5.8,
+            "score": 5.9,
             "trend": "Downtrend",
-            "mom21": -21.87,
-            "mom63": -29.62,
-            "mom126": -7.78,
-            "vol": 41.09,
-            "maxDrawdown": 32.14,
-            "riskPenalty": 6.47,
+            "mom21": -21.67,
+            "mom63": -29.44,
+            "mom126": -7.54,
+            "vol": 41.06,
+            "maxDrawdown": 32.11,
+            "riskPenalty": 6.46,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
@@ -3404,7 +3404,7 @@
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 74.11161581691147,
+                "score": 74.14332772614374,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
@@ -3516,7 +3516,7 @@
           "xle63": -2.142214709601953,
           "xli63": -4.4146116963041155,
           "gld63": -18.67440796819453,
-          "btc63": -29.6200090678304,
+          "btc63": -29.438862969663937,
           "dbc63": -6.166129216840199,
           "goldSilverRatio63": 26.03371216220769,
           "breadth": 25
@@ -3793,7 +3793,7 @@
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-11-30T21:40:45.443Z",
+      "asOf": "2026-11-30T22:43:34.711Z",
       "read": "The AI-capex universe is dated 2026-06-30, 154 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3872,15 +3872,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-11-30T21:40:45.460Z",
+      "asOf": "2026-11-30T22:43:34.732Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-80ab7d3f",
-        "evidenceIdentity": "fxe-v1-f6a4f148",
+        "ownerDecisionId": "fxo-v1-f69d1f97",
+        "evidenceIdentity": "fxe-v1-53f9635c",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -4003,8 +4003,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-80ab7d3f",
-            "evidenceIdentity": "fxe-v1-f6a4f148",
+            "ownerDecisionId": "fxo-v1-f69d1f97",
+            "evidenceIdentity": "fxe-v1-53f9635c",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4124,7 +4124,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-f6a4f148",
+              "evidenceIdentity": "fxe-v1-53f9635c",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4149,7 +4149,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-11-30T21:40:45.460Z",
+          "computedAt": "2026-11-30T22:43:34.732Z",
           "freshUntil": null
         }
       }
@@ -4175,7 +4175,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-11-30T21:40:45.516Z",
+      "asOf": "2026-11-30T22:43:34.816Z",
       "read": "Leadership is broad — 87.19% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4363,7 +4363,7 @@
       "id": "real-assets-lab",
       "deepLink": "real-assets-lab.html",
       "status": "fresh-headless",
-      "reason": "BNO leads real assets at 38.9/100; GLD 5, BTC 5.8, SLV 0."
+      "reason": "BNO leads real assets at 38.9/100; GLD 5, BTC 5.9, SLV 0."
     },
     {
       "id": "bond-regime-lab",

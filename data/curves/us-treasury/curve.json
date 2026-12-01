@@ -1,6 +1,6 @@
 {
   "contractVersion": "official-curve-artifact/v1",
-  "generatedAt": "2026-12-01T10:16:52.769Z",
+  "generatedAt": "2026-12-01T22:55:47.226Z",
   "freshnessPolicy": {
     "policyId": "observed-cadence/v1",
     "cadenceWindowRows": 10,
@@ -3902,8 +3902,10 @@
           "diagnostics": []
         }
       ],
-      "carriedForward": false,
-      "diagnostics": []
+      "carriedForward": true,
+      "diagnostics": [
+        "carried-forward-from-prior-artifact"
+      ]
     },
     "real": {
       "sourceId": "us-treasury-real",
@@ -7322,8 +7324,10 @@
           "diagnostics": []
         }
       ],
-      "carriedForward": false,
-      "diagnostics": []
+      "carriedForward": true,
+      "diagnostics": [
+        "carried-forward-from-prior-artifact"
+      ]
     }
   }
 }

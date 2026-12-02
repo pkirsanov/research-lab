@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-02T20:00:00.000Z",
-  "generatedAt": "2026-12-02T21:27:40.497Z",
-  "window": "pre-close",
+  "asOf": "2026-12-02T22:00:00.000Z",
+  "generatedAt": "2026-12-02T22:37:15.140Z",
+  "window": "after-hours",
   "marketClosed": false,
-  "nextSessionDate": "2026-12-02",
+  "nextSessionDate": "2026-12-03",
   "dataFreshness": {
     "bars": {
       "updated": "2026-11-27T19:34:41.236Z",
@@ -29,7 +29,7 @@
   "regime": {
     "band": "VIX 18.4",
     "score": 0,
-    "vix": 18.36,
+    "vix": 18.38,
     "fearGreed": null
   },
   "bench": {
@@ -163,28 +163,28 @@
       "pctFrom52wHigh": -50.64
     },
     "GLD": {
-      "px": 335.46,
-      "mom5": 3.08,
-      "mom21": -7.24,
-      "mom63": -16.71,
-      "mom126": -17.75,
-      "mom252": -13.93,
-      "ma50Dist": -8.28,
-      "ma200Dist": -16.42,
+      "px": 335.41,
+      "mom5": 3.06,
+      "mom21": -7.26,
+      "mom63": -16.73,
+      "mom126": -17.77,
+      "mom252": -13.94,
+      "ma50Dist": -8.29,
+      "ma200Dist": -16.43,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -32.35
+      "pctFrom52wHigh": -32.36
     },
     "XLE": {
-      "px": 63.62,
-      "mom5": 5.24,
-      "mom21": -5.4,
-      "mom63": -1.69,
-      "mom126": 9.79,
-      "mom252": 43.31,
-      "ma50Dist": -1.18,
-      "ma200Dist": 6.86,
+      "px": 63.64,
+      "mom5": 5.28,
+      "mom21": -5.37,
+      "mom63": -1.66,
+      "mom126": 9.83,
+      "mom252": 43.35,
+      "ma50Dist": -1.15,
+      "ma200Dist": 6.9,
       "maStack": "tangled",
-      "pctFrom52wHigh": -9.14
+      "pctFrom52wHigh": -9.11
     }
   },
   "sectors": {
@@ -241,17 +241,17 @@
       "ma200Dist": 8.57
     },
     "XLE": {
-      "rsMom1m": -3.64,
-      "rsMom3m": 1.5,
-      "rsMom6m": 11.34,
-      "rsRatio": 100.38,
+      "rsMom1m": -3.61,
+      "rsMom3m": 1.54,
+      "rsMom6m": 11.37,
+      "rsRatio": 100.39,
       "rsMom": 100.03,
       "quad": "L",
-      "accel": 0.4,
+      "accel": 0.41,
       "rrgState": "Leading",
       "rotation": "into",
       "maStack": "tangled",
-      "ma200Dist": 6.86
+      "ma200Dist": 6.9
     },
     "XLF": {
       "rsMom1m": 1.15,
@@ -267,9 +267,9 @@
       "ma200Dist": 6.14
     },
     "XLV": {
-      "rsMom1m": 1.31,
-      "rsMom3m": 9.86,
-      "rsMom6m": 27.12,
+      "rsMom1m": 1.35,
+      "rsMom3m": 9.9,
+      "rsMom6m": 27.17,
       "rsRatio": 101.1,
       "rsMom": 99.28,
       "quad": "W",
@@ -277,7 +277,7 @@
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "bull-stack",
-      "ma200Dist": 14.14
+      "ma200Dist": 14.19
     },
     "XLI": {
       "rsMom1m": 2.45,
@@ -627,7 +627,7 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-02T21:27:38.133Z",
+      "asOf": "2026-12-02T22:37:12.968Z",
       "read": "Rotate toward XLI as XLU weakens.",
       "metrics": {
         "into": {
@@ -1341,7 +1341,7 @@
           "benchmarkReturn": -0.04408090282944965,
           "usdRelativeReturn": 0.10071484213751847,
           "asOf": "2026-12-02T00:00:00.000Z",
-          "computedAt": "2026-12-02T21:27:38.244Z",
+          "computedAt": "2026-12-02T22:37:13.061Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1930,7 +1930,7 @@
           "interaction": 0.0010219572307549737,
           "relationship": "Joint Support",
           "asOf": "2026-12-02T00:00:00.000Z",
-          "computedAt": "2026-12-02T21:27:38.244Z",
+          "computedAt": "2026-12-02T22:37:13.061Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1954,7 +1954,7 @@
               "usdLeadership": {
                 "asOf": "2026-12-02T00:00:00.000Z",
                 "benchmarkReturn": -0.04408090282944965,
-                "computedAt": "2026-12-02T21:27:38.244Z",
+                "computedAt": "2026-12-02T22:37:13.061Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2463,7 +2463,7 @@
                 "approximateLocalReturn": 0.03761335243824493,
                 "asOf": "2026-12-02T00:00:00.000Z",
                 "benchmarkReturnOnDecompositionDates": -0.047293036646256725,
-                "computedAt": "2026-12-02T21:27:38.244Z",
+                "computedAt": "2026-12-02T22:37:13.061Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
@@ -3055,7 +3055,7 @@
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-02T21:27:38.244Z",
+          "computedAt": "2026-12-02T22:37:13.061Z",
           "freshUntil": null
         }
       },
@@ -3065,12 +3065,12 @@
     "real-assets-lab": {
       "id": "real-assets-lab",
       "asOf": "2026-12-02T14:30:00.000Z",
-      "read": "BNO leads real assets at 44.2/100; GLD 6.6, BTC 8.1, SLV 0.",
+      "read": "BNO leads real assets at 44.3/100; GLD 6.6, BTC 8.1, SLV 0.",
       "metrics": {
         "leader": {
           "ticker": "BNO",
           "model": "energy",
-          "score": 44.2,
+          "score": 44.3,
           "trend": "Mixed",
           "mom21": -5.02,
           "mom63": 12.38,
@@ -3084,7 +3084,7 @@
               "symbols": [
                 "XLE"
               ],
-              "score": 45.298499061687586,
+              "score": 45.38434707540789,
               "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
             },
             {
@@ -3104,7 +3104,7 @@
           {
             "ticker": "BNO",
             "model": "energy",
-            "score": 44.2,
+            "score": 44.3,
             "trend": "Mixed",
             "mom21": -5.02,
             "mom63": 12.38,
@@ -3118,7 +3118,7 @@
                 "symbols": [
                   "XLE"
                 ],
-                "score": 45.298499061687586,
+                "score": 45.38434707540789,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3151,7 +3151,7 @@
                 "symbols": [
                   "XLE"
                 ],
-                "score": 45.298499061687586,
+                "score": 45.38434707540789,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3314,9 +3314,9 @@
             "model": "gold",
             "score": 6.6,
             "trend": "Downtrend",
-            "mom21": -7.24,
-            "mom63": -16.71,
-            "mom126": -17.75,
+            "mom21": -7.26,
+            "mom63": -16.73,
+            "mom126": -17.77,
             "vol": 26.48,
             "maxDrawdown": 24.58,
             "riskPenalty": 8.05,
@@ -3386,10 +3386,10 @@
             "model": "bitcoin",
             "score": 8.1,
             "trend": "Downtrend",
-            "mom21": -19.73,
-            "mom63": -28.94,
-            "mom126": -7.1,
-            "vol": 40.97,
+            "mom21": -19.89,
+            "mom63": -29.09,
+            "mom126": -7.29,
+            "vol": 40.98,
             "maxDrawdown": 32.11,
             "riskPenalty": 6.46,
             "confirmations": [
@@ -3489,7 +3489,7 @@
                 "symbols": [
                   "XLE"
                 ],
-                "score": 45.298499061687586,
+                "score": 45.38434707540789,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3513,12 +3513,12 @@
           "tlt63": -1.8198748289869227,
           "tip63": -2.473075676980918,
           "qqq63": -5.962116771645154,
-          "xle63": -1.6925403377924697,
+          "xle63": -1.661635052853161,
           "xli63": -0.833855856556287,
-          "gld63": -16.713840689270853,
-          "btc63": -28.942748655830407,
+          "gld63": -16.726251383227908,
+          "btc63": -29.08771971818699,
           "dbc63": -5.418100612908228,
-          "goldSilverRatio63": 22.22890447373547,
+          "goldSilverRatio63": 22.21069081688436,
           "breadth": 25
         }
       },
@@ -3793,7 +3793,7 @@
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-02T21:27:40.189Z",
+      "asOf": "2026-12-02T22:37:14.862Z",
       "read": "The AI-capex universe is dated 2026-06-30, 156 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3872,15 +3872,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-02T21:27:40.211Z",
+      "asOf": "2026-12-02T22:37:14.877Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-e0e9c2c5",
-        "evidenceIdentity": "fxe-v1-eb6dbff2",
+        "ownerDecisionId": "fxo-v1-a1eabc59",
+        "evidenceIdentity": "fxe-v1-7bb90e29",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -4003,8 +4003,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-e0e9c2c5",
-            "evidenceIdentity": "fxe-v1-eb6dbff2",
+            "ownerDecisionId": "fxo-v1-a1eabc59",
+            "evidenceIdentity": "fxe-v1-7bb90e29",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4124,7 +4124,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-eb6dbff2",
+              "evidenceIdentity": "fxe-v1-7bb90e29",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4149,7 +4149,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-02T21:27:40.211Z",
+          "computedAt": "2026-12-02T22:37:14.877Z",
           "freshUntil": null
         }
       }
@@ -4175,7 +4175,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-02T21:27:40.278Z",
+      "asOf": "2026-12-02T22:37:14.935Z",
       "read": "Leadership is broad — 87.19% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4363,7 +4363,7 @@
       "id": "real-assets-lab",
       "deepLink": "real-assets-lab.html",
       "status": "fresh-headless",
-      "reason": "BNO leads real assets at 44.2/100; GLD 6.6, BTC 8.1, SLV 0."
+      "reason": "BNO leads real assets at 44.3/100; GLD 6.6, BTC 8.1, SLV 0."
     },
     {
       "id": "bond-regime-lab",
@@ -4549,9 +4549,9 @@
     },
     "GLD": {
       "asOf": "2026-12-02",
-      "px": 335.46,
+      "px": 335.41,
       "maStack": "bear-stack",
-      "ma200Dist": -16.42,
+      "ma200Dist": -16.43,
       "rrgState": "Lagging",
       "levels": {
         "high52w": 495.9,
@@ -4689,9 +4689,9 @@
     },
     "XLE": {
       "asOf": "2026-12-02",
-      "px": 63.62,
+      "px": 63.64,
       "maStack": "tangled",
-      "ma200Dist": 6.86,
+      "ma200Dist": 6.9,
       "rrgState": "Leading",
       "levels": {
         "high52w": 70.02,

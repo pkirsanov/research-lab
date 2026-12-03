@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-03T16:00:00.000Z",
-  "generatedAt": "2026-12-03T16:10:50.458Z",
+  "generatedAt": "2026-12-03T17:57:04.401Z",
   "window": "morning",
   "marketClosed": false,
   "nextSessionDate": "2026-12-03",
@@ -27,309 +27,309 @@
     }
   },
   "regime": {
-    "band": "VIX 19.2",
+    "band": "VIX 18.3",
     "score": 0,
-    "vix": 19.19,
+    "vix": 18.27,
     "fearGreed": null
   },
   "bench": {
-    "px": 738.88,
-    "mom126": -1.91,
-    "mom252": 9.58,
-    "ma50Dist": -2.09,
-    "ma200Dist": 0.92,
+    "px": 740.25,
+    "mom126": -1.73,
+    "mom252": 9.79,
+    "ma50Dist": -1.91,
+    "ma200Dist": 1.1,
     "maStack": "tangled",
-    "pctFrom52wHigh": -5.16
+    "pctFrom52wHigh": -4.99
   },
   "names": {
     "MSFT": {
-      "px": 467.26,
-      "mom5": -4.63,
-      "mom21": -10.14,
-      "mom63": -8.22,
-      "mom126": 9.58,
-      "mom252": -3.85,
-      "ma50Dist": -9.6,
-      "ma200Dist": 4.93,
+      "px": 468.72,
+      "mom5": -4.33,
+      "mom21": -9.86,
+      "mom63": -7.94,
+      "mom126": 9.92,
+      "mom252": -3.55,
+      "ma50Dist": -9.32,
+      "ma200Dist": 5.26,
       "maStack": "tangled",
-      "pctFrom52wHigh": -15.77
+      "pctFrom52wHigh": -15.5
     },
     "QQQ": {
-      "px": 673.73,
-      "mom5": 6.28,
-      "mom21": -1.69,
-      "mom63": -6.02,
-      "mom126": -8.84,
-      "mom252": 8.83,
-      "ma50Dist": -3.76,
-      "ma200Dist": -1.51,
+      "px": 674.67,
+      "mom5": 6.43,
+      "mom21": -1.55,
+      "mom63": -5.89,
+      "mom126": -8.71,
+      "mom252": 8.98,
+      "ma50Dist": -3.63,
+      "ma200Dist": -1.38,
       "maStack": "tangled",
-      "pctFrom52wHigh": -11.31
+      "pctFrom52wHigh": -11.19
     },
     "SPMO": {
-      "px": 131.04,
-      "mom5": 8.73,
-      "mom21": -1.59,
-      "mom63": -10.96,
-      "mom126": -13.99,
-      "mom252": 10.9,
-      "ma50Dist": -5.04,
-      "ma200Dist": -5.51,
+      "px": 131.29,
+      "mom5": 8.94,
+      "mom21": -1.4,
+      "mom63": -10.79,
+      "mom126": -13.82,
+      "mom252": 11.11,
+      "ma50Dist": -4.87,
+      "ma200Dist": -5.33,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -18.81
+      "pctFrom52wHigh": -18.65
     },
     "FMTM": {
-      "px": 38.48,
-      "mom5": 5.19,
-      "mom21": 0.58,
-      "mom63": -2.34,
-      "mom126": -8.88,
-      "mom252": 20.72,
-      "ma50Dist": -0.16,
-      "ma200Dist": -0.51,
+      "px": 38.56,
+      "mom5": 5.41,
+      "mom21": 0.78,
+      "mom63": -2.13,
+      "mom126": -8.69,
+      "mom252": 20.97,
+      "ma50Dist": 0.04,
+      "ma200Dist": -0.3,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -11.82
+      "pctFrom52wHigh": -11.64
     },
     "XLK": {
-      "px": 167.44,
-      "mom5": 7.48,
-      "mom21": -5.14,
-      "mom63": -9.86,
-      "mom126": -13.12,
-      "mom252": 16.35,
-      "ma50Dist": -6.97,
-      "ma200Dist": -2.58,
+      "px": 168.09,
+      "mom5": 7.89,
+      "mom21": -4.77,
+      "mom63": -9.51,
+      "mom126": -12.78,
+      "mom252": 16.8,
+      "ma50Dist": -6.62,
+      "ma200Dist": -2.21,
       "maStack": "tangled",
-      "pctFrom52wHigh": -17.11
+      "pctFrom52wHigh": -16.79
     },
     "VGT": {
-      "px": 109.29,
-      "mom5": 6.56,
-      "mom21": -5.2,
-      "mom63": -9.49,
-      "mom126": -10.81,
-      "mom252": 15.59,
-      "ma50Dist": -6.49,
-      "ma200Dist": -1.52,
+      "px": 109.64,
+      "mom5": 6.91,
+      "mom21": -4.89,
+      "mom63": -9.19,
+      "mom126": -10.52,
+      "mom252": 15.97,
+      "ma50Dist": -6.19,
+      "ma200Dist": -1.19,
       "maStack": "tangled",
-      "pctFrom52wHigh": -15.81
+      "pctFrom52wHigh": -15.53
     },
     "SOXX": {
-      "px": 147.81,
-      "mom5": 15.49,
-      "mom21": -4.64,
-      "mom63": -11.64,
-      "mom126": -26.35,
-      "mom252": 46.89,
-      "ma50Dist": -8.67,
-      "ma200Dist": -8.57,
+      "px": 147.71,
+      "mom5": 15.42,
+      "mom21": -4.7,
+      "mom63": -11.7,
+      "mom126": -26.4,
+      "mom252": 46.8,
+      "ma50Dist": -8.73,
+      "ma200Dist": -8.63,
       "maStack": "tangled",
-      "pctFrom52wHigh": -32.26
+      "pctFrom52wHigh": -32.3
     },
     "SPCX": {
-      "px": 140.58,
-      "mom5": 10.31,
-      "mom21": -0.52,
-      "mom63": -6.12,
+      "px": 139.05,
+      "mom5": 9.11,
+      "mom21": -1.6,
+      "mom63": -7.14,
       "mom126": null,
       "mom252": null,
-      "ma50Dist": -3.14,
+      "ma50Dist": -4.17,
       "ma200Dist": null,
       "maStack": "n/a",
-      "pctFrom52wHigh": -33.5
+      "pctFrom52wHigh": -34.22
     },
     "FBTC": {
-      "px": 47.37,
-      "mom5": -9.51,
-      "mom21": -30.01,
-      "mom63": -33.48,
-      "mom126": -14.29,
-      "mom252": -40.3,
-      "ma50Dist": -27.63,
-      "ma200Dist": -24.18,
+      "px": 46,
+      "mom5": -12.13,
+      "mom21": -32.03,
+      "mom63": -35.4,
+      "mom126": -16.77,
+      "mom252": -42.03,
+      "ma50Dist": -29.69,
+      "ma200Dist": -26.36,
       "maStack": "tangled",
-      "pctFrom52wHigh": -44.35
+      "pctFrom52wHigh": -45.96
     },
     "FETH": {
-      "px": 16.09,
-      "mom5": -4.4,
-      "mom21": -29.37,
-      "mom63": -35.92,
-      "mom126": -9.04,
-      "mom252": -45.92,
-      "ma50Dist": -27.51,
-      "ma200Dist": -23.84,
+      "px": 15.96,
+      "mom5": -5.17,
+      "mom21": -29.94,
+      "mom63": -36.44,
+      "mom126": -9.78,
+      "mom252": -46.35,
+      "ma50Dist": -28.08,
+      "ma200Dist": -24.45,
       "maStack": "tangled",
-      "pctFrom52wHigh": -52.35
+      "pctFrom52wHigh": -52.74
     },
     "GLD": {
-      "px": 344.69,
-      "mom5": 5.26,
-      "mom21": -4.06,
-      "mom63": -15.97,
-      "mom126": -16.19,
-      "mom252": -10.99,
-      "ma50Dist": -5.51,
-      "ma200Dist": -14,
+      "px": 343.36,
+      "mom5": 4.86,
+      "mom21": -4.42,
+      "mom63": -16.3,
+      "mom126": -16.51,
+      "mom252": -11.33,
+      "ma50Dist": -5.86,
+      "ma200Dist": -14.32,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -30.49
+      "pctFrom52wHigh": -30.76
     },
     "XLE": {
-      "px": 63.12,
-      "mom5": 3.65,
-      "mom21": -5.34,
-      "mom63": -1.74,
-      "mom126": 8.86,
-      "mom252": 44.04,
-      "ma50Dist": -1.98,
-      "ma200Dist": 5.94,
+      "px": 63.25,
+      "mom5": 3.86,
+      "mom21": -5.14,
+      "mom63": -1.54,
+      "mom126": 9.08,
+      "mom252": 44.34,
+      "ma50Dist": -1.79,
+      "ma200Dist": 6.16,
       "maStack": "tangled",
-      "pctFrom52wHigh": -9.85
+      "pctFrom52wHigh": -9.67
     }
   },
   "sectors": {
     "XLK": {
-      "rsMom1m": -3.09,
-      "rsMom3m": -5.66,
-      "rsMom6m": -11.2,
-      "rsRatio": 98.99,
-      "rsMom": 100.63,
+      "rsMom1m": -2.9,
+      "rsMom3m": -5.49,
+      "rsMom6m": -11.05,
+      "rsRatio": 99.02,
+      "rsMom": 100.65,
       "quad": "I",
-      "accel": 0.14,
+      "accel": 0.16,
       "rrgState": "Improving ↑",
       "rotation": "into",
       "maStack": "tangled",
-      "ma200Dist": -2.58
+      "ma200Dist": -2.21
     },
     "XLC": {
-      "rsMom1m": 9.36,
-      "rsMom3m": 0.52,
-      "rsMom6m": -1.29,
-      "rsRatio": 100.81,
-      "rsMom": 100.23,
+      "rsMom1m": 9.06,
+      "rsMom3m": 0.23,
+      "rsMom6m": -1.58,
+      "rsRatio": 100.71,
+      "rsMom": 100.18,
       "quad": "L",
-      "accel": -0.67,
+      "accel": -0.72,
       "rrgState": "Peaking ⚠",
       "rotation": "out",
       "maStack": "bear-stack",
-      "ma200Dist": -2.16
+      "ma200Dist": -2.27
     },
     "XLY": {
-      "rsMom1m": 4.83,
-      "rsMom3m": 7.97,
-      "rsMom6m": 5.18,
-      "rsRatio": 101.47,
-      "rsMom": 98.89,
+      "rsMom1m": 5.03,
+      "rsMom3m": 8.18,
+      "rsMom6m": 5.39,
+      "rsRatio": 101.51,
+      "rsMom": 98.92,
       "quad": "W",
-      "accel": -0.46,
+      "accel": -0.43,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "bull-stack",
-      "ma200Dist": 4.74
+      "ma200Dist": 5.13
     },
     "XLP": {
-      "rsMom1m": 4.55,
-      "rsMom3m": 11.84,
-      "rsMom6m": 14.55,
-      "rsRatio": 101.12,
+      "rsMom1m": 4.51,
+      "rsMom3m": 11.81,
+      "rsMom6m": 14.53,
+      "rsRatio": 101.11,
       "rsMom": 99.04,
       "quad": "W",
       "accel": -0.3,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "bull-stack",
-      "ma200Dist": 7.95
+      "ma200Dist": 8.1
     },
     "XLE": {
-      "rsMom1m": -3.29,
-      "rsMom3m": 2.46,
-      "rsMom6m": 10.77,
-      "rsRatio": 100.14,
+      "rsMom1m": -3.27,
+      "rsMom3m": 2.48,
+      "rsMom6m": 10.81,
+      "rsRatio": 100.15,
       "rsMom": 100.55,
       "quad": "L",
-      "accel": 0.35,
+      "accel": 0.36,
       "rrgState": "Leading",
       "rotation": "into",
       "maStack": "tangled",
-      "ma200Dist": 5.94
+      "ma200Dist": 6.16
     },
     "XLF": {
-      "rsMom1m": 0.7,
-      "rsMom3m": 0.88,
-      "rsMom6m": 10.77,
-      "rsRatio": 100.72,
-      "rsMom": 99.58,
+      "rsMom1m": 0.6,
+      "rsMom3m": 0.78,
+      "rsMom6m": 10.68,
+      "rsRatio": 100.7,
+      "rsMom": 99.56,
       "quad": "W",
-      "accel": -0.01,
+      "accel": -0.02,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "bull-stack",
-      "ma200Dist": 4.62
+      "ma200Dist": 4.71
     },
     "XLV": {
-      "rsMom1m": 0.68,
-      "rsMom3m": 9.35,
-      "rsMom6m": 22.23,
-      "rsRatio": 100.85,
-      "rsMom": 99.45,
+      "rsMom1m": 0.48,
+      "rsMom3m": 9.16,
+      "rsMom6m": 22.04,
+      "rsRatio": 100.82,
+      "rsMom": 99.43,
       "quad": "W",
-      "accel": 0.61,
+      "accel": 0.59,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "bull-stack",
-      "ma200Dist": 12.64
+      "ma200Dist": 12.62
     },
     "XLI": {
-      "rsMom1m": 2.78,
-      "rsMom3m": 3.32,
-      "rsMom6m": 0.38,
-      "rsRatio": 102.83,
-      "rsMom": 102.51,
+      "rsMom1m": 2.8,
+      "rsMom3m": 3.34,
+      "rsMom6m": 0.39,
+      "rsRatio": 102.84,
+      "rsMom": 102.52,
       "quad": "L",
-      "accel": 1.36,
+      "accel": 1.37,
       "rrgState": "Leading",
       "rotation": "into",
       "maStack": "bear-stack",
-      "ma200Dist": 0.07
+      "ma200Dist": 0.27
     },
     "XLB": {
-      "rsMom1m": 1.01,
-      "rsMom3m": 3.56,
-      "rsMom6m": 3.58,
-      "rsRatio": 101.22,
-      "rsMom": 100.21,
+      "rsMom1m": 0.92,
+      "rsMom3m": 3.47,
+      "rsMom6m": 3.48,
+      "rsRatio": 101.2,
+      "rsMom": 100.19,
       "quad": "L",
-      "accel": 0.94,
+      "accel": 0.92,
       "rrgState": "Leading",
       "rotation": "into",
       "maStack": "bull-stack",
-      "ma200Dist": 2.25
+      "ma200Dist": 2.34
     },
     "XLRE": {
-      "rsMom1m": 2,
-      "rsMom3m": 3.67,
-      "rsMom6m": 1.92,
-      "rsRatio": 100.98,
-      "rsMom": 98.98,
+      "rsMom1m": 1.95,
+      "rsMom3m": 3.62,
+      "rsMom6m": 1.86,
+      "rsRatio": 100.97,
+      "rsMom": 98.97,
       "quad": "W",
-      "accel": -0.64,
+      "accel": -0.66,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 1.25
+      "ma200Dist": 1.37
     },
     "XLU": {
-      "rsMom1m": 4.55,
-      "rsMom3m": 8.39,
-      "rsMom6m": 4.59,
-      "rsRatio": 101.47,
-      "rsMom": 98.67,
+      "rsMom1m": 4.36,
+      "rsMom3m": 8.2,
+      "rsMom6m": 4.4,
+      "rsRatio": 101.43,
+      "rsMom": 98.62,
       "quad": "W",
-      "accel": -1.72,
+      "accel": -1.77,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 1.39
+      "ma200Dist": 1.38
     }
   },
   "groups": [
@@ -340,18 +340,18 @@
       "deepLink": "sector-research-lab.html",
       "read": {
         "etf": "MAGS",
-        "px": 67.29,
-        "rsMom1m": -0.06,
-        "rsMom3m": -0.26,
-        "rsMom6m": -0.74,
-        "rsRatio": 99.07,
-        "rsMom": 99.52,
+        "px": 67.39,
+        "rsMom1m": -0.1,
+        "rsMom3m": -0.3,
+        "rsMom6m": -0.78,
+        "rsRatio": 99.05,
+        "rsMom": 99.49,
         "quad": "A",
-        "accel": -0.15,
+        "accel": -0.18,
         "rrgState": "Lagging",
         "rotation": "neutral",
         "maStack": "tangled",
-        "ma200Dist": 0.89
+        "ma200Dist": 1.04
       },
       "breadth": {
         "n": 7,
@@ -363,88 +363,88 @@
       },
       "members": {
         "AAPL": {
-          "px": 345.43,
-          "mom5": -2.85,
-          "mom21": 4.16,
-          "mom63": 5.33,
-          "mom126": 11.17,
-          "mom252": 21.12,
-          "ma50Dist": 0.33,
-          "ma200Dist": 12.82,
+          "px": 345.75,
+          "mom5": -2.76,
+          "mom21": 4.25,
+          "mom63": 5.42,
+          "mom126": 11.27,
+          "mom252": 21.23,
+          "ma50Dist": 0.42,
+          "ma200Dist": 12.93,
           "maStack": "bull-stack",
-          "pctFrom52wHigh": -3.66
+          "pctFrom52wHigh": -3.57
         },
         "MSFT": {
-          "px": 467.26,
-          "mom5": -4.63,
-          "mom21": -10.14,
-          "mom63": -8.22,
-          "mom126": 9.58,
-          "mom252": -3.85,
-          "ma50Dist": -9.6,
-          "ma200Dist": 4.93,
+          "px": 468.72,
+          "mom5": -4.33,
+          "mom21": -9.86,
+          "mom63": -7.94,
+          "mom126": 9.92,
+          "mom252": -3.55,
+          "ma50Dist": -9.32,
+          "ma200Dist": 5.26,
           "maStack": "tangled",
-          "pctFrom52wHigh": -15.77
+          "pctFrom52wHigh": -15.5
         },
         "NVDA": {
-          "px": 151.1,
-          "mom5": 1.37,
-          "mom21": -26.78,
-          "mom63": -33.68,
-          "mom126": -30.71,
-          "mom252": -16.4,
-          "ma50Dist": -22.96,
-          "ma200Dist": -25,
+          "px": 152.06,
+          "mom5": 2.01,
+          "mom21": -26.31,
+          "mom63": -33.26,
+          "mom126": -30.27,
+          "mom252": -15.87,
+          "ma50Dist": -22.48,
+          "ma200Dist": -24.52,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -36.74
+          "pctFrom52wHigh": -36.34
         },
         "AMZN": {
-          "px": 259.55,
-          "mom5": 6.19,
-          "mom21": 3.53,
-          "mom63": 0.25,
-          "mom126": 2.27,
-          "mom252": 10.72,
-          "ma50Dist": 1.5,
-          "ma200Dist": 4.98,
+          "px": 260.9,
+          "mom5": 6.74,
+          "mom21": 4.07,
+          "mom63": 0.77,
+          "mom126": 2.8,
+          "mom252": 11.3,
+          "ma50Dist": 2.02,
+          "ma200Dist": 5.53,
           "maStack": "bull-stack",
-          "pctFrom52wHigh": -8.62
+          "pctFrom52wHigh": -8.14
         },
         "GOOGL": {
-          "px": 291.73,
-          "mom5": 6.82,
-          "mom21": 4.18,
-          "mom63": -14.76,
-          "mom126": -21.52,
-          "mom252": -7.38,
-          "ma50Dist": -6.64,
-          "ma200Dist": -13.09,
+          "px": 291.22,
+          "mom5": 6.63,
+          "mom21": 4,
+          "mom63": -14.91,
+          "mom126": -21.66,
+          "mom252": -7.55,
+          "ma50Dist": -6.8,
+          "ma200Dist": -13.25,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -27.45
+          "pctFrom52wHigh": -27.58
         },
         "META": {
-          "px": 635.83,
-          "mom5": 4.25,
-          "mom21": 2.38,
-          "mom63": 4.2,
-          "mom126": 1.49,
-          "mom252": -1.41,
-          "ma50Dist": -4.37,
-          "ma200Dist": 1.46,
+          "px": 631.39,
+          "mom5": 3.53,
+          "mom21": 1.67,
+          "mom63": 3.47,
+          "mom126": 0.78,
+          "mom252": -2.1,
+          "ma50Dist": -5.02,
+          "ma200Dist": 0.76,
           "maStack": "tangled",
-          "pctFrom52wHigh": -18.23
+          "pctFrom52wHigh": -18.8
         },
         "TSLA": {
-          "px": 426.58,
-          "mom5": 12.22,
-          "mom21": 7.05,
-          "mom63": 13.34,
-          "mom126": 1.94,
-          "mom252": -0.62,
-          "ma50Dist": 11.77,
-          "ma200Dist": 11.91,
+          "px": 427.99,
+          "mom5": 12.59,
+          "mom21": 7.4,
+          "mom63": 13.72,
+          "mom126": 2.28,
+          "mom252": -0.29,
+          "ma50Dist": 12.13,
+          "ma200Dist": 12.28,
           "maStack": "bull-stack",
-          "pctFrom52wHigh": -12.92
+          "pctFrom52wHigh": -12.63
         }
       }
     },
@@ -455,171 +455,171 @@
       "deepLink": "sector-research-lab.html",
       "read": {
         "etf": "SOXX",
-        "px": 147.81,
-        "rsMom1m": -2.59,
-        "rsMom3m": -7.45,
-        "rsMom6m": -24.43,
-        "rsRatio": 99.23,
-        "rsMom": 100.6,
+        "px": 147.71,
+        "rsMom1m": -2.83,
+        "rsMom3m": -7.68,
+        "rsMom6m": -24.67,
+        "rsRatio": 99.21,
+        "rsMom": 100.59,
         "quad": "I",
-        "accel": -0.21,
+        "accel": -0.23,
         "rrgState": "Improving ↑",
         "rotation": "into",
         "maStack": "tangled",
-        "ma200Dist": -8.57
+        "ma200Dist": -8.63
       },
       "breadth": {
         "n": 12,
         "bullStacked": 1,
         "above50": 2,
         "above200": 2,
-        "upMom": 4,
+        "upMom": 3,
         "label": "1/12 bull-stacked"
       },
       "members": {
         "NVDA": {
-          "px": 151.1,
-          "mom5": 1.37,
-          "mom21": -26.78,
-          "mom63": -33.68,
-          "mom126": -30.71,
-          "mom252": -16.4,
-          "ma50Dist": -22.96,
-          "ma200Dist": -25,
+          "px": 152.06,
+          "mom5": 2.01,
+          "mom21": -26.31,
+          "mom63": -33.26,
+          "mom126": -30.27,
+          "mom252": -15.87,
+          "ma50Dist": -22.48,
+          "ma200Dist": -24.52,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -36.74
+          "pctFrom52wHigh": -36.34
         },
         "AVGO": {
-          "px": 343.89,
-          "mom5": 14.3,
-          "mom21": 3.54,
-          "mom63": -3.54,
-          "mom126": -17.63,
-          "mom252": -9.2,
-          "ma50Dist": 1.72,
-          "ma200Dist": -6.16,
+          "px": 345.13,
+          "mom5": 14.71,
+          "mom21": 3.91,
+          "mom63": -3.19,
+          "mom126": -17.33,
+          "mom252": -8.88,
+          "ma50Dist": 2.08,
+          "ma200Dist": -5.83,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -28.35
+          "pctFrom52wHigh": -28.09
         },
         "AMD": {
-          "px": 488.92,
-          "mom5": 20.41,
-          "mom21": 1.04,
-          "mom63": 7.18,
-          "mom126": -6.55,
-          "mom252": 127.15,
-          "ma50Dist": -8.52,
-          "ma200Dist": 11.34,
+          "px": 490.79,
+          "mom5": 20.88,
+          "mom21": 1.42,
+          "mom63": 7.59,
+          "mom126": -6.19,
+          "mom252": 128.02,
+          "ma50Dist": -8.17,
+          "ma200Dist": 11.76,
           "maStack": "tangled",
-          "pctFrom52wHigh": -24.71
+          "pctFrom52wHigh": -24.43
         },
         "TSM": {
-          "px": 379.84,
-          "mom5": 10.95,
-          "mom21": -6.17,
-          "mom63": -8.67,
-          "mom126": -14.2,
-          "mom252": 31.42,
-          "ma50Dist": -7.59,
-          "ma200Dist": -5.6,
+          "px": 377.76,
+          "mom5": 10.35,
+          "mom21": -6.68,
+          "mom63": -9.17,
+          "mom126": -14.67,
+          "mom252": 30.7,
+          "ma50Dist": -8.09,
+          "ma200Dist": -6.11,
           "maStack": "tangled",
-          "pctFrom52wHigh": -21.81
+          "pctFrom52wHigh": -22.24
         },
         "QCOM": {
-          "px": 168.37,
-          "mom5": -0.17,
-          "mom21": 2.39,
-          "mom63": -0.12,
-          "mom126": -30.21,
-          "mom252": 0.69,
-          "ma50Dist": -3.36,
-          "ma200Dist": -1.44,
+          "px": 167.18,
+          "mom5": -0.88,
+          "mom21": 1.67,
+          "mom63": -0.82,
+          "mom126": -30.7,
+          "mom252": -0.02,
+          "ma50Dist": -4.03,
+          "ma200Dist": -2.13,
           "maStack": "tangled",
-          "pctFrom52wHigh": -32.31
+          "pctFrom52wHigh": -32.79
         },
         "TXN": {
-          "px": 295.7,
-          "mom5": 9.44,
-          "mom21": -5.37,
-          "mom63": 17.06,
-          "mom126": -2.2,
-          "mom252": 72.4,
-          "ma50Dist": 2.55,
-          "ma200Dist": 10.92,
+          "px": 295.28,
+          "mom5": 9.29,
+          "mom21": -5.51,
+          "mom63": 16.9,
+          "mom126": -2.33,
+          "mom252": 72.15,
+          "ma50Dist": 2.41,
+          "ma200Dist": 10.76,
           "maStack": "bull-stack",
-          "pctFrom52wHigh": -10.12
+          "pctFrom52wHigh": -10.24
         },
         "AMAT": {
-          "px": 348.45,
-          "mom5": 11.98,
-          "mom21": -8.63,
-          "mom63": -19.94,
-          "mom126": -30.37,
-          "mom252": 31.99,
-          "ma50Dist": -14.52,
-          "ma200Dist": -21.82,
+          "px": 348.01,
+          "mom5": 11.84,
+          "mom21": -8.74,
+          "mom63": -20.04,
+          "mom126": -30.46,
+          "mom252": 31.83,
+          "ma50Dist": -14.63,
+          "ma200Dist": -21.91,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -51.68
+          "pctFrom52wHigh": -51.74
         },
         "LRCX": {
-          "px": 213.1,
-          "mom5": 15.37,
-          "mom21": -7.49,
-          "mom63": -26.99,
-          "mom126": -36.44,
-          "mom252": 35.55,
-          "ma50Dist": -15.79,
-          "ma200Dist": -24.24,
+          "px": 212.53,
+          "mom5": 15.06,
+          "mom21": -7.74,
+          "mom63": -27.19,
+          "mom126": -36.61,
+          "mom252": 35.19,
+          "ma50Dist": -16.01,
+          "ma200Dist": -24.44,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -50.69
+          "pctFrom52wHigh": -50.82
         },
         "KLAC": {
-          "px": 156.07,
-          "mom5": 16.3,
-          "mom21": 0.07,
-          "mom63": -9.62,
-          "mom126": -26.57,
-          "mom252": 31.85,
-          "ma50Dist": -4.51,
-          "ma200Dist": -13.95,
+          "px": 155.12,
+          "mom5": 15.59,
+          "mom21": -0.54,
+          "mom63": -10.17,
+          "mom126": -27.02,
+          "mom252": 31.05,
+          "ma50Dist": -5.08,
+          "ma200Dist": -14.47,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -48.13
+          "pctFrom52wHigh": -48.45
         },
         "MU": {
-          "px": 769.7,
-          "mom5": 28.02,
-          "mom21": -9.99,
-          "mom63": -19.66,
-          "mom126": -22.7,
-          "mom252": 221.76,
-          "ma50Dist": -10.76,
-          "ma200Dist": -1.8,
+          "px": 769.14,
+          "mom5": 27.92,
+          "mom21": -10.05,
+          "mom63": -19.71,
+          "mom126": -22.75,
+          "mom252": 221.52,
+          "ma50Dist": -10.82,
+          "ma200Dist": -1.87,
           "maStack": "tangled",
-          "pctFrom52wHigh": -36.56
+          "pctFrom52wHigh": -36.6
         },
         "MRVL": {
-          "px": 164.47,
-          "mom5": 25.62,
-          "mom21": -4.36,
-          "mom63": -21.22,
-          "mom126": -48,
-          "mom252": 77.36,
-          "ma50Dist": -19.71,
-          "ma200Dist": -13.96,
+          "px": 163.49,
+          "mom5": 24.87,
+          "mom21": -4.93,
+          "mom63": -21.69,
+          "mom126": -48.31,
+          "mom252": 76.3,
+          "ma50Dist": -20.18,
+          "ma200Dist": -14.47,
           "maStack": "tangled",
-          "pctFrom52wHigh": -48
+          "pctFrom52wHigh": -48.31
         },
         "ADI": {
-          "px": 363,
-          "mom5": 8.97,
-          "mom21": -13.53,
-          "mom63": 1.82,
-          "mom126": -15.08,
-          "mom252": 34.64,
-          "ma50Dist": -7.43,
-          "ma200Dist": -3.89,
+          "px": 363.76,
+          "mom5": 9.2,
+          "mom21": -13.35,
+          "mom63": 2.04,
+          "mom126": -14.9,
+          "mom252": 34.92,
+          "ma50Dist": -7.24,
+          "ma200Dist": -3.69,
           "maStack": "tangled",
-          "pctFrom52wHigh": -18.27
+          "pctFrom52wHigh": -18.1
         }
       }
     }
@@ -627,50 +627,50 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-03T16:10:48.080Z",
+      "asOf": "2026-12-03T17:57:01.999Z",
       "read": "Rotate toward XLI as XLU weakens.",
       "metrics": {
         "into": {
           "ticker": "XLI",
-          "rsMom1m": 2.78,
-          "rsMom3m": 3.32,
-          "rsMom6m": 0.38,
-          "rsRatio": 102.83,
-          "rsMom": 102.51,
+          "rsMom1m": 2.8,
+          "rsMom3m": 3.34,
+          "rsMom6m": 0.39,
+          "rsRatio": 102.84,
+          "rsMom": 102.52,
           "quad": "L",
-          "accel": 1.36,
+          "accel": 1.37,
           "rrgState": "Leading",
           "rotation": "into",
           "maStack": "bear-stack",
-          "ma200Dist": 0.07
+          "ma200Dist": 0.27
         },
         "out": {
           "ticker": "XLU",
-          "rsMom1m": 4.55,
-          "rsMom3m": 8.39,
-          "rsMom6m": 4.59,
-          "rsRatio": 101.47,
-          "rsMom": 98.67,
+          "rsMom1m": 4.36,
+          "rsMom3m": 8.2,
+          "rsMom6m": 4.4,
+          "rsRatio": 101.43,
+          "rsMom": 98.62,
           "quad": "W",
-          "accel": -1.72,
+          "accel": -1.77,
           "rrgState": "Weakening ↓",
           "rotation": "out",
           "maStack": "tangled",
-          "ma200Dist": 1.39
+          "ma200Dist": 1.38
         },
         "leader": {
           "ticker": "XLP",
-          "rsMom1m": 4.55,
-          "rsMom3m": 11.84,
-          "rsMom6m": 14.55,
-          "rsRatio": 101.12,
+          "rsMom1m": 4.51,
+          "rsMom3m": 11.81,
+          "rsMom6m": 14.53,
+          "rsRatio": 101.11,
           "rsMom": 99.04,
           "quad": "W",
           "accel": -0.3,
           "rrgState": "Weakening ↓",
           "rotation": "out",
           "maStack": "bull-stack",
-          "ma200Dist": 7.95
+          "ma200Dist": 8.1
         },
         "count": 11,
         "benchmark": "SPY"
@@ -681,58 +681,58 @@
     "etf-momentum-lab": {
       "id": "etf-momentum-lab",
       "asOf": "2026-12-03T14:30:00.000Z",
-      "read": "JMOM leads the default 6M balanced ETF ranking at -4.77% momentum; 13 funds scored.",
+      "read": "JMOM leads the default 6M balanced ETF ranking at -4.69% momentum; 13 funds scored.",
       "metrics": {
         "leader": "JMOM",
-        "signal": -4.77,
+        "signal": -4.69,
         "ranked": [
           {
             "ticker": "JMOM",
-            "signal": -4.77,
-            "score": 0.0657,
-            "annVol": 20.82,
-            "sharpeGeometric": 0.573,
-            "sharpeArithmetic": 0.623,
+            "signal": -4.69,
+            "score": 0.0666,
+            "annVol": 20.83,
+            "sharpeGeometric": 0.578,
+            "sharpeArithmetic": 0.627,
             "volatilityDrag": 2.17,
             "asOf": "2026-12-03T14:30:00.000Z"
           },
           {
-            "ticker": "XSMO",
-            "signal": -10.72,
-            "score": -0.013,
-            "annVol": 21,
-            "sharpeGeometric": 0.212,
-            "sharpeArithmetic": 0.301,
-            "volatilityDrag": 2.2,
-            "asOf": "2026-12-03T14:30:00.000Z"
-          },
-          {
             "ticker": "QQQ",
-            "signal": -8.84,
-            "score": -0.0143,
-            "annVol": 23.52,
-            "sharpeGeometric": 0.181,
-            "sharpeArithmetic": 0.286,
+            "signal": -8.71,
+            "score": -0.0128,
+            "annVol": 23.53,
+            "sharpeGeometric": 0.188,
+            "sharpeArithmetic": 0.292,
             "volatilityDrag": 2.77,
             "asOf": "2026-12-03T14:30:00.000Z"
           },
           {
+            "ticker": "XSMO",
+            "signal": -10.79,
+            "score": -0.0139,
+            "annVol": 21,
+            "sharpeGeometric": 0.208,
+            "sharpeArithmetic": 0.297,
+            "volatilityDrag": 2.2,
+            "asOf": "2026-12-03T14:30:00.000Z"
+          },
+          {
             "ticker": "VFMO",
-            "signal": -10.28,
-            "score": -0.0213,
-            "annVol": 25.23,
-            "sharpeGeometric": 0.29,
-            "sharpeArithmetic": 0.393,
+            "signal": -10.08,
+            "score": -0.019,
+            "annVol": 25.24,
+            "sharpeGeometric": 0.3,
+            "sharpeArithmetic": 0.402,
             "volatilityDrag": 3.19,
             "asOf": "2026-12-03T14:30:00.000Z"
           },
           {
             "ticker": "PDP",
-            "signal": -9.3,
-            "score": -0.0229,
-            "annVol": 27.46,
-            "sharpeGeometric": 0.307,
-            "sharpeArithmetic": 0.419,
+            "signal": -9.27,
+            "score": -0.0225,
+            "annVol": 27.47,
+            "sharpeGeometric": 0.309,
+            "sharpeArithmetic": 0.42,
             "volatilityDrag": 3.78,
             "asOf": "2026-12-03T14:30:00.000Z"
           }
@@ -747,18 +747,18 @@
     "global-rotation-lab": {
       "id": "global-rotation-lab",
       "asOf": "2026-12-03T14:30:00.000Z",
-      "read": "INDA (India) leads global rotation at 89.2/100 versus ACWI; EWU is next.",
+      "read": "INDA (India) leads global rotation at 88.9/100 versus ACWI; EWU is next.",
       "metrics": {
         "benchmark": "ACWI",
         "leader": {
           "ticker": "INDA",
           "country": "India",
-          "score": 89.2,
-          "rel21": 9.32,
-          "rel63": 10.37,
-          "rel126": 12.23,
+          "score": 88.9,
+          "rel21": 9.14,
+          "rel63": 10.2,
+          "rel126": 12.05,
           "trend": "Strong uptrend",
-          "vol": 16.18,
+          "vol": 16.19,
           "maxDrawdown": 16.75,
           "asOf": "2026-12-03T14:30:00.000Z"
         },
@@ -766,22 +766,22 @@
           {
             "ticker": "INDA",
             "country": "India",
-            "score": 89.2,
-            "rel21": 9.32,
-            "rel63": 10.37,
-            "rel126": 12.23,
+            "score": 88.9,
+            "rel21": 9.14,
+            "rel63": 10.2,
+            "rel126": 12.05,
             "trend": "Strong uptrend",
-            "vol": 16.18,
+            "vol": 16.19,
             "maxDrawdown": 16.75,
             "asOf": "2026-12-03T14:30:00.000Z"
           },
           {
             "ticker": "EWU",
             "country": "United Kingdom",
-            "score": 71.3,
-            "rel21": 1.62,
-            "rel63": 2.47,
-            "rel126": 5.35,
+            "score": 71,
+            "rel21": 1.51,
+            "rel63": 2.37,
+            "rel126": 5.24,
             "trend": "Constructive",
             "vol": 16.73,
             "maxDrawdown": 9.92,
@@ -790,10 +790,10 @@
           {
             "ticker": "EWC",
             "country": "Canada",
-            "score": 56.2,
-            "rel21": -1.03,
-            "rel63": -0.86,
-            "rel126": 2.12,
+            "score": 56,
+            "rel21": -1.13,
+            "rel63": -0.96,
+            "rel126": 2.02,
             "trend": "Mixed",
             "vol": 17.88,
             "maxDrawdown": 12.37,
@@ -802,10 +802,10 @@
           {
             "ticker": "EWA",
             "country": "Australia",
-            "score": 54.8,
-            "rel21": 0.3,
-            "rel63": -0.2,
-            "rel126": 3.22,
+            "score": 54.2,
+            "rel21": 0.04,
+            "rel63": -0.46,
+            "rel126": 2.95,
             "trend": "Mixed",
             "vol": 17.81,
             "maxDrawdown": 12.16,
@@ -814,24 +814,24 @@
           {
             "ticker": "EWJ",
             "country": "Japan",
-            "score": 48.6,
-            "rel21": 0.71,
-            "rel63": -0.98,
-            "rel126": 1,
+            "score": 48.4,
+            "rel21": 0.61,
+            "rel63": -1.07,
+            "rel126": 0.91,
             "trend": "Mixed",
-            "vol": 24.38,
+            "vol": 24.39,
             "maxDrawdown": 16,
             "asOf": "2026-12-03T14:30:00.000Z"
           },
           {
             "ticker": "EWW",
             "country": "Mexico",
-            "score": 44.8,
-            "rel21": -0.14,
-            "rel63": 0.69,
-            "rel126": -0.7,
+            "score": 43.6,
+            "rel21": -0.67,
+            "rel63": 0.18,
+            "rel126": -1.23,
             "trend": "Mixed",
-            "vol": 18.86,
+            "vol": 18.96,
             "maxDrawdown": 13.98,
             "asOf": "2026-12-03T14:30:00.000Z"
           }
@@ -1309,8 +1309,8 @@
               {
                 "date": "2026-12-03",
                 "values": {
-                  "etf": 52.44499969482422,
-                  "benchmark": 153.3300018310547
+                  "etf": 52.41999816894531,
+                  "benchmark": 153.53500366210938
                 }
               }
             ],
@@ -1337,11 +1337,11 @@
             },
             "state": "aligned"
           },
-          "usdEtfReturn": 0.05058096190896255,
-          "benchmarkReturn": -0.0531678429081589,
-          "usdRelativeReturn": 0.10374880481712145,
+          "usdEtfReturn": 0.05008013004205636,
+          "benchmarkReturn": -0.05190193066927984,
+          "usdRelativeReturn": 0.1019820607113362,
           "asOf": "2026-12-03T00:00:00.000Z",
-          "computedAt": "2026-12-03T16:10:48.226Z",
+          "computedAt": "2026-12-03T17:57:02.092Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1888,8 +1888,8 @@
               {
                 "date": "2026-12-03",
                 "values": {
-                  "etf": 52.44499969482422,
-                  "benchmark": 153.3300018310547,
+                  "etf": 52.41999816894531,
+                  "benchmark": 153.53500366210938,
                   "fx": 0.010767276030809039
                 }
               }
@@ -1920,17 +1920,17 @@
             },
             "state": "aligned"
           },
-          "usdReturnOnDecompositionDates": 0.05842584263045514,
-          "benchmarkReturnOnDecompositionDates": -0.041507778577106746,
-          "usdRelativeReturnOnDecompositionDates": 0.09993362120756188,
+          "usdReturnOnDecompositionDates": 0.0579212709601451,
+          "benchmarkReturnOnDecompositionDates": -0.04022627686122027,
+          "usdRelativeReturnOnDecompositionDates": 0.09814754782136537,
           "fxReturn": 0.031205730038845303,
-          "approximateLocalReturn": 0.026396393851093602,
-          "approximateLocalRelativeReturn": 0.06790417242820035,
-          "translation": 0.032029448779361536,
-          "interaction": 0.0008237187405162631,
+          "approximateLocalReturn": 0.025907091226397005,
+          "approximateLocalRelativeReturn": 0.06613336808761727,
+          "translation": 0.032014179733748094,
+          "interaction": 0.0008084496949026826,
           "relationship": "Joint Support",
           "asOf": "2026-12-03T00:00:00.000Z",
-          "computedAt": "2026-12-03T16:10:48.226Z",
+          "computedAt": "2026-12-03T17:57:02.092Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1950,11 +1950,11 @@
               "ticker": "INDA",
               "country": "India",
               "currency": "INR",
-              "score": 89.18102266672751,
+              "score": 88.93254844154134,
               "usdLeadership": {
                 "asOf": "2026-12-03T00:00:00.000Z",
-                "benchmarkReturn": -0.0531678429081589,
-                "computedAt": "2026-12-03T16:10:48.226Z",
+                "benchmarkReturn": -0.05190193066927984,
+                "computedAt": "2026-12-03T17:57:02.092Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2404,8 +2404,8 @@
                     {
                       "date": "2026-12-03",
                       "values": {
-                        "benchmark": 153.3300018310547,
-                        "etf": 52.44499969482422
+                        "benchmark": 153.53500366210938,
+                        "etf": 52.41999816894531
                       }
                     }
                   ],
@@ -2455,21 +2455,21 @@
                   "state": "aligned"
                 },
                 "state": "ready",
-                "usdEtfReturn": 0.05058096190896255,
-                "usdRelativeReturn": 0.10374880481712145
+                "usdEtfReturn": 0.05008013004205636,
+                "usdRelativeReturn": 0.1019820607113362
               },
               "decomposition": {
-                "approximateLocalRelativeReturn": 0.06790417242820035,
-                "approximateLocalReturn": 0.026396393851093602,
+                "approximateLocalRelativeReturn": 0.06613336808761727,
+                "approximateLocalReturn": 0.025907091226397005,
                 "asOf": "2026-12-03T00:00:00.000Z",
-                "benchmarkReturnOnDecompositionDates": -0.041507778577106746,
-                "computedAt": "2026-12-03T16:10:48.226Z",
+                "benchmarkReturnOnDecompositionDates": -0.04022627686122027,
+                "computedAt": "2026-12-03T17:57:02.092Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
                 "fxReturn": 0.031205730038845303,
                 "horizonSessions": 63,
-                "interaction": 0.0008237187405162631,
+                "interaction": 0.0008084496949026826,
                 "limitations": [
                   "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
                 ],
@@ -2982,8 +2982,8 @@
                     {
                       "date": "2026-12-03",
                       "values": {
-                        "benchmark": 153.3300018310547,
-                        "etf": 52.44499969482422,
+                        "benchmark": 153.53500366210938,
+                        "etf": 52.41999816894531,
                         "fx": 0.010767276030809039
                       }
                     }
@@ -3046,16 +3046,16 @@
                 },
                 "relationship": "Joint Support",
                 "state": "ready",
-                "translation": 0.032029448779361536,
-                "usdRelativeReturnOnDecompositionDates": 0.09993362120756188,
-                "usdReturnOnDecompositionDates": 0.05842584263045514
+                "translation": 0.032014179733748094,
+                "usdRelativeReturnOnDecompositionDates": 0.09814754782136537,
+                "usdReturnOnDecompositionDates": 0.0579212709601451
               }
             },
             "unavailableStates": [],
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-03T16:10:48.226Z",
+          "computedAt": "2026-12-03T17:57:02.092Z",
           "freshUntil": null
         }
       },
@@ -3065,26 +3065,26 @@
     "real-assets-lab": {
       "id": "real-assets-lab",
       "asOf": "2026-12-03T14:30:00.000Z",
-      "read": "BNO leads real assets at 39.6/100; GLD 8.1, BTC 4.4, SLV 0.",
+      "read": "BNO leads real assets at 40.2/100; GLD 7.6, BTC 3.8, SLV 0.",
       "metrics": {
         "leader": {
           "ticker": "BNO",
           "model": "energy",
-          "score": 39.6,
+          "score": 40.2,
           "trend": "Mixed",
-          "mom21": -7.49,
-          "mom63": 9.41,
-          "mom126": 16.54,
-          "vol": 48.27,
+          "mom21": -7.23,
+          "mom63": 9.71,
+          "mom126": 16.86,
+          "vol": 48.24,
           "maxDrawdown": 24.05,
-          "riskPenalty": 10.97,
+          "riskPenalty": 10.96,
           "confirmations": [
             {
               "label": "Energy equities",
               "symbols": [
                 "XLE"
               ],
-              "score": 45.16483418598368,
+              "score": 45.7269829770149,
               "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
             },
             {
@@ -3104,21 +3104,21 @@
           {
             "ticker": "BNO",
             "model": "energy",
-            "score": 39.6,
+            "score": 40.2,
             "trend": "Mixed",
-            "mom21": -7.49,
-            "mom63": 9.41,
-            "mom126": 16.54,
-            "vol": 48.27,
+            "mom21": -7.23,
+            "mom63": 9.71,
+            "mom126": 16.86,
+            "vol": 48.24,
             "maxDrawdown": 24.05,
-            "riskPenalty": 10.97,
+            "riskPenalty": 10.96,
             "confirmations": [
               {
                 "label": "Energy equities",
                 "symbols": [
                   "XLE"
                 ],
-                "score": 45.16483418598368,
+                "score": 45.7269829770149,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3137,11 +3137,11 @@
           {
             "ticker": "USO",
             "model": "energy",
-            "score": 28.1,
+            "score": 28.2,
             "trend": "Mixed",
-            "mom21": -10.32,
-            "mom63": -0.17,
-            "mom126": 3.74,
+            "mom21": -10.36,
+            "mom63": -0.21,
+            "mom126": 3.69,
             "vol": 47.89,
             "maxDrawdown": 23.59,
             "riskPenalty": 10.72,
@@ -3151,7 +3151,7 @@
                 "symbols": [
                   "XLE"
                 ],
-                "score": 45.16483418598368,
+                "score": 45.7269829770149,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3170,11 +3170,11 @@
           {
             "ticker": "DBA",
             "model": "agriculture",
-            "score": 26.2,
+            "score": 26.4,
             "trend": "Mixed",
-            "mom21": 0.17,
-            "mom63": -8.68,
-            "mom126": -0.47,
+            "mom21": 0.27,
+            "mom63": -8.59,
+            "mom126": -0.37,
             "vol": 12.4,
             "maxDrawdown": 11.77,
             "riskPenalty": 1.79,
@@ -3194,7 +3194,7 @@
                 "symbols": [
                   "DBC"
                 ],
-                "score": 33.31074871751292,
+                "score": 33.312489362174475,
                 "detail": "The broad basket confirms whether agriculture strength is part of a larger move."
               },
               {
@@ -3215,7 +3215,7 @@
             "trend": "Mixed",
             "mom21": -7.4,
             "mom63": -6.01,
-            "mom126": 0.53,
+            "mom126": 0.54,
             "vol": 20.4,
             "maxDrawdown": 14.87,
             "riskPenalty": 2.5,
@@ -3244,12 +3244,12 @@
           {
             "ticker": "CPER",
             "model": "industrial",
-            "score": 13.9,
+            "score": 14,
             "trend": "Downtrend",
-            "mom21": -12.14,
-            "mom63": -15.22,
-            "mom126": -14.84,
-            "vol": 25.9,
+            "mom21": -12.26,
+            "mom63": -15.33,
+            "mom126": -14.95,
+            "vol": 25.89,
             "maxDrawdown": 21.55,
             "riskPenalty": 4.39,
             "confirmations": [
@@ -3268,7 +3268,7 @@
                 "symbols": [
                   "XLI"
                 ],
-                "score": 47.08565234793837,
+                "score": 47.73664174547664,
                 "detail": "Industrial-equity direction proxies cyclical demand confirmation."
               }
             ],
@@ -3277,14 +3277,14 @@
           {
             "ticker": "IAU",
             "model": "gold",
-            "score": 8.2,
+            "score": 7.7,
             "trend": "Downtrend",
-            "mom21": -4.07,
-            "mom63": -15.96,
-            "mom126": -16.14,
-            "vol": 26.62,
+            "mom21": -4.43,
+            "mom63": -16.28,
+            "mom126": -16.46,
+            "vol": 26.54,
             "maxDrawdown": 24.53,
-            "riskPenalty": 8.09,
+            "riskPenalty": 8.06,
             "confirmations": [
               {
                 "label": "Inverse USD",
@@ -3300,7 +3300,7 @@
                   "TLT",
                   "TIP"
                 ],
-                "score": 40.3757430387263,
+                "score": 40.24060624601137,
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series."
               }
             ],
@@ -3311,14 +3311,14 @@
           "GLD": {
             "ticker": "GLD",
             "model": "gold",
-            "score": 8.1,
+            "score": 7.6,
             "trend": "Downtrend",
-            "mom21": -4.06,
-            "mom63": -15.97,
-            "mom126": -16.19,
-            "vol": 26.76,
+            "mom21": -4.42,
+            "mom63": -16.3,
+            "mom126": -16.51,
+            "vol": 26.68,
             "maxDrawdown": 24.58,
-            "riskPenalty": 8.16,
+            "riskPenalty": 8.13,
             "confirmations": [
               {
                 "label": "Inverse USD",
@@ -3334,7 +3334,7 @@
                   "TLT",
                   "TIP"
                 ],
-                "score": 40.3757430387263,
+                "score": 40.24060624601137,
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series."
               }
             ],
@@ -3345,12 +3345,12 @@
             "model": "silver",
             "score": 0,
             "trend": "Downtrend",
-            "mom21": -6.04,
-            "mom63": -30.42,
-            "mom126": -37.1,
-            "vol": 45.92,
+            "mom21": -6.59,
+            "mom63": -30.83,
+            "mom126": -37.47,
+            "vol": 45.79,
             "maxDrawdown": 41.96,
-            "riskPenalty": 15.74,
+            "riskPenalty": 15.69,
             "confirmations": [
               {
                 "label": "Gold/silver ratio direction",
@@ -3374,7 +3374,7 @@
                 "symbols": [
                   "XLI"
                 ],
-                "score": 47.08565234793837,
+                "score": 47.73664174547664,
                 "detail": "Industrials proxy the cyclical-demand side of silver."
               }
             ],
@@ -3383,27 +3383,27 @@
           "BTC-USD": {
             "ticker": "BTC-USD",
             "model": "bitcoin",
-            "score": 4.4,
+            "score": 3.8,
             "trend": "Downtrend",
-            "mom21": -23.61,
-            "mom63": -35.77,
-            "mom126": -15.8,
-            "vol": 42.84,
-            "maxDrawdown": 37.07,
-            "riskPenalty": 7.61,
+            "mom21": -25.83,
+            "mom63": -37.64,
+            "mom126": -18.25,
+            "vol": 44.4,
+            "maxDrawdown": 38.9,
+            "riskPenalty": 8.03,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
                 "symbols": [
                   "QQQ"
                 ],
-                "score": 31.17260439985648,
+                "score": 31.582342682421732,
                 "detail": "Growth-equity direction is a liquid risk-appetite proxy; no on-chain input is used."
               },
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 69.57733980696557,
+                "score": 67.89173273524915,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
@@ -3412,27 +3412,27 @@
           "IBIT": {
             "ticker": "IBIT",
             "model": "bitcoin",
-            "score": 4.8,
+            "score": 3.8,
             "trend": "Downtrend",
-            "mom21": -30.03,
-            "mom63": -33.51,
-            "mom126": -14.44,
-            "vol": 42.13,
-            "maxDrawdown": 37.11,
-            "riskPenalty": 7.62,
+            "mom21": -32.09,
+            "mom63": -35.46,
+            "mom126": -16.95,
+            "vol": 43.37,
+            "maxDrawdown": 38.96,
+            "riskPenalty": 8.04,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
                 "symbols": [
                   "QQQ"
                 ],
-                "score": 31.17260439985648,
+                "score": 31.582342682421732,
                 "detail": "Growth-equity direction is a liquid risk-appetite proxy; no on-chain input is used."
               },
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 69.53431685432317,
+                "score": 67.83548211556067,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
@@ -3445,7 +3445,7 @@
             "trend": "Mixed",
             "mom21": -7.4,
             "mom63": -6.01,
-            "mom126": 0.53,
+            "mom126": 0.54,
             "vol": 20.4,
             "maxDrawdown": 14.87,
             "riskPenalty": 2.5,
@@ -3474,11 +3474,11 @@
           "USO": {
             "ticker": "USO",
             "model": "energy",
-            "score": 28.1,
+            "score": 28.2,
             "trend": "Mixed",
-            "mom21": -10.32,
-            "mom63": -0.17,
-            "mom126": 3.74,
+            "mom21": -10.36,
+            "mom63": -0.21,
+            "mom126": 3.69,
             "vol": 47.89,
             "maxDrawdown": 23.59,
             "riskPenalty": 10.72,
@@ -3488,7 +3488,7 @@
                 "symbols": [
                   "XLE"
                 ],
-                "score": 45.16483418598368,
+                "score": 45.7269829770149,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3508,16 +3508,16 @@
         "scored": 14,
         "horizon": "swing",
         "drivers": {
-          "uup63": 7.1049587182617335,
-          "tlt63": -2.043298048013009,
-          "tip63": -2.6849210985222305,
-          "qqq63": -6.024766592045927,
-          "xle63": -1.7406596930458762,
-          "xli63": -0.8743042956184888,
-          "gld63": -15.974354878918007,
-          "btc63": -35.77034833269298,
-          "dbc63": -6.008130461695349,
-          "goldSilverRatio63": 20.76317633482192,
+          "uup63": 7.229559450136103,
+          "tlt63": -2.0801523962918456,
+          "tip63": -2.7223616314160592,
+          "qqq63": -5.893650341625046,
+          "xle63": -1.5382861282746352,
+          "xli63": -0.6790074763570075,
+          "gld63": -16.29735526970547,
+          "btc63": -37.640312573282664,
+          "dbc63": -6.007503829617189,
+          "goldSilverRatio63": 21.00263286757038,
           "breadth": 12.5
         }
       },
@@ -3792,7 +3792,7 @@
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-03T16:10:50.163Z",
+      "asOf": "2026-12-03T17:57:03.896Z",
       "read": "The AI-capex universe is dated 2026-06-30, 157 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3871,15 +3871,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-03T16:10:50.181Z",
+      "asOf": "2026-12-03T17:57:03.931Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-02ea9b28",
-        "evidenceIdentity": "fxe-v1-9dd2d61a",
+        "ownerDecisionId": "fxo-v1-66dcfbd7",
+        "evidenceIdentity": "fxe-v1-e5c127ea",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -4002,8 +4002,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-02ea9b28",
-            "evidenceIdentity": "fxe-v1-9dd2d61a",
+            "ownerDecisionId": "fxo-v1-66dcfbd7",
+            "evidenceIdentity": "fxe-v1-e5c127ea",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4123,7 +4123,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-9dd2d61a",
+              "evidenceIdentity": "fxe-v1-e5c127ea",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4148,7 +4148,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-03T16:10:50.181Z",
+          "computedAt": "2026-12-03T17:57:03.931Z",
           "freshUntil": null
         }
       }
@@ -4174,7 +4174,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-03T16:10:50.240Z",
+      "asOf": "2026-12-03T17:57:04.115Z",
       "read": "Leadership is broad — 87.19% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4256,22 +4256,22 @@
     },
     "intraday-tape-lab": {
       "id": "intraday-tape-lab",
-      "asOf": "2026-12-03T16:10:48.000Z",
-      "read": "SPY's session is a Trend day · up auction under Mixed control, with VWAP at 735.7.",
+      "asOf": "2026-12-03T17:57:03.000Z",
+      "read": "SPY's session is a Trend day · up auction under Retail-driven control, with VWAP at 737.44.",
       "deepLink": "intraday-tape-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
       "metrics": {
         "symbol": "SPY",
         "sessionType": "Trend day · up",
-        "control": "Mixed",
-        "vwap": 735.7,
+        "control": "Retail-driven",
+        "vwap": 737.44,
         "poc": null,
         "valueAreaHigh": null,
         "valueAreaLow": null,
         "gapPct": -0.78,
         "sessions": 5,
-        "barsToday": 21
+        "barsToday": 43
       }
     },
     "causal-rotation-lab": {
@@ -4326,7 +4326,7 @@
       "id": "intraday-tape-lab",
       "deepLink": "intraday-tape-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY's session is a Trend day · up auction under Mixed control, with VWAP at 735.7."
+      "reason": "SPY's session is a Trend day · up auction under Retail-driven control, with VWAP at 737.44."
     },
     {
       "id": "swing-structure-lab",
@@ -4356,13 +4356,13 @@
       "id": "global-rotation-lab",
       "deepLink": "global-rotation-lab.html",
       "status": "fresh-headless",
-      "reason": "INDA (India) leads global rotation at 89.2/100 versus ACWI; EWU is next."
+      "reason": "INDA (India) leads global rotation at 88.9/100 versus ACWI; EWU is next."
     },
     {
       "id": "real-assets-lab",
       "deepLink": "real-assets-lab.html",
       "status": "fresh-headless",
-      "reason": "BNO leads real assets at 39.6/100; GLD 8.1, BTC 4.4, SLV 0."
+      "reason": "BNO leads real assets at 40.2/100; GLD 7.6, BTC 3.8, SLV 0."
     },
     {
       "id": "bond-regime-lab",
@@ -4392,7 +4392,7 @@
       "id": "etf-momentum-lab",
       "deepLink": "etf-momentum-lab.html",
       "status": "fresh-headless",
-      "reason": "JMOM leads the default 6M balanced ETF ranking at -4.77% momentum; 13 funds scored."
+      "reason": "JMOM leads the default 6M balanced ETF ranking at -4.69% momentum; 13 funds scored."
     },
     {
       "id": "strategy-self-improvement-lab",
@@ -4488,15 +4488,15 @@
   "tracked": {
     "FBTC": {
       "asOf": "2026-12-03",
-      "px": 47.37,
+      "px": 46,
       "maStack": "tangled",
-      "ma200Dist": -24.18,
+      "ma200Dist": -26.36,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 85.12,
-        "low52w": 47.37,
-        "ma20": 56.53,
-        "ma50": 65.46,
+        "low52w": 46,
+        "ma20": 56.46,
+        "ma50": 65.43,
         "ma200": 62.47
       },
       "flags": {
@@ -4508,9 +4508,9 @@
     },
     "FETH": {
       "asOf": "2026-12-03",
-      "px": 16.09,
+      "px": 15.96,
       "maStack": "tangled",
-      "ma200Dist": -23.84,
+      "ma200Dist": -24.45,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 33.77,
@@ -4528,9 +4528,9 @@
     },
     "FMTM": {
       "asOf": "2026-12-03",
-      "px": 38.48,
+      "px": 38.56,
       "maStack": "bear-stack",
-      "ma200Dist": -0.51,
+      "ma200Dist": -0.3,
       "rrgState": "Leading",
       "levels": {
         "high52w": 43.64,
@@ -4548,16 +4548,16 @@
     },
     "GLD": {
       "asOf": "2026-12-03",
-      "px": 344.69,
+      "px": 343.36,
       "maStack": "bear-stack",
-      "ma200Dist": -14,
+      "ma200Dist": -14.32,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 495.9,
         "low52w": 322.87,
-        "ma20": 347.01,
-        "ma50": 364.77,
-        "ma200": 400.78
+        "ma20": 346.95,
+        "ma50": 364.75,
+        "ma200": 400.77
       },
       "flags": {
         "callOpen": false,
@@ -4568,16 +4568,16 @@
     },
     "MSFT": {
       "asOf": "2026-12-03",
-      "px": 467.26,
+      "px": 468.72,
       "maStack": "tangled",
-      "ma200Dist": 4.93,
+      "ma200Dist": 5.26,
       "rrgState": "Lagging",
       "levels": {
         "high52w": 554.73,
         "low52w": 351.49,
-        "ma20": 504.8,
-        "ma50": 516.89,
-        "ma200": 445.29
+        "ma20": 504.87,
+        "ma50": 516.92,
+        "ma200": 445.3
       },
       "flags": {
         "callOpen": false,
@@ -4588,15 +4588,15 @@
     },
     "QQQ": {
       "asOf": "2026-12-03",
-      "px": 673.73,
+      "px": 674.67,
       "maStack": "tangled",
-      "ma200Dist": -1.51,
+      "ma200Dist": -1.38,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 759.66,
         "low52w": 557.09,
-        "ma20": 659.48,
-        "ma50": 700.06,
+        "ma20": 659.53,
+        "ma50": 700.08,
         "ma200": 684.08
       },
       "flags": {
@@ -4608,15 +4608,15 @@
     },
     "SOXX": {
       "asOf": "2026-12-03",
-      "px": 147.81,
+      "px": 147.71,
       "maStack": "tangled",
-      "ma200Dist": -8.57,
+      "ma200Dist": -8.63,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 218.19,
         "low52w": 94.91,
-        "ma20": 140.5,
-        "ma50": 161.85,
+        "ma20": 140.49,
+        "ma50": 161.84,
         "ma200": 161.66
       },
       "flags": {
@@ -4628,15 +4628,15 @@
     },
     "SPCX": {
       "asOf": "2026-12-03",
-      "px": 140.58,
+      "px": 139.05,
       "maStack": "n/a",
       "ma200Dist": null,
       "rrgState": "Lagging",
       "levels": {
         "high52w": 211.39,
         "low52w": 108.27,
-        "ma20": 136.33,
-        "ma50": 145.13,
+        "ma20": 136.26,
+        "ma50": 145.1,
         "ma200": null
       },
       "flags": {
@@ -4648,15 +4648,15 @@
     },
     "SPMO": {
       "asOf": "2026-12-03",
-      "px": 131.04,
+      "px": 131.29,
       "maStack": "bear-stack",
-      "ma200Dist": -5.51,
+      "ma200Dist": -5.33,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 161.4,
         "low52w": 107.5,
-        "ma20": 126.86,
-        "ma50": 138,
+        "ma20": 126.87,
+        "ma50": 138.01,
         "ma200": 138.68
       },
       "flags": {
@@ -4668,15 +4668,15 @@
     },
     "VGT": {
       "asOf": "2026-12-03",
-      "px": 109.29,
+      "px": 109.64,
       "maStack": "tangled",
-      "ma200Dist": -1.52,
+      "ma200Dist": -1.19,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 129.8,
         "low52w": 83.39,
-        "ma20": 107.44,
-        "ma50": 116.87,
+        "ma20": 107.46,
+        "ma50": 116.88,
         "ma200": 110.97
       },
       "flags": {
@@ -4688,9 +4688,9 @@
     },
     "XLE": {
       "asOf": "2026-12-03",
-      "px": 63.12,
+      "px": 63.25,
       "maStack": "tangled",
-      "ma200Dist": 5.94,
+      "ma200Dist": 6.16,
       "rrgState": "Leading",
       "levels": {
         "high52w": 70.02,
@@ -4708,15 +4708,15 @@
     },
     "XLK": {
       "asOf": "2026-12-03",
-      "px": 167.44,
+      "px": 168.09,
       "maStack": "tangled",
-      "ma200Dist": -2.58,
+      "ma200Dist": -2.21,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 202,
         "low52w": 127.2,
-        "ma20": 164.06,
-        "ma50": 179.98,
+        "ma20": 164.09,
+        "ma50": 179.99,
         "ma200": 171.88
       },
       "flags": {
@@ -4737,8 +4737,8 @@
         "declaredByUniverse": true,
         "closes": 502,
         "sessions": 5,
-        "changePct": -3.05,
-        "long63Pct": -2.04,
+        "changePct": -3.08,
+        "long63Pct": -2.08,
         "long63Source": "real-assets-lab.metrics.drivers.tlt63",
         "asOf": "2026-12-03T14:30:00.000Z"
       },
@@ -4763,8 +4763,8 @@
         "declaredByUniverse": true,
         "closes": 502,
         "sessions": 5,
-        "changePct": 1.4,
-        "long63Pct": -0.17,
+        "changePct": 1.36,
+        "long63Pct": -0.21,
         "long63Source": "realTrailingPct(bars,63)",
         "asOf": "2026-12-03T14:30:00.000Z"
       },

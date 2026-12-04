@@ -1,6 +1,6 @@
 {
   "contractVersion": "official-curve-artifact/v1",
-  "generatedAt": "2026-12-03T21:14:50.061Z",
+  "generatedAt": "2026-12-04T05:32:12.025Z",
   "freshnessPolicy": {
     "policyId": "observed-cadence/v1",
     "cadenceWindowRows": 10,
@@ -16,7 +16,7 @@
         2025,
         2026
       ],
-      "observedAt": "2026-11-30",
+      "observedAt": "2026-12-03",
       "declaredPolicy": {
         "id": "us-treasury-nominal",
         "mode": "public-official-live",
@@ -3842,6 +3842,30 @@
           "y5": 4.76,
           "y10": 4.93,
           "y30": 5.31
+        },
+        {
+          "date": "2026-12-01",
+          "y3m": 4.32,
+          "y2": 4.84,
+          "y5": 4.89,
+          "y10": 5.06,
+          "y30": 5.41
+        },
+        {
+          "date": "2026-12-02",
+          "y3m": 4.33,
+          "y2": 4.86,
+          "y5": 4.91,
+          "y10": 5.07,
+          "y30": 5.42
+        },
+        {
+          "date": "2026-12-03",
+          "y3m": 4.34,
+          "y2": 4.86,
+          "y5": 4.92,
+          "y10": 5.08,
+          "y30": 5.42
         }
       ],
       "provenance": [
@@ -3867,7 +3891,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-01T10:16:52.769Z",
+          "retrievedAt": "2026-12-04T05:32:12.025Z",
           "contentSha256": "sha256:cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -3895,17 +3919,15 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-01T10:16:52.769Z",
-          "contentSha256": "sha256:719ddd49f4da393b9ed19d15f25f13b3f64c2145fb23338ec40782318e146570",
+          "retrievedAt": "2026-12-04T05:32:12.025Z",
+          "contentSha256": "sha256:05511e054e7953cd0dec90d113bc66b82119ebadfacb7746a80efe64b6993d7a",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
           "diagnostics": []
         }
       ],
-      "carriedForward": true,
-      "diagnostics": [
-        "carried-forward-from-prior-artifact"
-      ]
+      "carriedForward": false,
+      "diagnostics": []
     },
     "real": {
       "sourceId": "us-treasury-real",
@@ -3915,7 +3937,7 @@
         2025,
         2026
       ],
-      "observedAt": "2026-11-30",
+      "observedAt": "2026-12-03",
       "declaredPolicy": {
         "id": "us-treasury-real",
         "mode": "public-official-live",
@@ -7264,6 +7286,27 @@
           "y10": 2.78,
           "y20": 3.03,
           "y30": 3.18
+        },
+        {
+          "date": "2026-12-01",
+          "y5": 2.69,
+          "y10": 2.88,
+          "y20": 3.12,
+          "y30": 3.25
+        },
+        {
+          "date": "2026-12-02",
+          "y5": 2.72,
+          "y10": 2.91,
+          "y20": 3.14,
+          "y30": 3.28
+        },
+        {
+          "date": "2026-12-03",
+          "y5": 2.77,
+          "y10": 2.95,
+          "y20": 3.17,
+          "y30": 3.3
         }
       ],
       "provenance": [
@@ -7289,7 +7332,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-01T10:16:52.769Z",
+          "retrievedAt": "2026-12-04T05:32:12.025Z",
           "contentSha256": "sha256:d3d3131c41e1f93f4661d227ce7079049d51888b395aaff863b6ad8e08838b64",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -7317,17 +7360,15 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-01T10:16:52.769Z",
-          "contentSha256": "sha256:bbfb92bf8f274bdf4c81afffebe4a5de58b898c2f6533759b165785e7578bce9",
+          "retrievedAt": "2026-12-04T05:32:12.025Z",
+          "contentSha256": "sha256:75639d6890e4cdc895e46c5010b1ff6c747fbb9d62d447202809080e7cf16036",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
           "diagnostics": []
         }
       ],
-      "carriedForward": true,
-      "diagnostics": [
-        "carried-forward-from-prior-artifact"
-      ]
+      "carriedForward": false,
+      "diagnostics": []
     }
   }
 }

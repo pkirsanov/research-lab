@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-04T22:00:00.000Z",
-  "generatedAt": "2026-12-05T03:11:58.180Z",
-  "window": "after-hours",
-  "marketClosed": false,
+  "asOf": "2026-12-05T20:00:00.000Z",
+  "generatedAt": "2026-12-05T20:45:56.011Z",
+  "window": "pre-close",
+  "marketClosed": true,
   "nextSessionDate": "2026-12-07",
   "dataFreshness": {
     "bars": {
@@ -627,7 +627,7 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-05T03:11:56.198Z",
+      "asOf": "2026-12-05T20:45:54.059Z",
       "read": "Rotate toward XLB as XLU weakens.",
       "metrics": {
         "into": {
@@ -1341,7 +1341,7 @@
           "benchmarkReturn": -0.06492059142912054,
           "usdRelativeReturn": 0.11861725168496584,
           "asOf": "2026-12-04T00:00:00.000Z",
-          "computedAt": "2026-12-05T03:11:56.290Z",
+          "computedAt": "2026-12-05T20:45:54.156Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1351,7 +1351,7 @@
           "horizonSessions": 63,
           "observationSet": {
             "contractVersion": "rlfx-observation-set/v1",
-            "setId": "set-v1-9fc4df55",
+            "setId": "set-v1-57fbb9c1",
             "purpose": "global-decomposition",
             "horizonSessions": 63,
             "legs": [
@@ -1377,7 +1377,7 @@
                 "subject": "INR/USD",
                 "orientation": "fx",
                 "adjustment": "adjusted-close",
-                "validDateCount": 518
+                "validDateCount": 519
               }
             ],
             "alignedRows": [
@@ -1902,7 +1902,9 @@
               "unmatchedNewerDates": {
                 "etf": [],
                 "benchmark": [],
-                "fx": []
+                "fx": [
+                  "2026-12-05"
+                ]
               },
               "duplicateDatesDropped": {
                 "etf": 0,
@@ -1930,7 +1932,7 @@
           "interaction": 0.0010160903058058545,
           "relationship": "Joint Support",
           "asOf": "2026-12-04T00:00:00.000Z",
-          "computedAt": "2026-12-05T03:11:56.290Z",
+          "computedAt": "2026-12-05T20:45:54.156Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1954,7 +1956,7 @@
               "usdLeadership": {
                 "asOf": "2026-12-04T00:00:00.000Z",
                 "benchmarkReturn": -0.06492059142912054,
-                "computedAt": "2026-12-05T03:11:56.290Z",
+                "computedAt": "2026-12-05T20:45:54.156Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2463,7 +2465,7 @@
                 "approximateLocalReturn": 0.026988674185785655,
                 "asOf": "2026-12-04T00:00:00.000Z",
                 "benchmarkReturnOnDecompositionDates": -0.055056131294929256,
-                "computedAt": "2026-12-05T03:11:56.290Z",
+                "computedAt": "2026-12-05T20:45:54.156Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
@@ -3002,7 +3004,9 @@
                     "unmatchedNewerDates": {
                       "benchmark": [],
                       "etf": [],
-                      "fx": []
+                      "fx": [
+                        "2026-12-05"
+                      ]
                     }
                   },
                   "horizonSessions": 63,
@@ -3029,7 +3033,7 @@
                       "observationId": "fx:INR",
                       "orientation": "fx",
                       "subject": "INR/USD",
-                      "validDateCount": 518
+                      "validDateCount": 519
                     }
                   ],
                   "lineage": {
@@ -3041,7 +3045,7 @@
                     "uniqueRelationshipIds": []
                   },
                   "purpose": "global-decomposition",
-                  "setId": "set-v1-9fc4df55",
+                  "setId": "set-v1-57fbb9c1",
                   "state": "aligned"
                 },
                 "relationship": "Joint Support",
@@ -3055,7 +3059,7 @@
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-05T03:11:56.290Z",
+          "computedAt": "2026-12-05T20:45:54.156Z",
           "freshUntil": null
         }
       },
@@ -3385,12 +3389,12 @@
             "model": "bitcoin",
             "score": 0,
             "trend": "Downtrend",
-            "mom21": -35.72,
-            "mom63": -48.08,
-            "mom126": -30.16,
-            "vol": 52.67,
-            "maxDrawdown": 49.34,
-            "riskPenalty": 13.43,
+            "mom21": -32.82,
+            "mom63": -49.17,
+            "mom126": -31.36,
+            "vol": 50.9,
+            "maxDrawdown": 50.25,
+            "riskPenalty": 12.94,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
@@ -3403,7 +3407,7 @@
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 46.28740113771758,
+                "score": 48.22297485045277,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
@@ -3515,7 +3519,7 @@
           "xle63": -1.211455855604593,
           "xli63": -2.374257858922013,
           "gld63": -14.715929633036563,
-          "btc63": -48.07903237930468,
+          "btc63": -49.173228883499306,
           "dbc63": -6.708462116737268,
           "goldSilverRatio63": 22.28410628122075,
           "breadth": 12.5
@@ -3731,11 +3735,11 @@
     },
     "options-flow-feed-lab": {
       "id": "options-flow-feed-lab",
-      "asOf": "2026-12-05T03:11:57.804Z",
-      "read": "The newest option chain on file is 7 days old; unusual activity is not read off a stale tape.",
+      "asOf": "2026-12-05T20:45:55.649Z",
+      "read": "The newest option chain on file is 8 days old; unusual activity is not read off a stale tape.",
       "metrics": {
         "state": "unavailable",
-        "reason": "The newest option chain on file is 7 days old; unusual activity is not read off a stale tape."
+        "reason": "The newest option chain on file is 8 days old; unusual activity is not read off a stale tape."
       },
       "deepLink": "options-flow-feed-lab.html",
       "source": "owning-tool-functions",
@@ -3743,11 +3747,11 @@
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-05T03:11:57.809Z",
-      "read": "The AI-capex universe is dated 2026-06-30, 158 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
+      "asOf": "2026-12-05T20:45:55.656Z",
+      "read": "The AI-capex universe is dated 2026-06-30, 159 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
-        "reason": "The AI-capex universe is dated 2026-06-30, 158 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view."
+        "reason": "The AI-capex universe is dated 2026-06-30, 159 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view."
       },
       "deepLink": "ai-capex-strategy-lab.html",
       "source": "owning-tool-functions",
@@ -3822,15 +3826,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-05T03:11:57.833Z",
+      "asOf": "2026-12-05T20:45:55.677Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-479b94bb",
-        "evidenceIdentity": "fxe-v1-063d1fc2",
+        "ownerDecisionId": "fxo-v1-c4fa1da5",
+        "evidenceIdentity": "fxe-v1-f709f13a",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -3953,8 +3957,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-479b94bb",
-            "evidenceIdentity": "fxe-v1-063d1fc2",
+            "ownerDecisionId": "fxo-v1-c4fa1da5",
+            "evidenceIdentity": "fxe-v1-f709f13a",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4074,7 +4078,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-063d1fc2",
+              "evidenceIdentity": "fxe-v1-f709f13a",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4099,7 +4103,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-05T03:11:57.833Z",
+          "computedAt": "2026-12-05T20:45:55.677Z",
           "freshUntil": null
         }
       }
@@ -4125,7 +4129,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-05T03:11:57.955Z",
+      "asOf": "2026-12-05T20:45:55.796Z",
       "read": "Leadership is broad — 87.19% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4271,7 +4275,7 @@
       "id": "options-flow-feed-lab",
       "deepLink": "options-flow-feed-lab.html",
       "status": "unavailable",
-      "reason": "The newest option chain on file is 7 days old; unusual activity is not read off a stale tape."
+      "reason": "The newest option chain on file is 8 days old; unusual activity is not read off a stale tape."
     },
     {
       "id": "intraday-tape-lab",
@@ -4325,7 +4329,7 @@
       "id": "ai-capex-strategy-lab",
       "deepLink": "ai-capex-strategy-lab.html",
       "status": "unavailable",
-      "reason": "The AI-capex universe is dated 2026-06-30, 158 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view."
+      "reason": "The AI-capex universe is dated 2026-06-30, 159 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view."
     },
     {
       "id": "msft-july-print-model",

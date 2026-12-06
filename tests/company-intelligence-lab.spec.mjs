@@ -1139,10 +1139,55 @@ test('Regression: BUG-025 a never-answering optional document reaches a bounded 
     }
 });
 
+/* Most recent completed session day (UTC weekday) strictly before the run date: Saturday and
+   Sunday runs resolve to Friday, Monday through Friday runs resolve to the prior weekday, so a
+   bar stamped with it is always 1-3 days old at run time — inside the performance dimension's
+   7-day freshness window on any run date. */
+function mostRecentCompletedSessionDay() {
+    const day = new Date();
+    do {
+        day.setUTCDate(day.getUTCDate() - 1);
+    } while (day.getUTCDay() === 0 || day.getUTCDay() === 6);
+    return day.toISOString().slice(0, 10);
+}
+
 test('Regression: BUG-025 an inside-bound response settles normally', async ({ page }) => {
     test.setTimeout(90_000);
     const heldPath = 'data/bars/MSFT.json';
-    const withheld = await startWithheldStaticServer(heldPath);
+    /* Hermetic freshness: this regression pins inside-bound settlement — a delayed but in-bounds
+       response must settle "current", never be misclassified as an abort — and says nothing about
+       the age of the committed corpus. Serving the committed file verbatim time-bombed the state
+       assertion: the performance row's as-of tracks the last bar's date (performanceAdapter), and
+       once that date crossed the dimension's 7-day freshness window (committed 2026-11-27, first
+       failing run 2026-12-05) every refresh failed with data-state="partial". Serve the identical
+       document with its freshness re-stamped to the most recent completed session day at run time:
+       all row values are untouched, only the last row's date and the top-level freshness fields
+       move, so the asserted state depends on settlement behavior alone. */
+    const sessionDay = mostRecentCompletedSessionDay();
+    const freshBarsBody = (barsPath) => {
+        const committed = JSON.parse(readFileSync(join(ROOT, barsPath), 'utf8'));
+        return JSON.stringify({
+            ...committed,
+            asof: sessionDay,
+            refreshDate: sessionDay,
+            expectedSessionDate: sessionDay,
+            fetched: new Date().toISOString(),
+            rows: committed.rows.map((row, index) => (
+                index === committed.rows.length - 1
+                    ? { ...row, t: Date.parse(sessionDay + 'T14:30:00.000Z') }
+                    : row
+            ))
+        });
+    };
+    /* Re-stamp BOTH legs of the performance dimension to the same session day. Re-stamping only
+       MSFT would leave the relative leg's aligned window ending on the last un-stamped date, so
+       the two legs would publish different performance-trailing-63 values under one identity and
+       mergeDimensionReads would (correctly) report "conflicted". With both last rows on the same
+       date the aligned window equals the own window and the legs agree. */
+    const withheld = await startWithheldStaticServer(heldPath, {
+        heldResponseBody: freshBarsBody(heldPath),
+        overrides: { 'data/bars/SPY.json': freshBarsBody('data/bars/SPY.json') }
+    });
     const runtimeErrors = [];
     page.on('pageerror', (error) => runtimeErrors.push(error.message));
     try {

@@ -1,6 +1,6 @@
 {
   "contractVersion": "official-curve-artifact/v1",
-  "generatedAt": "2026-12-11T11:14:03.425Z",
+  "generatedAt": "2026-12-12T06:00:08.674Z",
   "freshnessPolicy": {
     "policyId": "observed-cadence/v1",
     "cadenceWindowRows": 10,
@@ -16,7 +16,7 @@
         2025,
         2026
       ],
-      "observedAt": "2026-12-10",
+      "observedAt": "2026-12-11",
       "declaredPolicy": {
         "id": "us-treasury-nominal",
         "mode": "public-official-live",
@@ -3906,6 +3906,14 @@
           "y5": 4.78,
           "y10": 4.93,
           "y30": 5.3
+        },
+        {
+          "date": "2026-12-11",
+          "y3m": 4.37,
+          "y2": 4.74,
+          "y5": 4.73,
+          "y10": 4.88,
+          "y30": 5.26
         }
       ],
       "provenance": [
@@ -3931,7 +3939,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-11T11:14:03.425Z",
+          "retrievedAt": "2026-12-12T06:00:08.674Z",
           "contentSha256": "sha256:cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -3959,8 +3967,8 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-11T11:14:03.425Z",
-          "contentSha256": "sha256:e236671bb45657c093cdee143a87363c859915899203cc4251e94cdecf45eb2c",
+          "retrievedAt": "2026-12-12T06:00:08.674Z",
+          "contentSha256": "sha256:0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
           "diagnostics": []
@@ -3977,7 +3985,7 @@
         2025,
         2026
       ],
-      "observedAt": "2026-12-10",
+      "observedAt": "2026-12-11",
       "declaredPolicy": {
         "id": "us-treasury-real",
         "mode": "public-official-live",
@@ -7382,6 +7390,13 @@
           "y10": 2.8,
           "y20": 3.04,
           "y30": 3.18
+        },
+        {
+          "date": "2026-12-11",
+          "y5": 2.64,
+          "y10": 2.79,
+          "y20": 3.03,
+          "y30": 3.17
         }
       ],
       "provenance": [
@@ -7407,7 +7422,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-11T11:14:03.425Z",
+          "retrievedAt": "2026-12-12T06:00:08.674Z",
           "contentSha256": "sha256:d3d3131c41e1f93f4661d227ce7079049d51888b395aaff863b6ad8e08838b64",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -7435,8 +7450,8 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-11T11:14:03.425Z",
-          "contentSha256": "sha256:cc0d109a062d1f4367663ec534be48cde84b5b779b084c32dbf5b081a008bcb0",
+          "retrievedAt": "2026-12-12T06:00:08.674Z",
+          "contentSha256": "sha256:dbfe3ff436ada6495d42fcbc0ca17f140fa38e48b72ac5ab5194d9cd4f9739d0",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
           "diagnostics": []

@@ -1,6 +1,6 @@
 {
   "contractVersion": "official-curve-artifact/v1",
-  "generatedAt": "2026-12-16T07:39:04.068Z",
+  "generatedAt": "2026-12-16T09:03:58.883Z",
   "freshnessPolicy": {
     "policyId": "observed-cadence/v1",
     "cadenceWindowRows": 10,
@@ -3955,7 +3955,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-16T07:39:04.068Z",
+          "retrievedAt": "2026-12-16T09:03:58.883Z",
           "contentSha256": "sha256:cf2fa3da7f160384b63d2ead698532b1d76cd9f789ce4911e2304db85b14e6d5",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -3983,7 +3983,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-16T07:39:04.068Z",
+          "retrievedAt": "2026-12-16T09:03:58.883Z",
           "contentSha256": "sha256:d69d0e462a5e7754cacc3be2222af14090a8e1e9cdf893835f49238fd4acf48e",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -7452,7 +7452,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-16T07:39:04.068Z",
+          "retrievedAt": "2026-12-16T09:03:58.883Z",
           "contentSha256": "sha256:d3d3131c41e1f93f4661d227ce7079049d51888b395aaff863b6ad8e08838b64",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -7480,7 +7480,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2026-12-16T07:39:04.068Z",
+          "retrievedAt": "2026-12-16T09:03:58.883Z",
           "contentSha256": "sha256:42ccbf0eb5feed39dc262012129bfa66b1bfd7f77b5b947a225f1c3d49c41a36",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",

@@ -1,7 +1,7 @@
 {
   "contractVersion": "public-owner-reads/v1",
-  "generatedAt": "2026-11-19T21:32:23.448Z",
-  "asOf": "2026-11-19",
+  "generatedAt": "2026-12-18T22:02:16.307Z",
+  "asOf": "2026-12-18",
   "source": "committed same-origin snapshots via rlmetrics",
   "tickers": [
     "MSFT",
@@ -27,12 +27,12 @@
     "volatility-sizing-lab": {
       "MSFT": {
         "state": "current",
-        "read": "Realized 63-session volatility 27.6% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 32.8% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.275512,
+          "annualizedVol": 0.327875,
           "window": 63
         },
         "domainId": "volatility",
@@ -40,12 +40,12 @@
       },
       "QQQ": {
         "state": "current",
-        "read": "Realized 63-session volatility 24.1% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 33.1% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.240933,
+          "annualizedVol": 0.331243,
           "window": 63
         },
         "domainId": "volatility",
@@ -53,12 +53,12 @@
       },
       "SPMO": {
         "state": "current",
-        "read": "Realized 63-session volatility 28.2% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 35.0% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.282424,
+          "annualizedVol": 0.350283,
           "window": 63
         },
         "domainId": "volatility",
@@ -66,12 +66,12 @@
       },
       "FMTM": {
         "state": "current",
-        "read": "Realized 63-session volatility 22.5% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 23.9% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.225267,
+          "annualizedVol": 0.238715,
           "window": 63
         },
         "domainId": "volatility",
@@ -79,12 +79,12 @@
       },
       "XLK": {
         "state": "current",
-        "read": "Realized 63-session volatility 30.8% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 42.3% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.308247,
+          "annualizedVol": 0.422981,
           "window": 63
         },
         "domainId": "volatility",
@@ -92,12 +92,12 @@
       },
       "VGT": {
         "state": "current",
-        "read": "Realized 63-session volatility 28.6% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 39.7% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.285578,
+          "annualizedVol": 0.39735,
           "window": 63
         },
         "domainId": "volatility",
@@ -105,12 +105,12 @@
       },
       "SOXX": {
         "state": "current",
-        "read": "Realized 63-session volatility 52.5% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 70.8% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.524752,
+          "annualizedVol": 0.707696,
           "window": 63
         },
         "domainId": "volatility",
@@ -118,12 +118,12 @@
       },
       "SPCX": {
         "state": "current",
-        "read": "Realized 63-session volatility 56.4% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 60.3% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.5644,
+          "annualizedVol": 0.60286,
           "window": 63
         },
         "domainId": "volatility",
@@ -131,12 +131,12 @@
       },
       "FBTC": {
         "state": "current",
-        "read": "Realized 63-session volatility 37.6% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 46.4% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.376332,
+          "annualizedVol": 0.463546,
           "window": 63
         },
         "domainId": "volatility",
@@ -144,12 +144,12 @@
       },
       "FETH": {
         "state": "current",
-        "read": "Realized 63-session volatility 44.7% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 51.7% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.446938,
+          "annualizedVol": 0.517457,
           "window": 63
         },
         "domainId": "volatility",
@@ -157,12 +157,12 @@
       },
       "GLD": {
         "state": "current",
-        "read": "Realized 63-session volatility 24.0% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 26.8% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.239695,
+          "annualizedVol": 0.268465,
           "window": 63
         },
         "domainId": "volatility",
@@ -170,12 +170,12 @@
       },
       "XLE": {
         "state": "current",
-        "read": "Realized 63-session volatility 25.0% annualized.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Realized 63-session volatility 26.3% annualized.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "annualizedVol": 0.249553,
+          "annualizedVol": 0.263498,
           "window": 63
         },
         "domainId": "volatility",
@@ -185,175 +185,175 @@
     "swing-structure-lab": {
       "MSFT": {
         "state": "current",
-        "read": "Bull-stacked (20>50>200); last close 12.4% above its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Mixed stack; last close 0.6% above its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 498.3,
-          "ma20": 524.956,
-          "ma50": 520.0588,
-          "ma200": 443.1782,
-          "percentVs200": 12.4378,
-          "structure": "bull"
+          "lastClose": 452.15,
+          "ma20": 462.56,
+          "ma50": 501.8318,
+          "ma200": 449.3929,
+          "percentVs200": 0.6135,
+          "structure": "mixed"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "QQQ": {
         "state": "current",
-        "read": "Mixed stack; last close 5.6% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 1.3% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 645.04,
-          "ma20": 683.328,
-          "ma50": 713.0858,
-          "ma200": 683.0037,
-          "percentVs200": -5.5584,
-          "structure": "mixed"
+          "lastClose": 677.9,
+          "ma20": 648.34,
+          "ma50": 678.133,
+          "ma200": 687.1411,
+          "percentVs200": -1.3449,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "SPMO": {
         "state": "current",
-        "read": "Mixed stack; last close 10.6% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 7.0% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 124.04,
-          "ma20": 132.8315,
-          "ma50": 142.1876,
-          "ma200": 138.7148,
-          "percentVs200": -10.5791,
-          "structure": "mixed"
+          "lastClose": 129.59,
+          "ma20": 125.0145,
+          "ma50": 132.0326,
+          "ma200": 139.2731,
+          "percentVs200": -6.9526,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "FMTM": {
         "state": "current",
-        "read": "Mixed stack; last close 6.3% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 2.2% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 36.19,
-          "ma20": 38.1322,
-          "ma50": 38.7985,
-          "ma200": 38.626,
-          "percentVs200": -6.3066,
-          "structure": "mixed"
+          "lastClose": 37.8576,
+          "ma20": 37.2001,
+          "ma50": 38.0584,
+          "ma200": 38.6951,
+          "percentVs200": -2.1644,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "XLK": {
         "state": "current",
-        "read": "Mixed stack; last close 6.2% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 2.8% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 160.69,
-          "ma20": 174.168,
-          "ma50": 185.1874,
-          "ma200": 171.2315,
-          "percentVs200": -6.1563,
-          "structure": "mixed"
+          "lastClose": 168.27,
+          "ma20": 159.359,
+          "ma50": 171.3466,
+          "ma200": 173.1446,
+          "percentVs200": -2.8153,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "VGT": {
         "state": "current",
-        "read": "Mixed stack; last close 5.0% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 2.4% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 104.99,
-          "ma20": 113.654,
-          "ma50": 119.9338,
-          "ma200": 110.5348,
-          "percentVs200": -5.0164,
-          "structure": "mixed"
+          "lastClose": 109.06,
+          "ma20": 104.1495,
+          "ma50": 111.6488,
+          "ma200": 111.7595,
+          "percentVs200": -2.4155,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "SOXX": {
         "state": "current",
-        "read": "Mixed stack; last close 14.3% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 8.6% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 137.95,
-          "ma20": 151.8218,
-          "ma50": 169.1618,
-          "ma200": 160.9082,
-          "percentVs200": -14.2679,
-          "structure": "mixed"
+          "lastClose": 148.74,
+          "ma20": 135.8045,
+          "ma50": 149.4749,
+          "ma200": 162.7565,
+          "percentVs200": -8.612,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "SPCX": {
         "state": "unavailable",
-        "gapReason": "only 112 sessions on file; 201 needed",
+        "gapReason": "only 132 sessions on file; 201 needed",
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "FBTC": {
         "state": "current",
-        "read": "Mixed stack; last close 14.2% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 35.4% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 53.9,
-          "ma20": 64.506,
-          "ma50": 68.7954,
-          "ma200": 62.8138,
-          "percentVs200": -14.1908,
-          "structure": "mixed"
+          "lastClose": 39.67,
+          "ma20": 45.412,
+          "ma50": 58.2958,
+          "ma200": 61.4469,
+          "percentVs200": -35.4402,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "FETH": {
         "state": "current",
-        "read": "Mixed stack; last close 17.6% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 28.4% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 17.53,
-          "ma20": 21.2945,
-          "ma50": 23.8302,
-          "ma200": 21.273,
-          "percentVs200": -17.5953,
-          "structure": "mixed"
+          "lastClose": 14.91,
+          "ma20": 15.4245,
+          "ma50": 19.5646,
+          "ma200": 20.8303,
+          "percentVs200": -28.4218,
+          "structure": "bear"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
       },
       "GLD": {
         "state": "current",
-        "read": "Bear-stacked (20<50<200); last close 17.5% below its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Bear-stacked (20<50<200); last close 15.1% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 335.18,
-          "ma20": 362.608,
-          "ma50": 376.4176,
-          "ma200": 406.4239,
-          "percentVs200": -17.5295,
+          "lastClose": 333.99,
+          "ma20": 336.8245,
+          "ma50": 355.661,
+          "ma200": 393.4579,
+          "percentVs200": -15.1142,
           "structure": "bear"
         },
         "domainId": "technical",
@@ -361,17 +361,17 @@
       },
       "XLE": {
         "state": "current",
-        "read": "Bull-stacked (20>50>200); last close 2.0% above its 200-session average.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "Mixed stack; last close 0.4% below its 200-session average.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "lastClose": 60.89,
-          "ma20": 65.055,
-          "ma50": 64.789,
-          "ma200": 59.6924,
-          "percentVs200": 2.0063,
-          "structure": "bull"
+          "lastClose": 60.05,
+          "ma20": 60.892,
+          "ma50": 63.8232,
+          "ma200": 60.2971,
+          "percentVs200": -0.4098,
+          "structure": "mixed"
         },
         "domainId": "technical",
         "ownerDeepLink": "swing-structure-lab.html#power"
@@ -380,14 +380,14 @@
     "etf-momentum-lab": {
       "MSFT": {
         "state": "current",
-        "read": "9.6pp ahead of SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "3.9pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": 9.6267,
-          "subjectReturn": 0.031165,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -3.899,
+          "subjectReturn": -0.098602,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -396,14 +396,14 @@
       },
       "QQQ": {
         "state": "current",
-        "read": "3.1pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "2.6pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -3.0771,
-          "subjectReturn": -0.095874,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -2.6123,
+          "subjectReturn": -0.085735,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -412,14 +412,14 @@
       },
       "SPMO": {
         "state": "current",
-        "read": "10.1pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "8.9pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -10.0903,
-          "subjectReturn": -0.166005,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -8.8607,
+          "subjectReturn": -0.148219,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -428,14 +428,14 @@
       },
       "FMTM": {
         "state": "current",
-        "read": "0.1pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "3.5pp ahead of SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -0.0866,
-          "subjectReturn": -0.065968,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": 3.4645,
+          "subjectReturn": -0.024967,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -444,14 +444,14 @@
       },
       "XLK": {
         "state": "current",
-        "read": "5.8pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "7.7pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -5.8295,
-          "subjectReturn": -0.123397,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -7.68,
+          "subjectReturn": -0.136413,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -460,14 +460,14 @@
       },
       "VGT": {
         "state": "current",
-        "read": "4.8pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "7.2pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -4.8308,
-          "subjectReturn": -0.11341,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -7.1799,
+          "subjectReturn": -0.131411,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -476,14 +476,14 @@
       },
       "SOXX": {
         "state": "current",
-        "read": "13.9pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "14.3pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -13.9109,
-          "subjectReturn": -0.204211,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -14.2626,
+          "subjectReturn": -0.202238,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -492,14 +492,14 @@
       },
       "SPCX": {
         "state": "current",
-        "read": "7.6pp ahead of SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "7.4pp ahead of SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": 7.5761,
-          "subjectReturn": 0.010659,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": 7.3771,
+          "subjectReturn": 0.014159,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -508,14 +508,14 @@
       },
       "FBTC": {
         "state": "current",
-        "read": "13.1pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "41.4pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -13.066,
-          "subjectReturn": -0.195762,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -41.3632,
+          "subjectReturn": -0.473244,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -524,14 +524,14 @@
       },
       "FETH": {
         "state": "current",
-        "read": "20.6pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "39.9pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -20.6,
-          "subjectReturn": -0.271102,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -39.8797,
+          "subjectReturn": -0.458409,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -540,14 +540,14 @@
       },
       "GLD": {
         "state": "current",
-        "read": "14.3pp behind SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "10.2pp behind SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": -14.3184,
-          "subjectReturn": -0.208286,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": -10.2018,
+          "subjectReturn": -0.16163,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -556,14 +556,14 @@
       },
       "XLE": {
         "state": "current",
-        "read": "2.2pp ahead of SPY over 63 sessions.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "read": "2.1pp ahead of SPY over 63 sessions.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "relativeReturnPoints": 2.189,
-          "subjectReturn": -0.043212,
-          "benchmarkReturn": -0.065102,
+          "relativeReturnPoints": 2.1027,
+          "subjectReturn": -0.038585,
+          "benchmarkReturn": -0.059612,
           "benchmark": "SPY",
           "window": 63
         },
@@ -573,34 +573,24 @@
     },
     "options-structure-lab": {
       "MSFT": {
-        "state": "current",
-        "read": "Options imply a 3.8% move by 2026-11-20.",
-        "asOf": "2026-11-19T00:00:00.000Z",
+        "state": "stale",
+        "read": "Options imply a 1.8% move by 2026-12-18.",
+        "asOf": "2026-11-27T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
-        "gapReason": null,
+        "gapReason": "chain snapshot is 21 days old",
         "metrics": {
-          "impliedVol": 0.51045,
-          "impliedMovePct": 3.7785,
-          "expiry": "2026-11-20",
-          "daysToExpiry": 2,
+          "impliedVol": 0.35015,
+          "impliedMovePct": 1.8328,
+          "expiry": "2026-12-18",
+          "daysToExpiry": 1,
           "atTheMoneyContracts": 4
         },
         "domainId": "options",
         "ownerDeepLink": "options-structure-lab.html#power"
       },
       "QQQ": {
-        "state": "current",
-        "read": "Options imply a 3.1% move by 2026-11-19.",
-        "asOf": "2026-11-19T00:00:00.000Z",
-        "provenance": "same-origin-snapshot",
-        "gapReason": null,
-        "metrics": {
-          "impliedVol": 0.59725,
-          "impliedMovePct": 3.1261,
-          "expiry": "2026-11-19",
-          "daysToExpiry": 1,
-          "atTheMoneyContracts": 4
-        },
+        "state": "unavailable",
+        "gapReason": "every committed expiry for QQQ is already past 2026-12-18",
         "domainId": "options",
         "ownerDeepLink": "options-structure-lab.html#power"
       },

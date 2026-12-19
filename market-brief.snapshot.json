@@ -1,26 +1,26 @@
 {
-  "asOf": "2026-12-19T16:00:00.000Z",
-  "generatedAt": "2026-12-19T19:36:31.520Z",
-  "window": "morning",
+  "asOf": "2026-12-19T22:00:00.000Z",
+  "generatedAt": "2026-12-19T21:30:58.075Z",
+  "window": "after-hours",
   "marketClosed": true,
   "nextSessionDate": "2026-12-21",
   "dataFreshness": {
     "bars": {
-      "updated": "2026-12-19T19:30:46.826Z",
+      "updated": "2026-12-19T21:30:48.798Z",
       "symbolCount": 289,
       "expectedSessionDate": "2026-12-18",
       "refreshDate": "2026-12-19",
-      "refreshWindow": "pre-close",
+      "refreshWindow": "after-hours",
       "freshSymbolCount": 289,
       "carriedSymbolCount": 0,
       "missingSymbolCount": 0
     },
     "options": {
-      "updated": "2026-12-19T19:36:26.028Z",
+      "updated": "2026-12-19T21:30:52.016Z",
       "symbolCount": 22,
       "expectedSessionDate": null,
       "refreshDate": "2026-12-19",
-      "refreshWindow": null,
+      "refreshWindow": "after-hours",
       "freshSymbolCount": 22,
       "carriedSymbolCount": 0,
       "missingSymbolCount": 0
@@ -627,7 +627,7 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-19T19:36:29.888Z",
+      "asOf": "2026-12-19T21:30:56.503Z",
       "read": "Rotate toward XLK as XLI weakens.",
       "metrics": {
         "into": {
@@ -1341,7 +1341,7 @@
           "benchmarkReturn": -0.07302890999403977,
           "usdRelativeReturn": 0.16416289285889163,
           "asOf": "2026-12-18T00:00:00.000Z",
-          "computedAt": "2026-12-19T19:36:29.982Z",
+          "computedAt": "2026-12-19T21:30:56.587Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1932,7 +1932,7 @@
           "interaction": 0.00200786560706994,
           "relationship": "Joint Support",
           "asOf": "2026-12-18T00:00:00.000Z",
-          "computedAt": "2026-12-19T19:36:29.982Z",
+          "computedAt": "2026-12-19T21:30:56.587Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1956,7 +1956,7 @@
               "usdLeadership": {
                 "asOf": "2026-12-18T00:00:00.000Z",
                 "benchmarkReturn": -0.07302890999403977,
-                "computedAt": "2026-12-19T19:36:29.982Z",
+                "computedAt": "2026-12-19T21:30:56.587Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2465,7 +2465,7 @@
                 "approximateLocalReturn": 0.05234466932883075,
                 "asOf": "2026-12-18T00:00:00.000Z",
                 "benchmarkReturnOnDecompositionDates": -0.05617595385917018,
-                "computedAt": "2026-12-19T19:36:29.982Z",
+                "computedAt": "2026-12-19T21:30:56.587Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
@@ -3059,7 +3059,7 @@
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-19T19:36:29.982Z",
+          "computedAt": "2026-12-19T21:30:56.587Z",
           "freshUntil": null
         }
       },
@@ -3390,12 +3390,12 @@
             "model": "bitcoin",
             "score": 0,
             "trend": "Downtrend",
-            "mom21": -20.75,
-            "mom63": -42.24,
-            "mom126": -25.41,
-            "vol": 56.41,
+            "mom21": -20.46,
+            "mom63": -42.02,
+            "mom126": -25.13,
+            "vol": 56.47,
             "maxDrawdown": 50.33,
-            "riskPenalty": 15.11,
+            "riskPenalty": 15.14,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
@@ -3408,7 +3408,7 @@
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 39.54086777104364,
+                "score": 39.43912021778972,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
@@ -3520,7 +3520,7 @@
           "xle63": -3.8584692326888437,
           "xli63": -2.353218084798403,
           "gld63": -16.16296346684831,
-          "btc63": -42.236165889805186,
+          "btc63": -42.018207885924,
           "dbc63": -10.46654868972533,
           "goldSilverRatio63": 29.815704905499917,
           "breadth": 12.5
@@ -3695,7 +3695,7 @@
     "options-structure-lab": {
       "id": "options-structure-lab",
       "asOf": "2026-12-18T16:00:00.000Z",
-      "read": "SPY sits in positive dealer gamma with the flip near 710.36; call wall 730, put wall 720, front expected move ±5.32.",
+      "read": "SPY sits in positive dealer gamma with the flip near 707.7; call wall 730, put wall 720, front expected move ±4.74.",
       "deepLink": "options-structure-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
@@ -3703,19 +3703,19 @@
         "symbol": "SPY",
         "spot": 728.59,
         "regime": "positive",
-        "flipLevel": 710.36,
-        "signedNetGEX": 4197482135.726,
+        "flipLevel": 707.7,
+        "signedNetGEX": 2075599771.3327,
         "callWall": 730,
         "putWall": 720,
-        "expectedMove": 5.32,
-        "atmIV": 0.1972,
+        "expectedMove": 4.74,
+        "atmIV": 0.0878,
         "expiriesPriced": 3
       }
     },
     "gamma-trading-lab": {
       "id": "gamma-trading-lab",
       "asOf": "2026-12-18T16:00:00.000Z",
-      "read": "SPY dealers are positive gamma — playbook pin-to-maxpain, conviction patient; flip 710.36, walls 720/730.",
+      "read": "SPY dealers are positive gamma — playbook pin-to-maxpain, conviction patient; flip 707.7, walls 720/730.",
       "deepLink": "gamma-trading-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
@@ -3725,9 +3725,9 @@
         "scenario": "pin-to-maxpain",
         "conviction": "patient",
         "hold": "same-session-fade",
-        "signedNetGEX": 4197482135.73,
+        "signedNetGEX": 2075599771.33,
         "flipPresent": true,
-        "flip": 710.36,
+        "flip": 707.7,
         "callWall": 730,
         "putWall": 720,
         "oviState": "unavailable",
@@ -3737,67 +3737,67 @@
     "options-flow-feed-lab": {
       "id": "options-flow-feed-lab",
       "asOf": "2026-12-18T16:00:00.000Z",
-      "read": "Option flow is call-heavy (leaning bullish) across 12 tickers: 2562 contracts clear the $250k premium bar inside 30 days; the most unusual is TSLA 390 calls at $60.3M on 11.6× its open interest.",
+      "read": "Option flow is call-heavy (leaning bullish) across 12 tickers: 2221 contracts clear the $250k premium bar inside 30 days; the most unusual is SPY 705 puts at $32.9M on 2.5× its open interest.",
       "deepLink": "options-flow-feed-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
       "metrics": {
         "tickers": 12,
-        "contractsFlagged": 2562,
+        "contractsFlagged": 2221,
         "windowDays": 30,
         "premiumThreshold": 250000,
         "lean": "call-heavy (leaning bullish)",
-        "callPremium": 8039314354,
-        "putPremium": 711102207,
-        "callFraction": 0.9187,
+        "callPremium": 3331610784.5,
+        "putPremium": 967014147,
+        "callFraction": 0.775,
         "netPremium": null,
-        "consideredCount": 25128,
-        "clearedCount": 844,
-        "clearedFraction": 0.0336,
-        "maxScore": 94,
+        "consideredCount": 22432,
+        "clearedCount": 598,
+        "clearedFraction": 0.0267,
+        "maxScore": 89,
         "top": [
           {
-            "ticker": "TSLA",
-            "type": "C",
-            "strike": 390,
-            "dte": 0,
-            "volume": 185665,
-            "openInterest": 15996,
-            "volOI": 11.607,
-            "premium": 60341125,
-            "iv": 73.52,
-            "score": 94
+            "ticker": "SPY",
+            "type": "P",
+            "strike": 705,
+            "dte": 28,
+            "volume": 70098,
+            "openInterest": 28295,
+            "volOI": 2.4774,
+            "premium": 32875962,
+            "iv": 17.27,
+            "score": 89
           },
           {
-            "ticker": "NVDA",
+            "ticker": "QQQ",
             "type": "C",
-            "strike": 140,
-            "dte": 0,
-            "volume": 533028,
-            "openInterest": 50071,
-            "volOI": 10.6454,
-            "premium": 77555574,
-            "iv": 64.86,
-            "score": 93
+            "strike": 670,
+            "dte": 3,
+            "volume": 49686,
+            "openInterest": 8565,
+            "volOI": 5.8011,
+            "premium": 40071759,
+            "iv": 7.84,
+            "score": 88
           },
           {
-            "ticker": "MSFT",
+            "ticker": "AVGO",
             "type": "C",
-            "strike": 450,
-            "dte": 0,
-            "volume": 41747,
-            "openInterest": 8798,
-            "volOI": 4.7451,
-            "premium": 10207141.5,
-            "iv": 55.16,
-            "score": 92
+            "strike": 310,
+            "dte": 3,
+            "volume": 4740,
+            "openInterest": 2471,
+            "volOI": 1.9183,
+            "premium": 38429550,
+            "iv": 0,
+            "score": 88
           }
         ]
       }
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-19T19:36:30.982Z",
+      "asOf": "2026-12-19T21:30:57.713Z",
       "read": "The AI-capex universe is dated 2026-06-30, 173 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3876,15 +3876,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-19T19:36:31.011Z",
+      "asOf": "2026-12-19T21:30:57.734Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-18e4cb11",
-        "evidenceIdentity": "fxe-v1-cdf7d4ac",
+        "ownerDecisionId": "fxo-v1-0d9e5548",
+        "evidenceIdentity": "fxe-v1-d2ab3daf",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -4007,8 +4007,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-18e4cb11",
-            "evidenceIdentity": "fxe-v1-cdf7d4ac",
+            "ownerDecisionId": "fxo-v1-0d9e5548",
+            "evidenceIdentity": "fxe-v1-d2ab3daf",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4128,7 +4128,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-cdf7d4ac",
+              "evidenceIdentity": "fxe-v1-d2ab3daf",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4153,7 +4153,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-19T19:36:31.011Z",
+          "computedAt": "2026-12-19T21:30:57.734Z",
           "freshUntil": null
         }
       }
@@ -4179,7 +4179,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-19T19:36:31.151Z",
+      "asOf": "2026-12-19T21:30:57.842Z",
       "read": "Leadership is broad — 87.95% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4325,7 +4325,7 @@
       "id": "options-flow-feed-lab",
       "deepLink": "options-flow-feed-lab.html",
       "status": "fresh-headless",
-      "reason": "Option flow is call-heavy (leaning bullish) across 12 tickers: 2562 contracts clear the $250k premium bar inside 30 days; the most unusual is TSLA 390 calls at $60.3M on 11.6× its open interest."
+      "reason": "Option flow is call-heavy (leaning bullish) across 12 tickers: 2221 contracts clear the $250k premium bar inside 30 days; the most unusual is SPY 705 puts at $32.9M on 2.5× its open interest."
     },
     {
       "id": "intraday-tape-lab",
@@ -4343,13 +4343,13 @@
       "id": "options-structure-lab",
       "deepLink": "options-structure-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY sits in positive dealer gamma with the flip near 710.36; call wall 730, put wall 720, front expected move ±5.32."
+      "reason": "SPY sits in positive dealer gamma with the flip near 707.7; call wall 730, put wall 720, front expected move ±4.74."
     },
     {
       "id": "gamma-trading-lab",
       "deepLink": "gamma-trading-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY dealers are positive gamma — playbook pin-to-maxpain, conviction patient; flip 710.36, walls 720/730."
+      "reason": "SPY dealers are positive gamma — playbook pin-to-maxpain, conviction patient; flip 707.7, walls 720/730."
     },
     {
       "id": "sector-research-lab",

@@ -1,7 +1,7 @@
 {
   "contractVersion": "public-owner-reads/v1",
-  "generatedAt": "2026-12-18T22:02:16.307Z",
-  "asOf": "2026-12-18",
+  "generatedAt": "2026-12-19T12:00:54.218Z",
+  "asOf": "2026-12-19",
   "source": "committed same-origin snapshots via rlmetrics",
   "tickers": [
     "MSFT",
@@ -573,24 +573,34 @@
     },
     "options-structure-lab": {
       "MSFT": {
-        "state": "stale",
-        "read": "Options imply a 1.8% move by 2026-12-18.",
-        "asOf": "2026-11-27T00:00:00.000Z",
+        "state": "current",
+        "read": "Options imply a 1.9% move by 2026-12-21.",
+        "asOf": "2026-12-18T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
-        "gapReason": "chain snapshot is 21 days old",
+        "gapReason": null,
         "metrics": {
-          "impliedVol": 0.35015,
-          "impliedMovePct": 1.8328,
-          "expiry": "2026-12-18",
-          "daysToExpiry": 1,
+          "impliedVol": 0.205175,
+          "impliedMovePct": 1.8601,
+          "expiry": "2026-12-21",
+          "daysToExpiry": 3,
           "atTheMoneyContracts": 4
         },
         "domainId": "options",
         "ownerDeepLink": "options-structure-lab.html#power"
       },
       "QQQ": {
-        "state": "unavailable",
-        "gapReason": "every committed expiry for QQQ is already past 2026-12-18",
+        "state": "current",
+        "read": "Options imply a 1.0% move by 2026-12-21.",
+        "asOf": "2026-12-18T00:00:00.000Z",
+        "provenance": "same-origin-snapshot",
+        "gapReason": null,
+        "metrics": {
+          "impliedVol": 0.106375,
+          "impliedMovePct": 0.9644,
+          "expiry": "2026-12-21",
+          "daysToExpiry": 3,
+          "atTheMoneyContracts": 4
+        },
         "domainId": "options",
         "ownerDeepLink": "options-structure-lab.html#power"
       },

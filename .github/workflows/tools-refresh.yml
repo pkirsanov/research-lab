@@ -40,7 +40,20 @@ jobs:
         # run's own fetch, not whatever the last local refresh left committed. The fetcher is
         # best-effort (it exits 0 and carries the last-good snapshot forward on failure), so an
         # upstream outage degrades the data rather than blocking the deploy.
-        run: node scripts/fetch-options.mjs
+        run: |
+          node - <<'EOF'
+          const UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
+          for (const host of ['query2.finance.yahoo.com','query1.finance.yahoo.com']) {
+            try {
+              const w = await fetch(`https://${host}/v8/finance/chart/SPY?interval=1d&range=1d`, {headers:{'User-Agent':UA}});
+              const sc = typeof w.headers.getSetCookie==='function'? w.headers.getSetCookie():[];
+              console.log('DIAG', host, 'chart', w.status, 'setcookie', JSON.stringify(sc).slice(0,160));
+              const c = await fetch(`https://${host}/v1/test/getcrumb`, {headers:{'User-Agent':UA}});
+              console.log('DIAG', host, 'crumb', c.status, JSON.stringify((await c.text()).slice(0,120)));
+            } catch(e){ console.log('DIAG', host, 'ERR', e.message); }
+          }
+          EOF
+          node scripts/fetch-options.mjs
         continue-on-error: true
       - name: Refresh brief data
         run: |

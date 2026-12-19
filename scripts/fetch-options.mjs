@@ -4,12 +4,21 @@
  * Options Structure Lab.
  *
  * Runs SERVER-SIDE in CI (GitHub Actions), where the browser CORS restriction
- * does not apply, so it can read CBOE's free delayed-quotes feed directly and
+ * does not apply, so it can read a public delayed-quote feed directly and
  * attach the canonical rows from data/bars/. It trims each chain and writes compact
  * JSON into data/options/<TICKER>.json. The Pages deploy then serves those files
  * from the site's OWN origin (<site-root>/data/options/...),
  * so the browser reads them with no CORS and no external proxy — immune to any
  * DNS filtering of public proxy services.
+ *
+ * Upstream order is CBOE first, Yahoo second. CBOE's delayed-quotes feed is the
+ * richer source (per-contract IV, OI, bid/ask/last in one response) but it sits
+ * behind Cloudflare and answers 403 to non-browser clients from every network
+ * this project has measured — the runner included. Yahoo's v7 options endpoint is
+ * the source the universe file and the page's own browser fallback already name,
+ * and it answers from the runner network, so it is the fallback that actually
+ * carries a rebuild. Yahoo requires a crumb+cookie pair on v7 (the v8 chart
+ * endpoint used by fetch-bars.mjs needs neither, which is why bars never hit this).
  *
  * Best-effort by design: a failing ticker is skipped and the process still
  * exits 0 so a data hiccup never blocks the site deploy.
@@ -60,6 +69,99 @@ async function getJSON(url) {
   const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (research-lab options snapshot)' } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r.json();
+}
+
+/* ── Yahoo v7 options: crumb + cookie bootstrap ──────────────────────────────────────────────────
+   v7/finance/options answers 401 "Invalid Crumb" without a crumb, and the crumb endpoint answers
+   "Invalid Cookie" without a session cookie. The chart endpoint sets no cookie, so the cookie has
+   to come from a host that does. Both halves are cached for the life of the process: one crumb
+   serves every ticker, and re-bootstrapping per ticker is what draws Yahoo's rate limiter. */
+const YAHOO_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
+const YAHOO_HOSTS = ['query2.finance.yahoo.com', 'query1.finance.yahoo.com'];
+let yahooAuth = null;          // { crumb, cookie } once resolved
+let yahooAuthFailed = false;   // a failed bootstrap is not retried per ticker
+
+function setCookies(headers, jar) {
+  const raw = typeof headers.getSetCookie === 'function' ? headers.getSetCookie() : [];
+  for (const line of (raw.length ? raw : [headers.get('set-cookie')]).filter(Boolean)) {
+    const pair = String(line).split(';')[0];
+    if (pair && pair.includes('=')) jar.set(pair.split('=')[0].trim(), pair.split('=').slice(1).join('='));
+  }
+}
+
+async function bootstrapYahooAuth() {
+  for (const host of YAHOO_HOSTS) {
+    const jar = new Map();
+    try {
+      // Warm the session on the chart endpoint first: it is the same host family and needs no crumb.
+      const warm = await fetch(`https://${host}/v8/finance/chart/SPY?interval=1d&range=1d`,
+        { headers: { 'User-Agent': YAHOO_UA } });
+      setCookies(warm.headers, jar);
+      const crumbRes = await fetch(`https://${host}/v1/test/getcrumb`,
+        { headers: { 'User-Agent': YAHOO_UA, ...(jar.size ? { Cookie: [...jar].map(([k, v]) => `${k}=${v}`).join('; ') } : {}) } });
+      const crumb = (await crumbRes.text()).trim();
+      // A crumb is a short opaque token; an error body or an empty string is not one.
+      if (crumbRes.ok && crumb && crumb.length < 64 && !crumb.startsWith('{')) {
+        return { crumb, cookie: [...jar].map(([k, v]) => `${k}=${v}`).join('; ') };
+      }
+    } catch { /* try the next host */ }
+  }
+  return null;
+}
+
+async function yahooAuthPair() {
+  if (yahooAuth) return yahooAuth;
+  if (yahooAuthFailed) return null;
+  yahooAuth = await bootstrapYahooAuth();
+  if (!yahooAuth) yahooAuthFailed = true;
+  return yahooAuth;
+}
+
+async function getYahooOptions(sym) {
+  const auth = await yahooAuthPair();
+  if (!auth) throw new Error('yahoo crumb unavailable');
+  const headers = { 'User-Agent': YAHOO_UA };
+  if (auth.cookie) headers.Cookie = auth.cookie;
+  const url = `https://query2.finance.yahoo.com/v7/finance/options/${encodeURIComponent(sym)}?crumb=${encodeURIComponent(auth.crumb)}`;
+  const r = await fetch(url, { headers });
+  if (!r.ok) throw new Error('yahoo HTTP ' + r.status);
+  return r.json();
+}
+
+// Yahoo v7 → the same compact {spot, asof, exps, o:[{e,t,k,iv,oi,v,b,a,l}]} the CBOE path emits,
+// so every downstream reader (parsePagesChain, the owner state, the anomaly model) sees one shape.
+// Expiry arrives as a unix second; the CBOE path stores epoch seconds too.
+function trimYahoo(j) {
+  const res = j && j.optionChain && Array.isArray(j.optionChain.result) ? j.optionChain.result[0] : null;
+  if (!res) return null;
+  const spot = res.quote && isFinite(res.quote.regularMarketPrice) ? res.quote.regularMarketPrice : null;
+  const now = Date.now() / 1000;
+  const rows = [];
+  const expSet = new Set();
+  for (const opt of (Array.isArray(res.options) ? res.options : [])) {
+    const ep = Math.floor(opt.expirationDate);
+    if (!isFinite(ep) || ep < now - 86400) continue;                        // drop expired
+    for (const [side, t] of [['calls', 'C'], ['puts', 'P']]) {
+      for (const r of (Array.isArray(opt[side]) ? opt[side] : [])) {
+        const k = +r.strike;
+        if (!isFinite(k)) continue;
+        if (spot > 0 && Math.abs(k - spot) > spot * STRIKE_PCT) continue;    // trim wings
+        rows.push({ ep, t, k, r });
+        expSet.add(ep);
+      }
+    }
+  }
+  const exps = [...expSet].sort((a, b) => a - b).slice(0, MAX_EXP);
+  const keep = new Set(exps);
+  const o = rows.filter(x => keep.has(x.ep)).map(x => ({
+    e: x.ep, t: x.t, k: x.k,
+    iv: +x.r.impliedVolatility || 0, oi: +x.r.openInterest || 0, v: +x.r.volume || 0,
+    b: +x.r.bid || 0, a: +x.r.ask || 0, l: +x.r.lastPrice || 0
+  }));
+  if (!o.length) return null;
+  const asof = res.quote && isFinite(res.quote.regularMarketTime)
+    ? new Date(res.quote.regularMarketTime * 1000).toISOString() : null;
+  return { spot, asof, exps, o };
 }
 
 // currently-deployed snapshot for a ticker, used as a last-good fallback so a
@@ -138,7 +240,23 @@ async function refreshEntry(entry) {
     return { sym: id, spot: existing.spot, asof: existing.asof, exps, n: existing.o.length, bars: Array.isArray(existing.bars) ? existing.bars.length : 0, cached: true };
   }
   try {
-    const chain = trimCBOE(await getJSON('https://cdn.cboe.com/api/global/delayed_quotes/options/' + cboeSymbol(id, entry.alt) + '.json'));
+    // CBOE first: richer per-contract fields. Yahoo second: the source the universe file and the
+    // page's own browser fallback name, and the one that answers from the runner network.
+    let chain = null;
+    let via = 'cboe';
+    try {
+      chain = trimCBOE(await getJSON('https://cdn.cboe.com/api/global/delayed_quotes/options/' + cboeSymbol(id, entry.alt) + '.json'));
+    } catch (err) {
+      console.log('cboe ' + id + ' failed (' + ((err && err.message) || err) + '); trying yahoo');
+    }
+    if (!chain || !chain.o.length) {
+      try {
+        chain = trimYahoo(await getYahooOptions(yahooSymbol(id, entry.alt)));
+        via = 'yahoo';
+      } catch (err) {
+        console.log('yahoo ' + id + ' failed (' + ((err && err.message) || err) + ')');
+      }
+    }
     if (!chain || !chain.o.length) {
       const carried = await carryForward(id);
       if (!carried) console.log('skip ' + id + ' (no chain, no last-good)');
@@ -146,10 +264,10 @@ async function refreshEntry(entry) {
     }
 
     const bars = canonicalBars(id, entry.alt);
-    const rec = { sym: id, spot: chain.spot, asof: chain.asof, fetched: new Date().toISOString(), refreshDate: CACHE_DATE, refreshWindow: CACHE_WINDOW, o: chain.o };
+    const rec = { sym: id, spot: chain.spot, asof: chain.asof, fetched: new Date().toISOString(), refreshDate: CACHE_DATE, refreshWindow: CACHE_WINDOW, source: via, o: chain.o };
     if (bars) rec.bars = bars;
     writeFileSync(OUT_DIR + '/' + id + '.json', JSON.stringify(rec));
-    console.log('ok   ' + id + '  spot=' + chain.spot + '  exps=' + chain.exps.length + '  contracts=' + chain.o.length + (bars ? ('  bars=' + bars.length + ' (canonical)') : '  (no canonical bars)'));
+    console.log('ok   ' + id + '  via=' + via + '  spot=' + chain.spot + '  exps=' + chain.exps.length + '  contracts=' + chain.o.length + (bars ? ('  bars=' + bars.length + ' (canonical)') : '  (no canonical bars)'));
     return { sym: id, spot: chain.spot, asof: chain.asof, exps: chain.exps.length, n: chain.o.length, bars: bars ? bars.length : 0 };
   } catch (err) {
     const carried = await carryForward(id);

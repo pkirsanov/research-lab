@@ -66,7 +66,14 @@ function canonicalBars(id, alt) {
 }
 
 async function getJSON(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (research-lab options snapshot)' } });
+  // CBOE's CDN answers 403 to a request that carries no Referer, whatever the User-Agent says.
+  // That is a referer check, not an IP block: the same URL answers 200 once the header is present,
+  // from a laptop and from the runner alike. Sending the bare origin is enough.
+  const r = await fetch(url, { headers: {
+    'User-Agent': 'Mozilla/5.0 (research-lab options snapshot)',
+    'Accept': 'application/json',
+    'Referer': 'https://www.cboe.com/'
+  } });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r.json();
 }

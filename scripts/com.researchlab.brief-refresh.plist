@@ -57,7 +57,7 @@
       <key>BRIEF_NARRATIVE_PROFILE</key>
       <string>local-omlx</string>
       <key>BRIEF_NARRATIVE_OMLX_BASE_URL</key>
-      <string>http://127.0.0.1:8000</string>
+      <string>http://127.0.0.1:8001</string>
       <key>BRIEF_SCHEDULE_DUE_ONLY</key>
       <string>1</string>
     </dict>

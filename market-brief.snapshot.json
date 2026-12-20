@@ -1,12 +1,12 @@
 {
   "asOf": "2026-12-19T22:00:00.000Z",
-  "generatedAt": "2026-12-20T00:13:56.953Z",
+  "generatedAt": "2026-12-20T03:56:08.311Z",
   "window": "after-hours",
   "marketClosed": true,
   "nextSessionDate": "2026-12-21",
   "dataFreshness": {
     "bars": {
-      "updated": "2026-12-19T21:30:48.798Z",
+      "updated": "2026-12-20T03:55:58.544Z",
       "symbolCount": 289,
       "expectedSessionDate": "2026-12-18",
       "refreshDate": "2026-12-19",
@@ -16,11 +16,11 @@
       "missingSymbolCount": 0
     },
     "options": {
-      "updated": "2026-12-20T00:13:51.860Z",
+      "updated": "2026-12-20T03:56:01.784Z",
       "symbolCount": 22,
       "expectedSessionDate": null,
       "refreshDate": "2026-12-19",
-      "refreshWindow": null,
+      "refreshWindow": "after-hours",
       "freshSymbolCount": 22,
       "carriedSymbolCount": 0,
       "missingSymbolCount": 0
@@ -627,7 +627,7 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-20T00:13:55.492Z",
+      "asOf": "2026-12-20T03:56:05.970Z",
       "read": "Rotate toward XLK as XLI weakens.",
       "metrics": {
         "into": {
@@ -1341,7 +1341,7 @@
           "benchmarkReturn": -0.07302890999403977,
           "usdRelativeReturn": 0.16416289285889163,
           "asOf": "2026-12-18T00:00:00.000Z",
-          "computedAt": "2026-12-20T00:13:55.576Z",
+          "computedAt": "2026-12-20T03:56:06.068Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1351,7 +1351,7 @@
           "horizonSessions": 63,
           "observationSet": {
             "contractVersion": "rlfx-observation-set/v1",
-            "setId": "set-v1-f50cbe3a",
+            "setId": "set-v1-c3e44ead",
             "purpose": "global-decomposition",
             "horizonSessions": 63,
             "legs": [
@@ -1377,10 +1377,18 @@
                 "subject": "INR/USD",
                 "orientation": "fx",
                 "adjustment": "adjusted-close",
-                "validDateCount": 327
+                "validDateCount": 519
               }
             ],
             "alignedRows": [
+              {
+                "date": "2026-09-10",
+                "values": {
+                  "etf": 48.11000061035156,
+                  "benchmark": 157.71014404296875,
+                  "fx": 0.010449920951106086
+                }
+              },
               {
                 "date": "2026-09-14",
                 "values": {
@@ -1478,14 +1486,6 @@
                 }
               },
               {
-                "date": "2026-10-02",
-                "values": {
-                  "etf": 46.52000045776367,
-                  "benchmark": 159.00131225585938,
-                  "fx": 0.010384215662615668
-                }
-              },
-              {
                 "date": "2026-10-05",
                 "values": {
                   "etf": 46.56999969482422,
@@ -1518,19 +1518,11 @@
                 }
               },
               {
-                "date": "2026-10-09",
-                "values": {
-                  "etf": 46.029998779296875,
-                  "benchmark": 159.80580139160156,
-                  "fx": 0.010334848883034115
-                }
-              },
-              {
                 "date": "2026-10-12",
                 "values": {
                   "etf": 46.36000061035156,
                   "benchmark": 159.5376434326172,
-                  "fx": 0.010442773367709162
+                  "fx": 0.010441039773724365
                 }
               },
               {
@@ -1555,14 +1547,6 @@
                   "etf": 47.95000076293945,
                   "benchmark": 158.14715576171875,
                   "fx": 0.010579233878860056
-                }
-              },
-              {
-                "date": "2026-10-16",
-                "values": {
-                  "etf": 47.65999984741211,
-                  "benchmark": 156.66729736328125,
-                  "fx": 0.010531859211592245
                 }
               },
               {
@@ -1598,19 +1582,11 @@
                 }
               },
               {
-                "date": "2026-10-23",
-                "values": {
-                  "etf": 46.459999084472656,
-                  "benchmark": 155.7336883544922,
-                  "fx": 0.010534077707629354
-                }
-              },
-              {
                 "date": "2026-10-26",
                 "values": {
                   "etf": 46.59000015258789,
                   "benchmark": 156.4984588623047,
-                  "fx": 0.010506960524668254
+                  "fx": 0.01053318968918765
                 }
               },
               {
@@ -1650,7 +1626,7 @@
                 "values": {
                   "etf": 48.45000076293945,
                   "benchmark": 154.78021240234375,
-                  "fx": 0.010538518352115092
+                  "fx": 0.010536852777644688
                 }
               },
               {
@@ -1690,7 +1666,7 @@
                 "values": {
                   "etf": 51.40999984741211,
                   "benchmark": 155.28675842285156,
-                  "fx": 0.010647359662435027
+                  "fx": 0.010649287044076992
                 }
               },
               {
@@ -1699,6 +1675,14 @@
                   "etf": 51.720001220703125,
                   "benchmark": 154.56170654296875,
                   "fx": 0.01064432207942393
+                }
+              },
+              {
+                "date": "2026-11-11",
+                "values": {
+                  "etf": 51.59000015258789,
+                  "benchmark": 156.35939025878906,
+                  "fx": 0.010646792307783533
                 }
               },
               {
@@ -1722,7 +1706,15 @@
                 "values": {
                   "etf": 51.560001373291016,
                   "benchmark": 151.95953369140625,
-                  "fx": 0.010648266171558686
+                  "fx": 0.010611430749914002
+                }
+              },
+              {
+                "date": "2026-11-17",
+                "values": {
+                  "etf": 51.900001525878906,
+                  "benchmark": 150.31080627441406,
+                  "fx": 0.010642475993085704
                 }
               },
               {
@@ -1814,6 +1806,14 @@
                 }
               },
               {
+                "date": "2026-12-04",
+                "values": {
+                  "etf": 52.59000015258789,
+                  "benchmark": 150.35055541992188,
+                  "fx": 0.01084010840108401
+                }
+              },
+              {
                 "date": "2026-12-07",
                 "values": {
                   "etf": 52.97999954223633,
@@ -1896,14 +1896,14 @@
             ],
             "coverage": {
               "requiredRowCount": 64,
-              "commonRowCount": 272,
-              "earliestCommonDate": "2025-10-13",
+              "commonRowCount": 445,
+              "earliestCommonDate": "2024-12-19",
               "latestCommonDate": "2026-12-18",
               "unmatchedNewerDates": {
                 "etf": [],
                 "benchmark": [],
                 "fx": [
-                  "2026-12-19"
+                  "2026-12-20"
                 ]
               },
               "duplicateDatesDropped": {
@@ -1922,17 +1922,17 @@
             },
             "state": "aligned"
           },
-          "usdReturnOnDecompositionDates": 0.09271108477134749,
-          "benchmarkReturnOnDecompositionDates": -0.05617595385917018,
-          "usdRelativeReturnOnDecompositionDates": 0.14888703863051767,
-          "fxReturn": 0.03835854983544684,
-          "approximateLocalReturn": 0.05234466932883075,
-          "approximateLocalRelativeReturn": 0.10852062318800093,
-          "translation": 0.040366415442516734,
-          "interaction": 0.00200786560706994,
+          "usdReturnOnDecompositionDates": 0.09997916228583059,
+          "benchmarkReturnOnDecompositionDates": -0.05516544030143311,
+          "usdRelativeReturnOnDecompositionDates": 0.1551446025872637,
+          "fxReturn": 0.03683192857118667,
+          "approximateLocalReturn": 0.0609040211576668,
+          "approximateLocalRelativeReturn": 0.11606946145909991,
+          "translation": 0.03907514112816379,
+          "interaction": 0.0022432125569772253,
           "relationship": "Joint Support",
           "asOf": "2026-12-18T00:00:00.000Z",
-          "computedAt": "2026-12-20T00:13:55.576Z",
+          "computedAt": "2026-12-20T03:56:06.068Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1956,7 +1956,7 @@
               "usdLeadership": {
                 "asOf": "2026-12-18T00:00:00.000Z",
                 "benchmarkReturn": -0.07302890999403977,
-                "computedAt": "2026-12-20T00:13:55.576Z",
+                "computedAt": "2026-12-20T03:56:06.068Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2461,22 +2461,30 @@
                 "usdRelativeReturn": 0.16416289285889163
               },
               "decomposition": {
-                "approximateLocalRelativeReturn": 0.10852062318800093,
-                "approximateLocalReturn": 0.05234466932883075,
+                "approximateLocalRelativeReturn": 0.11606946145909991,
+                "approximateLocalReturn": 0.0609040211576668,
                 "asOf": "2026-12-18T00:00:00.000Z",
-                "benchmarkReturnOnDecompositionDates": -0.05617595385917018,
-                "computedAt": "2026-12-20T00:13:55.576Z",
+                "benchmarkReturnOnDecompositionDates": -0.05516544030143311,
+                "computedAt": "2026-12-20T03:56:06.068Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
-                "fxReturn": 0.03835854983544684,
+                "fxReturn": 0.03683192857118667,
                 "horizonSessions": 63,
-                "interaction": 0.00200786560706994,
+                "interaction": 0.0022432125569772253,
                 "limitations": [
                   "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
                 ],
                 "observationSet": {
                   "alignedRows": [
+                    {
+                      "date": "2026-09-10",
+                      "values": {
+                        "benchmark": 157.71014404296875,
+                        "etf": 48.11000061035156,
+                        "fx": 0.010449920951106086
+                      }
+                    },
                     {
                       "date": "2026-09-14",
                       "values": {
@@ -2574,14 +2582,6 @@
                       }
                     },
                     {
-                      "date": "2026-10-02",
-                      "values": {
-                        "benchmark": 159.00131225585938,
-                        "etf": 46.52000045776367,
-                        "fx": 0.010384215662615668
-                      }
-                    },
-                    {
                       "date": "2026-10-05",
                       "values": {
                         "benchmark": 160.01437377929688,
@@ -2614,19 +2614,11 @@
                       }
                     },
                     {
-                      "date": "2026-10-09",
-                      "values": {
-                        "benchmark": 159.80580139160156,
-                        "etf": 46.029998779296875,
-                        "fx": 0.010334848883034115
-                      }
-                    },
-                    {
                       "date": "2026-10-12",
                       "values": {
                         "benchmark": 159.5376434326172,
                         "etf": 46.36000061035156,
-                        "fx": 0.010442773367709162
+                        "fx": 0.010441039773724365
                       }
                     },
                     {
@@ -2651,14 +2643,6 @@
                         "benchmark": 158.14715576171875,
                         "etf": 47.95000076293945,
                         "fx": 0.010579233878860056
-                      }
-                    },
-                    {
-                      "date": "2026-10-16",
-                      "values": {
-                        "benchmark": 156.66729736328125,
-                        "etf": 47.65999984741211,
-                        "fx": 0.010531859211592245
                       }
                     },
                     {
@@ -2694,19 +2678,11 @@
                       }
                     },
                     {
-                      "date": "2026-10-23",
-                      "values": {
-                        "benchmark": 155.7336883544922,
-                        "etf": 46.459999084472656,
-                        "fx": 0.010534077707629354
-                      }
-                    },
-                    {
                       "date": "2026-10-26",
                       "values": {
                         "benchmark": 156.4984588623047,
                         "etf": 46.59000015258789,
-                        "fx": 0.010506960524668254
+                        "fx": 0.01053318968918765
                       }
                     },
                     {
@@ -2746,7 +2722,7 @@
                       "values": {
                         "benchmark": 154.78021240234375,
                         "etf": 48.45000076293945,
-                        "fx": 0.010538518352115092
+                        "fx": 0.010536852777644688
                       }
                     },
                     {
@@ -2786,7 +2762,7 @@
                       "values": {
                         "benchmark": 155.28675842285156,
                         "etf": 51.40999984741211,
-                        "fx": 0.010647359662435027
+                        "fx": 0.010649287044076992
                       }
                     },
                     {
@@ -2795,6 +2771,14 @@
                         "benchmark": 154.56170654296875,
                         "etf": 51.720001220703125,
                         "fx": 0.01064432207942393
+                      }
+                    },
+                    {
+                      "date": "2026-11-11",
+                      "values": {
+                        "benchmark": 156.35939025878906,
+                        "etf": 51.59000015258789,
+                        "fx": 0.010646792307783533
                       }
                     },
                     {
@@ -2818,7 +2802,15 @@
                       "values": {
                         "benchmark": 151.95953369140625,
                         "etf": 51.560001373291016,
-                        "fx": 0.010648266171558686
+                        "fx": 0.010611430749914002
+                      }
+                    },
+                    {
+                      "date": "2026-11-17",
+                      "values": {
+                        "benchmark": 150.31080627441406,
+                        "etf": 51.900001525878906,
+                        "fx": 0.010642475993085704
                       }
                     },
                     {
@@ -2910,6 +2902,14 @@
                       }
                     },
                     {
+                      "date": "2026-12-04",
+                      "values": {
+                        "benchmark": 150.35055541992188,
+                        "etf": 52.59000015258789,
+                        "fx": 0.01084010840108401
+                      }
+                    },
+                    {
                       "date": "2026-12-07",
                       "values": {
                         "benchmark": 148.96006774902344,
@@ -2992,20 +2992,20 @@
                   ],
                   "contractVersion": "rlfx-observation-set/v1",
                   "coverage": {
-                    "commonRowCount": 272,
+                    "commonRowCount": 445,
                     "duplicateDatesDropped": {
                       "benchmark": 0,
                       "etf": 0,
                       "fx": 0
                     },
-                    "earliestCommonDate": "2025-10-13",
+                    "earliestCommonDate": "2024-12-19",
                     "latestCommonDate": "2026-12-18",
                     "requiredRowCount": 64,
                     "unmatchedNewerDates": {
                       "benchmark": [],
                       "etf": [],
                       "fx": [
-                        "2026-12-19"
+                        "2026-12-20"
                       ]
                     }
                   },
@@ -3033,7 +3033,7 @@
                       "observationId": "fx:INR",
                       "orientation": "fx",
                       "subject": "INR/USD",
-                      "validDateCount": 327
+                      "validDateCount": 519
                     }
                   ],
                   "lineage": {
@@ -3045,21 +3045,21 @@
                     "uniqueRelationshipIds": []
                   },
                   "purpose": "global-decomposition",
-                  "setId": "set-v1-f50cbe3a",
+                  "setId": "set-v1-c3e44ead",
                   "state": "aligned"
                 },
                 "relationship": "Joint Support",
                 "state": "ready",
-                "translation": 0.040366415442516734,
-                "usdRelativeReturnOnDecompositionDates": 0.14888703863051767,
-                "usdReturnOnDecompositionDates": 0.09271108477134749
+                "translation": 0.03907514112816379,
+                "usdRelativeReturnOnDecompositionDates": 0.1551446025872637,
+                "usdReturnOnDecompositionDates": 0.09997916228583059
               }
             },
             "unavailableStates": [],
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-20T00:13:55.576Z",
+          "computedAt": "2026-12-20T03:56:06.068Z",
           "freshUntil": null
         }
       },
@@ -3390,12 +3390,12 @@
             "model": "bitcoin",
             "score": 0,
             "trend": "Downtrend",
-            "mom21": -20.46,
-            "mom63": -42.02,
-            "mom126": -25.13,
-            "vol": 56.47,
+            "mom21": -21.76,
+            "mom63": -42.97,
+            "mom126": -26.35,
+            "vol": 56.24,
             "maxDrawdown": 50.33,
-            "riskPenalty": 15.14,
+            "riskPenalty": 15.05,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
@@ -3408,11 +3408,11 @@
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 39.43912021778972,
+                "score": 39.79399650536346,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
-            "asOf": "2026-12-19T00:00:00.000Z"
+            "asOf": "2026-12-20T00:00:00.000Z"
           },
           "IBIT": {
             "ticker": "IBIT",
@@ -3520,7 +3520,7 @@
           "xle63": -3.8584692326888437,
           "xli63": -2.353218084798403,
           "gld63": -16.16296346684831,
-          "btc63": -42.018207885924,
+          "btc63": -42.9658204948394,
           "dbc63": -10.46654868972533,
           "goldSilverRatio63": 29.815704905499917,
           "breadth": 12.5
@@ -3797,7 +3797,7 @@
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-20T00:13:56.599Z",
+      "asOf": "2026-12-20T03:56:07.940Z",
       "read": "The AI-capex universe is dated 2026-06-30, 173 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3876,15 +3876,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-20T00:13:56.624Z",
+      "asOf": "2026-12-20T03:56:07.966Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-81d1d0b8",
-        "evidenceIdentity": "fxe-v1-4d816524",
+        "ownerDecisionId": "fxo-v1-d4cb521b",
+        "evidenceIdentity": "fxe-v1-211ba838",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -4007,8 +4007,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-81d1d0b8",
-            "evidenceIdentity": "fxe-v1-4d816524",
+            "ownerDecisionId": "fxo-v1-d4cb521b",
+            "evidenceIdentity": "fxe-v1-211ba838",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4128,7 +4128,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-4d816524",
+              "evidenceIdentity": "fxe-v1-211ba838",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4153,7 +4153,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-20T00:13:56.624Z",
+          "computedAt": "2026-12-20T03:56:07.966Z",
           "freshUntil": null
         }
       }
@@ -4179,7 +4179,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-20T00:13:56.744Z",
+      "asOf": "2026-12-20T03:56:08.077Z",
       "read": "Leadership is broad — 87.95% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",

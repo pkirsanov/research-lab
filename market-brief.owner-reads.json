@@ -1,6 +1,6 @@
 {
   "contractVersion": "public-owner-reads/v1",
-  "generatedAt": "2026-12-23T02:32:38.251Z",
+  "generatedAt": "2026-12-23T12:01:10.410Z",
   "asOf": "2026-12-23",
   "source": "committed same-origin snapshots via rlmetrics",
   "tickers": [
@@ -595,8 +595,8 @@
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "impliedVol": 0.2124,
-          "impliedMovePct": 1.1118,
+          "impliedVol": 0.215775,
+          "impliedMovePct": 1.1294,
           "expiry": "2026-12-23",
           "daysToExpiry": 1,
           "atTheMoneyContracts": 4

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pooled flash event (one JSON line in <agent>/shared-data/events/flash*.jsonl)",
+  "type": "object",
+  "required": ["event_id", "date", "symbol", "cause", "call", "logged_at", "agent", "source"],
+  "properties": {
+    "event_id": { "type": "string" },
+    "date": { "type": "string", "format": "date", "description": "Session of the move, US date" },
+    "symbol": { "type": "string" },
+    "cause": { "enum": ["FLOW", "FUNDAMENTAL", "MIXED", "UNDECIDED"] },
+    "call": { "enum": ["REVERSE", "PERSIST", "UNCLEAR"] },
+    "logged_at": { "type": "string", "format": "date-time", "description": "Must precede the +1 close to count as pre-registered" },
+    "agent": { "enum": ["manul", "hermes", "nod", "claude"] },
+    "source": { "type": "string", "format": "uri" }
+  }
+}

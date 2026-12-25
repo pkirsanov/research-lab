@@ -59,3 +59,23 @@ Disclosure: v1.0 results, including each ledger event's retrace, had been seen w
 
 ## G. ISM
 - ISM manufacturing or services employment index crossing below 48 (DBnomics copy, 2021 onward, knowable 35 days after month start). Same outcome and gate as C.
+
+# Addendum v1.2.0 (2026-12-25, written before any v1.2 number was computed)
+
+Disclosure: all v1.0 and v1.1 results had been seen. Canonical §35-41 text (report-requirements-35-41.md) was first read today, after v1.1.0.
+
+## A5. Blind cause labels (supersede A4)
+- A separate reviewer labels each ledger event from date, symbol, same-day move and the recorded catalyst text only, using the A4 definitions. Those labels replace A4's. No label is changed after outcomes are joined.
+- Limits: the catalyst text was written by the original logger, whose framing can steer a label.
+- Falsifier: unchanged from A2.
+
+## C2. §37 triggers as written (C's Y30 rollover and G's employment-below-48 remain as variants, not canonical)
+- Y30_PEAK: DGS30 closes at or above its prior 252-observation high while DET (section F) is on. Knowable next day.
+- ISM47: either ISM employment index crosses below 47; or a headline index crosses below 48 while BAA10Y is >= 0.30 above its 126-observation low. Testable only with headline history.
+- Same outcomes, spacing, gate and falsifier as C.
+
+## H. Untested queue. Every entry: n >= 15 and >= 10 months before any rule; CI of the excess must exclude 0.
+- H1 BK1: event = first BK1 score < 35, or a fall of >= 5 within 7 days. Outcome: TLT 63-session return against unconditional. Falsified if the excess CI is not above 0.
+- H2 ANT unlocks: event = each dated unlock of >= 1% of float; entry at the close 5 sessions before. Outcome: ANT return to 5 sessions after, minus QQQ. Claim: negative. Falsified if the CI of the excess is not below 0.
+- H3 ETF flows: event = a final daily net flow of BTC or ETH spot ETFs beyond 1.5 standard deviations of the trailing 60 sessions. Outcome: next 3-session return of the coin, signed by flow direction. Claim: continuation. Falsified if the CI is not above 0. Secondary not-final prints are excluded.
+- H4 Gamma: event = a large move (A1 definition) in SPY or QQQ with a flip published by 2+ sources that day. Claim: the A1 reversal hit rate is lower below the flip than above it. Falsified if above-minus-below does not have a CI above 0.

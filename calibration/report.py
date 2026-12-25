@@ -34,6 +34,8 @@ TERMS = {
     "C220": "4-week average jobless claims crossing above 220,000.",
     "C240": "4-week average jobless claims crossing above 240,000.",
     "ISM48": "ISM employment index (manufacturing or services) crossing below 48.",
+    "Y30_PEAK": "§37 as written: 30-year yield at or above its 252-day high while the deterioration score is 2 or more.",
+    "ISM47": "§37 as written: ISM employment below 47, or a headline index below 48 with credit spreads widening.",
     "CVaR10": "Average of the worst tenth of outcomes.",
     "DD5": "Share of cases that were down 5% or more at some close in the window.",
     "DET": "Deterioration on: at least 2 of claims, credit spread, unemployment and card delinquency are worsening.",
@@ -137,7 +139,7 @@ rdiff = [[k.split("|")[1], k.split("|")[2], pct(v["excess"]), rng(v["lo"], v["hi
 RHEAD = ["Case", "ETF", "Sessions", "n", "Mean", "Excess", "CI of excess", "CVaR10", "Median drawdown", "Gate"]
 
 # duration
-keys = ["Y30", "HY50", "HY100", "C220", "C240", "ISM48"]
+keys = ["Y30", "Y30_PEAK", "HY50", "HY100", "C220", "C240", "ISM47", "ISM48"]
 def drow(name, sym, h):
     d = dur["%s|%s|%d" % (name, sym, h)]
     return [name, sym, h, d["n"], d.get("open", 0), pct(d.get("mean")), pct(d.get("excess")), rng(d.get("lo"), d.get("hi")), pct(d.get("worst")), d["gate"]]
@@ -166,47 +168,45 @@ kpis = [("FLOW against FUNDAMENTAL", "%s v %s" % (pct(led["cells"]["FLOW"]["mean
         ("Duration cells passing", "%d of %d" % (sum(d["gate"] == "passes" for d in dur.values()), len(dur)), "Y30, TLT, 63 sessions"),
         ("Redesign: Y30 with DET", "n=%d" % rd["cells"]["Y30_DET|TLT|63"]["n"], "below the 15 gate")]
 inventory = [
-    ["Daily bars", "fetch_watchlist.py (Manul); fetch-bars.mjs (lab); harness fetch_yahoo (Claude, new)", "3-way", "fetch-bars.mjs logic + §39 publish"],
+    ["Daily bars", "fetch-bars.mjs (lab, site pipeline); fetch.py (Claude)", "2-way", "fetch.py for shared data; lab pipeline unchanged"],
     ["Options chains", "fetch_options.py (Manul, Yahoo); fetch-options.mjs (lab, CBOE)", "2-way", "fetch_options.py; CBOE as fallback"],
     ["Gamma", "fetch_zerogex.py (Manul)", "none", "fetch_zerogex.py"],
     ["Fixed income", "fetch_fixed_income.py (Manul); harness FRED pull (Claude)", "2-way", "fetch_fixed_income.py"],
     ["Heatmap", "market_heatmap.py (Manul); market-heatmap-lab.html (lab)", "2-way", "market_heatmap.py for reports; lab page for browsing"],
     ["Sector RRG", "sector_rrg.py (Manul, mirrors lab method); sector-research-lab (lab)", "2-way", "sector_rrg.py for reports"],
     ["SVG charts", "svg_charts.py, build_ticker_charts.py (Manul)", "none", "svg_charts.py after a theme fix"],
-    ["Shared data", "shared_data.py (§39, not readable here); shared_data.py (Claude, provisional)", "2-way", "Manul's; delete Claude's"],
+    ["Shared data", "shared_data.py (Manul). Claude writes through it into its own store", "none", "Manul's; Claude's client code removed"],
     ["Calibration", "calibration-rerun/study*.py (Manul, intraday and level studies); this harness (Claude)", "partial", "harness for pooled tests; study*.py stay as research"],
     ["Flash and review ledgers", "flash-moves/LOG.md, review-ledger.md (Manul); Hermes copy of LOG.md", "copy", "Manul's, plus events.schema.json rows"],
-    ["Options scoring, datapack builder", "options ledger notes and hand-made datapack files; no builder script found in the synced vault", "unknown", "Manul to name the script"],
+    ["Datapack builder", "datapack.py (Claude), reads shared series only", "unknown", "datapack.py unless Manul names another"],
 ]
-order = [["1", "Manul publishes shared_data.py and its store where all agents can read and write", "everything below depends on it"],
-         ["2", "Fetchers publish through it (bars, fixed income, options, gamma)", "removes duplicate pulls"],
-         ["3", "All agents log flash events as events.schema.json rows, with FLOW/FUNDAMENTAL criteria tightened", "unblocks cause cells"],
-         ["4", "svg_charts.py takes theme colours", "§38: it hard-codes dark text today"],
-         ["5", "One datapack builder reads only shared series", "one run, every agent"],
-         ["6", "Delete Claude's duplicate fetch and client code", "single canonical copy"]]
+order = [["1", "Fetch and publish through the canonical client (done for Claude)", "one data path"],
+         ["2", "Manul reads Claude's store, or grants a write path into the canonical one", "today there are two stores"],
+         ["3", "Manul's fetch scripts publish what they pull", "they write their own files today"],
+         ["4", "Research-lab site pipeline publishes or stays separate (decide)", "it runs in CI without the vault"]]
 
 gaps = [
-    "The cause relabel is not blind: outcomes had been seen. It is retrospective and crypto-heavy, and the cells are far below 15.",
-    "Only %d of %d log entries became events: %d follow-ups skipped and others without a daily move of 1.5%% in the same direction." % (len(led["events"]), led["parsed"], led["followups"]),
-    "BK1: not testable. §28 gives a first score on 2026-12-19 with no backfill.",
-    "ANT ticker unlocks: one dated unlock (2026-12-15) in the log, so no test.",
-    "ETF flows and pooled gamma: no series in shared data. Farside refused the request (HTTP 403).",
-    "ISM comes from a DBnomics copy covering 2021-01 to 2025-12 only. It is a year stale, so it cannot drive a live trigger.",
-    "HY OAS history on FRED starts 2023-12-26, so HY50/HY100 cannot reach n=15 for years.",
+    "Cause labels come from a reviewer that saw no outcomes, but the catalyst text was written by the original logger, whose wording can steer. Retrospective and crypto-heavy; cells are far below 15.",
+    "Only %d of %d log entries became events: %d follow-ups skipped and others without a daily move of 1.5%% in the same direction. The §35 paper-track ledger has no pre-registered REVERSE/PERSIST calls for these." % (len(led["events"]), led["parsed"], led["followups"]),
+    "HY OAS longer history: unavailable. The free FRED series starts 2023-12-26.",
+    "ISM: history ends 2025-12 (services headline 2025-08); manufacturing headline history unavailable. Three Nov 2026 prints are transcribed from a log, not from ISM.",
+    "ETF flows: three secondary, not-final prints only. Farside refused the request (HTTP 403).",
+    "Gamma: single-vendor ZeroGEX prints for one session, so flips are not counted and there is no history.",
+    "Options chains: Yahoo refused this Mac (HTTP 401). IG and CCC OAS: FRED did not respond. Claude's store has no values for them.",
+    "BK1 and ANT unlocks: pre-registered, too few observations to test.",
     "Claims, unemployment, delinquency and spreads are current-vintage data, not first prints.",
-    "BAA10Y stands in for IG OAS. Claims, unemployment, credit and delinquency replace a scoreboard that also lists ISM, BK1 and cut pricing.",
-    "Posture is a 200-day stand-in, not the declared §36 posture.",
-    "The full §40-41 text and market-requirements-35-41 were not in this Mac's or the MacBook Pro's vault. §35-39 came from the Discord prompts.",
-    "v1.0 had no 30Y bug. A v1.1 edit briefly emptied the Y30 cells; it was fixed and covered by a test before these results.",
+    "The duration scoreboard stands BAA10Y in for IG OAS and omits IG OAS, ISM, BK1, spending and cut pricing. §37 invalidation rules are not modelled.",
+    "Posture: §36 declares DEFENSIVE now. The 200-day stand-in reads %s, so posture cells describe the proxy, not the declared posture." % bra["posture_now"],
+    "§40 DXY fade watch: only the daily close series exists; no test. §41 weekly digest of model changes: not built.",
 ]
 sources = ["Yahoo v8 chart API (daily adjusted bars), fetched %s" % R["computed_at"],
            "FRED fredgraph.csv: BAMLH0A0HYM2, ICSA, DGS30, BAA10Y, UNRATE, DRCCLACBS",
            "DBnomics: ISM employment and nm-employment",
-           "vault: manul/.../flash-moves/LOG.md and FRAMEWORK.md; report-requirements.md",
-           "Discord prompts requirements-35-38 and shared-data-39-20261225, read from Hermes' database on the MacBook Pro",
+           "vault: manul flash-moves LOG.md and FRAMEWORK.md; report-requirements-35-41.md; market-agent/shared-data",
+           "ZeroGEX free levels pages; Treasury par yield XML",
            "J Bravo rules: open-source TradingView scripts as transcribed in Manul's 2026-11-15 research; the author's own logic is closed"]
 
-review = [["CAL-2026-12-25-v2", "drafted for Manul to post", "none", "none", "none", "NOT FINAL"]]
+review = [["CAL-2026-12-25-v3", "drafted for Manul to post", "none", "none", "none", "NOT FINAL"]]
 
 parts = []
 P = parts.append
@@ -244,11 +244,11 @@ P("<h2>J Bravo by posture (§36)</h2>" + table(["Posture", "Signal", "n", "Mean 
 P("<h2>Script inventory and canonical choice</h2>" + table(["Job", "Exists today", "Overlap", "Proposed canonical"], inventory)
   + "<h3>Migration order</h3>" + table(["Step", "Change", "Why"], order))
 P("<h2>Harness schema</h2>" + table(["Part", "Contract"], [
-    ["Series record", "value, unit, asof, fetched_at, source, method, agent, sha256; one JSON line, append-only"],
+    ["Series record", "written by Manul's shared_data.py: value, unit, asof, fetched_at, source, method, agent, sha256; append-only"],
     ["Pooled event", "event_id, date, symbol, cause, call, logged_at, agent, source (events.schema.json)"],
     ["Rule gate", "n&ge;15, at least 10 distinct months, CI of excess above 0"],
     ["Falsifiers", "fixed in PREREGISTRATION.md before the first run"],
-    ["Run", "python3 harness.py, then python3 report.py"]]))
+    ["Run", "python3 fetch.py, harness.py, report.py; datapack.py"]]))
 P("<h2>Gaps and what could not be verified</h2><ul>%s</ul>" % "".join("<li>%s</li>" % g for g in gaps))
 P("<h2>Sources</h2><ul>%s</ul>" % "".join("<li>%s</li>" % s for s in sources))
 P("<h2>Review ledger (§34)</h2>" + table(["ID", "Submitted", "Feedback", "Disposition", "Verified", "Status"], review))

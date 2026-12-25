@@ -2,72 +2,22 @@
 
 Usage: python3 harness.py [--offline]   writes results.json. Rules: PREREGISTRATION.md.
 """
-import bisect, csv, datetime as dt, glob, io, json, math, os, random, re, statistics as st, subprocess, sys, urllib.parse
+import bisect, datetime as dt, glob, json, math, os, random, re, statistics as st, sys
 
+import fetch
 import shared_data as sd
 
-VERSION = "1.1.0"
-RELABEL = os.path.join(sd.ROOT, "events", "relabel-flash-claude.jsonl")
+VERSION = "1.2.0"
+RELABEL = os.path.join(sd.ROOT, "events", "flash-blind-claude.jsonl")
 HERE = os.path.dirname(os.path.abspath(__file__))
 FLASH_LOG = os.path.expanduser("~/Obsidian/agent-knowledge/manul/goals/weekly-market-model-report/hidden_files/flash-moves/LOG.md")
-UNIVERSE = "SPY QQQ XLK XLF XLE XLV XLI XLY XLP XLU XLB SMH GLD".split()
+UNIVERSE = fetch.UNIVERSE
 LOG_SYMBOLS = {"SPX": "^GSPC", "QQQ": "QQQ", "SPY": "SPY", "NVDA": "NVDA", "MSFT": "MSFT", "GLD": "GLD",
                "BTC": "BTC-USD", "ETH": "ETH-USD", "SPMO": "SPMO", "SOXL": "SOXL", "TSLA": "TSLA", "ANT": "ANT"}
-FRED = {"BAMLH0A0HYM2": "percent", "ICSA": "claims", "DGS30": "percent",
-        "BAA10Y": "percent", "UNRATE": "percent", "DRCCLACBS": "percent"}
-ISM = {"employment": "ISM/employment/in", "nm-employment": "ISM/nm-employment/in"}
-ERRORS = []
+ISM = fetch.ISM
+ERRORS = fetch.ERRORS
 # Rows matching events.schema.json, published by any agent under its own vault folder.
 EVENT_GLOB = os.path.expanduser("~/Obsidian/agent-knowledge/*/shared-data/events/flash*.jsonl")
-
-
-def curl(url, tries=3):
-    for attempt in range(tries - 1):
-        try:
-            return curl(url, 1)
-        except subprocess.CalledProcessError:
-            pass
-    return subprocess.run(["curl", "--http1.1", "-sS", "--fail", "-m", "60", "-A", "research-client", url], capture_output=True, text=True, check=True).stdout
-
-
-def fetch_yahoo(sym):
-    url = "https://query1.finance.yahoo.com/v8/finance/chart/%s?period1=1104537600&period2=%d&interval=1d&events=div,split" % (
-        urllib.parse.quote(sym), int(dt.datetime.now().timestamp()))
-    res = json.loads(curl(url))["chart"]["result"][0]
-    q, adj = res["indicators"]["quote"][0], res["indicators"]["adjclose"][0]["adjclose"]
-    off = res["meta"].get("gmtoffset", 0)
-    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    obs = []
-    for i, t in enumerate(res["timestamp"]):
-        o, c, a = q["open"][i], q["close"][i], adj[i]
-        day = dt.datetime.fromtimestamp(t + off, dt.timezone.utc).date().isoformat()
-        if None in (o, c, a) or day >= today:  # never publish an unfinished bar
-            continue
-        obs.append((day, {"o": round(o * a / c, 4), "c": round(a, 4)}))
-    return obs
-
-
-def refresh(offline):
-    syms = sorted(set(UNIVERSE + ["TLT", "EDV", "HYG"] + list(LOG_SYMBOLS.values())))
-    jobs = [("px." + s, lambda s=s: fetch_yahoo(s), "USD adjusted", "Yahoo v8 chart", "daily adjusted open/close", 20) for s in syms]
-    for sid, unit in FRED.items():
-        def f(sid=sid):
-            rows = csv.reader(io.StringIO(curl("https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s%s" % (sid, "&cosd=2000-01-01" if sid in ("BAA10Y", "UNRATE", "DRCCLACBS") else ""))))
-            next(rows)
-            return [(d, float(v)) for d, v in rows if v not in ("", ".")]
-        jobs.append(("fred." + sid, f, unit, "FRED fredgraph.csv " + sid, "official series, current vintage", 24))
-    for key, code in ISM.items():
-        def g(code=code):
-            doc = json.loads(curl("https://api.db.nomics.world/v22/series/%s?observations=1" % code))["series"]["docs"][0]
-            return [(p + "-01", float(v)) for p, v in zip(doc["period"], doc["value"]) if v not in (None, "NA")]
-        jobs.append(("ism." + key, g, "index", "DBnomics " + code, "third-party copy of ISM", 24))
-    for name, fn, unit, source, method, ttl in jobs:
-        if offline or sd.is_fresh(name, ttl):
-            continue
-        try:
-            sd.publish(name, fn(), unit, source, method)
-        except Exception as e:  # degraded: keep last cached values and say so
-            ERRORS.append("%s: fetch failed (%s); using cached values if any" % (name, type(e).__name__))
 
 
 class Px:
@@ -295,7 +245,7 @@ def as_of(dates, flags, lag):
     return f
 
 
-def redesign():
+def det_parts():
     d, v = fred("ICSA")
     ma = [mean(v[max(0, i - 3):i + 1]) for i in range(len(v))]
     parts = [as_of(d, [i >= 26 and ma[i] >= 1.1 * min(ma[i - 25:i + 1]) for i in range(len(v))], 5)]
@@ -306,6 +256,11 @@ def redesign():
     parts.append(as_of(d, [i >= 14 and m3[i] - min(m3[i - 12:i]) >= .299 for i in range(len(v))], 35))
     d, v = fred("DRCCLACBS")
     parts.append(as_of(d, [i >= 4 and v[i] > v[i - 4] for i in range(len(v))], 140))
+    return parts
+
+
+def redesign():
+    parts = det_parts()
     if any(not fred(s)[0] for s in ("ICSA", "BAA10Y", "UNRATE", "DRCCLACBS", "DGS30")):
         return {"error": "a scoreboard series is missing; not tested"}
     spy = Px("SPY")
@@ -495,11 +450,23 @@ def triggers():
         top = max(window)
         return top in v[i - 20:i + 1] and top - v[i] >= .2
     ism = []
-    for key in ISM:
+    for key in ("employment", "nm-employment"):
         rows = sd.get("ism." + key)
         x = [r["value"] for r in rows]
         ism += [plus_days(rows[i]["asof"], 35) for i in range(1, len(x)) if x[i] < 48 <= x[i - 1]]
     out["ISM48"] = sorted(ism)
+    parts = det_parts()
+    out["Y30_PEAK"] = [day for i in range(252, len(v)) if v[i] >= max(v[i - 252:i])
+                       for day in [plus_days(d[i], 1)] if sum(p(day) for p in parts) >= 2]
+    bd, bv = fred("BAA10Y")
+    widening = as_of(bd, [i >= 126 and bv[i] - min(bv[i - 126:i]) >= .3 for i in range(len(bv))], 1)
+    canon = []
+    for key, th, needs_credit in (("employment", 47, False), ("nm-employment", 47, False), ("nm-pmi", 48, True)):
+        rows = sd.get("ism." + key)
+        x = [r["value"] for r in rows]
+        canon += [day for i in range(1, len(x)) if x[i] < th <= x[i - 1]
+                  for day in [plus_days(rows[i]["asof"], 35)] if not needs_credit or widening(day)]
+    out["ISM47"] = sorted(canon)
     out["Y30"] = [plus_days(d[i], 1) for i in range(272, len(v)) if rolled(i) and not rolled(i - 1)]
     return out
 
@@ -569,7 +536,8 @@ def bravo():
 
 
 def main():
-    refresh("--offline" in sys.argv)
+    if "--offline" not in sys.argv:
+        fetch.histories()
     coverage = {}
     for f in sorted(os.listdir(os.path.join(sd.ROOT, "series"))):
         rows = sd.get(f[:-6])

@@ -1,11 +1,11 @@
 {
   "contractVersion": "research-agenda-current/v1",
-  "updatedAt": "2026-12-26T15:31:17.498Z",
+  "updatedAt": "2026-12-26T19:31:04.640Z",
   "generationRef": {
-    "path": "research/agenda/generations/generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1.json",
-    "sha256": "sha256:f97d29a790ebad5494e1af36564a3b4919bc9e54e66fcc4cf9dab0ab7e360ba5",
+    "path": "research/agenda/generations/generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31.json",
+    "sha256": "sha256:0b76bce49bc3a67c166538f1391f51ae3e330f6a10264aec3e9615410d669751",
     "contractVersion": "research-generation/v1",
-    "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
+    "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
     "topicId": null,
     "historicalOnly": false
   },
@@ -14,10 +14,10 @@
       "topicId": "geopolitical-supply-shock",
       "state": "unavailable",
       "reviewRef": {
-        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1.json",
-        "sha256": "sha256:e52aa68f3524659c345c9a118050a00046580b8e01716a8a10077cfbbed59963",
+        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31.json",
+        "sha256": "sha256:835f670e2002bed93a280859d0d61bfcac08daba84bae25cb72a105e59943cf5",
         "contractVersion": "research-review/v1",
-        "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
+        "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
         "topicId": "geopolitical-supply-shock",
         "historicalOnly": false
       },
@@ -25,21 +25,21 @@
     },
     {
       "topicId": "defense-earnings-acceleration",
-      "state": "deferred",
-      "reviewRef": null,
+      "state": "unavailable",
+      "reviewRef": {
+        "path": "research/agenda/reviews/defense-earnings-acceleration/generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31.json",
+        "sha256": "sha256:b7ef3dcd034871c10553a0640794b8c40cdda25808ca628e042ad9086260600a",
+        "contractVersion": "research-review/v1",
+        "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
+        "topicId": "defense-earnings-acceleration",
+        "historicalOnly": false
+      },
       "dossierRef": null
     },
     {
       "topicId": "food-inputs-outlook",
-      "state": "unavailable",
-      "reviewRef": {
-        "path": "research/agenda/reviews/food-inputs-outlook/generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1.json",
-        "sha256": "sha256:833703fa1f5bdd9ac33a064082d6363d86e1e3b350bd9bc38bc5eee6b5078c3a",
-        "contractVersion": "research-review/v1",
-        "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
-        "topicId": "food-inputs-outlook",
-        "historicalOnly": false
-      },
+      "state": "not-due",
+      "reviewRef": null,
       "dossierRef": null
     }
   ]

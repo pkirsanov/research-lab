@@ -1,0 +1,86 @@
+{
+  "contractVersion": "research-review/v1",
+  "reviewId": "review-9cd544d6353f3d317154d19b998c0949e5c8029a55dd8890656edcd0d46f5c6d",
+  "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
+  "topicId": "defense-earnings-acceleration",
+  "attemptedAt": "2026-12-26T19:31:04.640Z",
+  "validationState": "validated",
+  "historicalOnly": false,
+  "mode": "cadence",
+  "selectionReason": "cadence-elapsed",
+  "completePass": false,
+  "outcome": "unavailable",
+  "reason": "topic-model-not-applicable",
+  "newestEvidenceAgeHours": null,
+  "changeAssessment": "insufficient-evidence",
+  "sectionStates": [
+    {
+      "sectionId": "consensus-revisions",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no consensus estimate data, earnings revision, or guidance observation for any defense manufacturer is present in the supplied input.",
+      "gaps": [
+        "No consensus earnings estimate for any defense manufacturer.",
+        "No guidance observation or filing update for any defense manufacturer."
+      ]
+    },
+    {
+      "sectionId": "revision-gap-ranking",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no consensus revision data exists to rank defense manufacturers by revision gap over three, six, or twelve months.",
+      "gaps": [
+        "No consensus revision data for any defense manufacturer.",
+        "No named manufacturer tickers in the supplied evidence bundle."
+      ]
+    },
+    {
+      "sectionId": "funded-program-catalysts",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no named funded program award, appropriation, or multi-year framework is present in the supplied input.",
+      "gaps": [
+        "No named defense program award or appropriation.",
+        "No catalyst observation for any defense manufacturer."
+      ]
+    },
+    {
+      "sectionId": "production-capacity",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no production capacity data or filing observation for any defense manufacturer is present.",
+      "gaps": [
+        "No production capacity observation for any defense manufacturer."
+      ]
+    },
+    {
+      "sectionId": "backlog-conversion",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no backlog figure or conversion metric for any defense manufacturer is present in the supplied input.",
+      "gaps": [
+        "No backlog figure for any defense manufacturer.",
+        "No backlog conversion rate or trend."
+      ]
+    },
+    {
+      "sectionId": "source-ledger",
+      "status": "unavailable",
+      "interpretation": "All three acquisition requirements (company-filings-and-guidance, consensus-estimates-and-funded-programs, committed-public-bars) are in missing-or-stale state; the evidence bundle contains zero retained sources, zero independent origin groups, and zero corroborated material claims.",
+      "gaps": [
+        "Zero retained sources in the evidence bundle.",
+        "All three material claims are uncorroborated and unsupported for freshness."
+      ]
+    },
+    {
+      "sectionId": "predecessor-change-assessment",
+      "status": "unavailable",
+      "interpretation": "No prior dossier exists (priorDossier is null), so no predecessor change assessment can be performed.",
+      "gaps": [
+        "No prior dossier to compare against."
+      ]
+    }
+  ],
+  "evidenceIds": [],
+  "modelSnapshotRef": null,
+  "chartState": "unavailable",
+  "triggerStates": "unavailable",
+  "invalidationStates": "unavailable",
+  "dossierRef": null,
+  "predecessorDossierRef": null
+}

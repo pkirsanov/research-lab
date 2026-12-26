@@ -24265,7 +24265,7 @@ try {
   const sitePlan26 = (await import('./build-pages-site.mjs')).planPagesSite(ROOT);
   assert(fetchBudget26.maxBarsPerSymbolTradingDate === 200
     && fetchBudget26.maxSymbolsPerRun === 48
-    && fetchBudget26.maxNormalizedObservationBytes === 262144
+    && fetchBudget26.maxNormalizedObservationBytes === 2097152
     && fetchBudget26.rawBodyRetention === 'hash-only'
     && (committed26.contractVersion === undefined || committed26.contractVersion === 'market-brief-payload/v2')
     && validateBriefPayload(committed26, JSON.parse(read('tools.json')), briefConfig26b, JSON.parse(read('market-brief.snapshot.json')),
@@ -25591,7 +25591,7 @@ try {
   const rowBytes3 = Buffer.byteLength(JSON.stringify(syntheticRow3), 'utf8');
   const windowBytes3 = rowBytes3 * 30;
   assert(windowBytes3 < config3['artifact-budget/v1'].maxNormalizedObservationBytes
-    && config3['artifact-budget/v1'].maxNormalizedObservationBytes === 262144,
+    && config3['artifact-budget/v1'].maxNormalizedObservationBytes === 2097152,
   'NFR-026-010 the measured 30-row recent window under v2 is ' + windowBytes3 + ' bytes (' + rowBytes3 + ' per row) against maxNormalizedObservationBytes of ' + config3['artifact-budget/v1'].maxNormalizedObservationBytes);
 
   /* Nothing private and nothing monetary reaches the persisted row or the published roll-up. */

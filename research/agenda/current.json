@@ -1,11 +1,11 @@
 {
   "contractVersion": "research-agenda-current/v1",
-  "updatedAt": "2026-12-26T19:31:04.640Z",
+  "updatedAt": "2026-12-26T21:31:05.228Z",
   "generationRef": {
-    "path": "research/agenda/generations/generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31.json",
-    "sha256": "sha256:0b76bce49bc3a67c166538f1391f51ae3e330f6a10264aec3e9615410d669751",
+    "path": "research/agenda/generations/generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681.json",
+    "sha256": "sha256:7fa04e116f88f113727803e706ff0ae81f59aa955afadcc652332f87b9c9803e",
     "contractVersion": "research-generation/v1",
-    "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
+    "generationId": "generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681",
     "topicId": null,
     "historicalOnly": false
   },
@@ -14,10 +14,10 @@
       "topicId": "geopolitical-supply-shock",
       "state": "unavailable",
       "reviewRef": {
-        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31.json",
-        "sha256": "sha256:835f670e2002bed93a280859d0d61bfcac08daba84bae25cb72a105e59943cf5",
+        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681.json",
+        "sha256": "sha256:96703ade9cc6a77c9ac3947056056c0eb75f48028a95c4a55c500854c8f483bb",
         "contractVersion": "research-review/v1",
-        "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
+        "generationId": "generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681",
         "topicId": "geopolitical-supply-shock",
         "historicalOnly": false
       },
@@ -25,15 +25,8 @@
     },
     {
       "topicId": "defense-earnings-acceleration",
-      "state": "unavailable",
-      "reviewRef": {
-        "path": "research/agenda/reviews/defense-earnings-acceleration/generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31.json",
-        "sha256": "sha256:b7ef3dcd034871c10553a0640794b8c40cdda25808ca628e042ad9086260600a",
-        "contractVersion": "research-review/v1",
-        "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
-        "topicId": "defense-earnings-acceleration",
-        "historicalOnly": false
-      },
+      "state": "not-due",
+      "reviewRef": null,
       "dossierRef": null
     },
     {

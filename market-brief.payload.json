@@ -1,18 +1,18 @@
 {
-  "asOf": "2026-12-26T16:00:00.000Z",
+  "asOf": "2026-12-26T22:00:00.000Z",
   "attention": [
     {
       "contractVersion": "decision-attention/v1",
-      "decisionWindow": "pre-close",
+      "decisionWindow": "after-hours",
       "deepLink": "etf-momentum-lab.html",
       "disposition": "context",
-      "escalationTrigger": "A daily close below 40.00 on FBTC",
+      "escalationTrigger": "A daily close below 40.00 on FBTC confirms further structural breakdown.",
       "expiry": "2027-01-09T21:00:00Z",
       "figures": [
         {
           "label": "distance from 200-day",
           "provenance": {
-            "asOf": "2026-12-26T20:00:00.000Z",
+            "asOf": "2026-12-26T22:00:00.000Z",
             "sourceId": "etf-momentum-lab"
           },
           "value": "-29.38%"
@@ -20,7 +20,7 @@
         {
           "label": "from 52-week high",
           "provenance": {
-            "asOf": "2026-12-26T20:00:00.000Z",
+            "asOf": "2026-12-26T22:00:00.000Z",
             "sourceId": "etf-momentum-lab"
           },
           "value": "-49.34%"
@@ -28,21 +28,21 @@
         {
           "label": "moving-average stack",
           "provenance": {
-            "asOf": "2026-12-26T20:00:00.000Z",
+            "asOf": "2026-12-26T22:00:00.000Z",
             "sourceId": "etf-momentum-lab"
           },
           "value": "bear-stack"
         }
       ],
       "gateId": null,
-      "headline": "FBTC severe drawdown: -49% from 52-week high, 29% below 200-day",
+      "headline": "FBTC severe: 49% below 52-week high, 23% under 50-day",
       "horizon": "swing",
-      "id": "attn-6864054f5930054f",
+      "id": "attn-a8f92ccdfc452ccd",
       "imminence": "latent",
-      "invalidation": "A daily close above 45.00 on FBTC",
+      "invalidation": "A daily close above 45.00 on FBTC signals a trend reversal attempt.",
       "lifecycle": [
         {
-          "at": "2026-12-26T20:00:00.000Z",
+          "at": "2026-12-26T22:00:00.000Z",
           "condition": "observed",
           "ref": null,
           "to": "discovered"
@@ -53,8 +53,8 @@
         "state": "absent"
       },
       "marketConfirmationNote": "the Tier-A persistence gate is NOT met, so this reading has not persisted and is reported unconfirmed",
-      "observedAt": "2026-12-26T20:00:00.000Z",
-      "rationale": "FBTC at 43.12 is 22.8% below its 50-day and 29.4% below its 200-day with a bear-stack intact. The 5-day bounce of 7.7% has not changed the structural picture. Real-assets lab scores BTC at 6.3 out of 100, the lowest among tracked real assets.",
+      "observedAt": "2026-12-26T22:00:00.000Z",
+      "rationale": "FBTC at 43.12 sits 22.8% below its 50-day and 29.4% below its 200-day with 63-day momentum at -41%. The real-assets lab scores BTC at 6.3/100, the weakest among real-asset categories. The depth of the drawdown warrants a hedge review.",
       "severity": "severe",
       "state": "discovered",
       "subject": "FBTC",
@@ -64,7 +64,7 @@
         "volatility-options"
       ],
       "verb": "review-hedge-research",
-      "windowBoundaryUtc": "2026-12-28T20:00:00.000Z",
+      "windowBoundaryUtc": "2026-12-28T22:00:00.000Z",
       "windowResolvedFrom": "session",
       "windowTradingDate": "2026-12-28"
     }
@@ -142,13 +142,14 @@
     }
   ],
   "backdrop": {
-    "asymmetry": "SPY support is 736.47, with structural support at 732.83 and gamma flip at 728.27.",
+    "asymmetry": "SPY support is 736.47, with structural support at 732.83 and dealer put wall at 729.",
     "globalBackdrop": [
-      "Use only the current owner reads supplied with this request."
+      "INDA (India) leads global rotation at 74.7/100 versus ACWI; EWU is next.",
+      "BNO leads real assets at 45.8/100; GLD 22.5, BTC 6.3, SLV 0."
     ],
     "macroCycle": "Macro-cycle direction is unverified in this run.",
     "pricedIn": "No priced-in macro outcome is quantified by the supplied evidence.",
-    "primaryTrend": "SPY 740.23 tangled (50d 736.47, 200d 732.83) with double-bottom pattern active.",
+    "primaryTrend": "SPY 740.23 tangled (50d 736.47, 200d 732.83) with a Double bottom pattern active.",
     "structuralLevels": {
       "SPY": {
         "ma200": 732.83,
@@ -163,8 +164,8 @@
         ]
       }
     },
-    "trendEvidence": "SPY 740.23 tangled (50d 736.47, 200d 732.83); 93.14% of 134 constituents are positive; intraday tape reads trend day up with VWAP at 739.24.",
-    "whatWouldChangeIt": "A daily SPY close below 736.47 would weaken the backdrop."
+    "trendEvidence": "SPY 740.23 tangled (50d 736.47, 200d 732.83); breadth 93.14% positive; dealers positive gamma with flip at 728.27.",
+    "whatWouldChangeIt": "A daily SPY close below 732.83 would weaken the backdrop."
   },
   "budget": {
     "byField": [
@@ -181,7 +182,7 @@
         "path": "dataAsOf.labels.macro"
       },
       {
-        "chars": 63,
+        "chars": 53,
         "path": "attention[].headline"
       },
       {
@@ -189,11 +190,11 @@
         "path": "attention[].what"
       },
       {
-        "chars": 33,
+        "chars": 72,
         "path": "attention[].escalationTrigger"
       },
       {
-        "chars": 33,
+        "chars": 67,
         "path": "attention[].invalidation"
       },
       {
@@ -237,19 +238,19 @@
     },
     "cards": [
       {
-        "chars": 129,
+        "chars": 192,
         "path": "attention[0]"
       }
     ],
     "contractVersion": "budget-measurement/v1",
     "detail": [
       {
-        "chars": 242,
+        "chars": 234,
         "path": "attention[0].rationale"
       }
     ],
-    "disclosedTotal": 49229,
-    "total": 799,
+    "disclosedTotal": 49264,
+    "total": 862,
     "violations": []
   },
   "changed": [
@@ -425,42 +426,42 @@
     ]
   },
   "dataAsOf": {
-    "bars": "Bars refreshed through the 2026-12-26T20:00:00.000Z after-hours cutoff.",
-    "events": "No current forward event is authorized by the supplied snapshot.",
+    "bars": "Bars refreshed through the 2026-12-26T22:00:00.000Z after-hours cutoff.",
+    "events": "No current forward event is authorized by the supplied Tier-A snapshot.",
     "labels": {
-      "bars": "Fresh: 2026-12-26T20:00:00.000Z",
+      "bars": "Fresh: 2026-12-26T22:00:00.000Z",
       "events": "No verified event",
       "macro": "VIX-only",
-      "options": "Fresh: 2026-12-26T20:00:00.000Z"
+      "options": "Fresh: 2026-12-26T22:00:00.000Z"
     },
-    "macro": "No independent macro release was verified; VIX 14.82 is the observed regime input.",
-    "options": "Options refreshed for this 2026-12-26T20:00:00.000Z run."
+    "macro": "No independent macro release was verified this run; VIX 14.82 is the observed regime input.",
+    "options": "Options refreshed for this 2026-12-26T22:00:00.000Z run."
   },
   "events": [
     {
-      "consensus": "Thin holiday-weekend order flow expected to normalize; dealers reposition after quadruple witching on Dec 18.",
-      "event": "Post-holiday resumption and first full session",
+      "consensus": "Mild selling pressure from tax-loss harvesting in 2026 losers, especially crypto and tech names.",
+      "event": "Year-end tax-loss harvesting deadline effect",
       "impliedMovePct": "0.5",
-      "psychologyNote": "Odds tilt toward a modest directional move because the Dec 18 quadruple witching unwound positioning and the first session back often sees catch-up trading. VIX at 14.82 suggests complacency, leaving room for a volatility pop if weekend news shifts sentiment.",
+      "psychologyNote": "Odds tilt toward modest selling because FBTC and FETH are down 43-47% on a 252-day basis, creating concentrated tax-loss selling candidates. However, VIX at 14.82 and 93% breadth suggest the broader market absorbs this well.",
       "scenarios": [
         {
-          "expectedEffect": "Low-volume drift near prior close as participants rebuild positions.",
-          "name": "Calm resumption",
-          "prob": 0.5
+          "expectedEffect": "Broad indices flat to slightly lower as tax-loss selling is absorbed by dip buyers.",
+          "name": "Mild selling absorbed",
+          "prob": 0.6
         },
         {
-          "expectedEffect": "Bullish gap toward the 741 call wall as short covering accelerates.",
-          "name": "Gap-up on weekend news",
+          "expectedEffect": "FBTC and FETH underperform as concentrated tax-loss selling hits already-weak positions.",
+          "name": "Crypto-specific pressure",
           "prob": 0.3
         },
         {
-          "expectedEffect": "Pullback toward 736.47 50-day support testing hold thesis.",
-          "name": "Gap-down on risk-off",
-          "prob": 0.2
+          "expectedEffect": "Tax-loss selling is minimal and markets trade on other drivers.",
+          "name": "No measurable impact",
+          "prob": 0.1
         }
       ],
-      "type": "market-structure",
-      "when": "2026-12-28"
+      "type": "flow",
+      "when": "2026-12-29"
     }
   ],
   "experimental": [
@@ -493,7 +494,7 @@
       "title": "Leadership is still being scored offshore and in real assets while US breadth barely holds the line: global rotation ranks EWS (Singapore) at 92.5/100 far ahead of the US-heavy ACWI and the real-assets composite leads with crypto and broad commodities (ETH-USD 79.4, DBC/PDBC 74.4) as gold stays weak (39.3) and silver weaker (19.4) — a where-is-the-bid migration that now coincides with a thinning domestic cushion but still resolves only to relative-strength scores, so no scoreable tactical call is published"
     }
   ],
-  "generatedAt": "2026-12-26T19:58:43.954Z",
+  "generatedAt": "2026-12-26T21:31:48.701Z",
   "groups": [
     {
       "breadth": {
@@ -872,10 +873,10 @@
         "deepLink": "swing-structure-lab.html",
         "horizon": "swing",
         "invalidation": "A daily SPY close below 732.83 would invalidate the hold.",
-        "rationale": "SPY is 1.01% above its 200-day 732.83 with VIX 14.82; dealers are positive gamma with a flip at 728.27, call wall 741, and put wall 729, creating a pinning bias that supports the current range.",
-        "structuralAnchor": "SPY 740.23 tangled (50d 736.47, 200d 732.83); active double-bottom pattern.",
-        "subject": "Hold SPY at 740.23 while the tangled structure and positive gamma regime remain intact.",
-        "trigger": "Maintain the hold while SPY remains above its 50-day 736.47 and dealers stay positive gamma."
+        "rationale": "SPY 740.23 is 1.01% above its 200-day 732.83; dealers are positive gamma with a flip at 728.27, call wall 741, and put wall 729; breadth is 93.14% positive across 134 constituents.",
+        "structuralAnchor": "SPY 740.23 tangled (50d 736.47, 200d 732.83); active Double bottom pattern.",
+        "subject": "Hold SPY at 740.23 while the tangled MA structure and positive dealer gamma remain intact.",
+        "trigger": "Maintain the hold while SPY remains above its 50-day 736.47 and VIX stays below 18."
       },
       {
         "action": "rotate",
@@ -883,23 +884,23 @@
         "deepLink": "sector-research-lab.html",
         "horizon": "swing",
         "invalidation": "A daily XLK close below 163.00 would invalidate the rotation thesis.",
-        "rationale": "XLK shows 21-day momentum of 6.83% and sits 3.27% below its 200-day 173.22, offering a recovery path; the sector-research-lab explicitly recommends rotating toward XLK.",
+        "rationale": "XLK 167.56 shows 21-day momentum of 6.83% and 252-day momentum of 15.4%, though it remains in a bear-stack below its 200-day 173.22; the rotation signal is directional but the structure has not yet confirmed.",
         "structuralAnchor": "XLK 167.56 bear-stack (50d 168.83, 200d 173.22).",
-        "subject": "Rotate toward XLK at 167.56 as the sector-research-lab flags XLC weakening.",
-        "trigger": "Add on a confirmed close above XLK 50-day 168.83."
+        "subject": "Rotate toward XLK at 167.56 as sector-research-lab flags XLC weakening.",
+        "trigger": "XLK reclaims its 50-day 168.83 on a closing basis to confirm the rotation."
       }
     ],
     "sessionDate": "2026-12-28",
-    "thesis": "SPY 740.23 tangled (50d 736.47, 200d 732.83); VIX 14.82 and positive dealer gamma with walls at 729/741 frame a measured hold into 2026-12-28."
+    "thesis": "SPY 740.23 sits tangled between 50d 736.47 and 200d 732.83 with VIX 14.82; broad market breadth at 93.14% and positive dealer gamma support a measured hold into 2026-12-28."
   },
   "psychology": {
     "contrarianSignal": "No independent contrarian signal is established.",
-    "crowdState": "Measured participation with call-heavy flow.",
+    "crowdState": "Measured participation with positive dealer gamma anchoring price action.",
     "fear": "VIX is 14.82; no separate fear score was available.",
     "greed": "No separate greed score was available.",
-    "riskOff": "A SPY break below 736.47 with rising VIX would mark risk-off confirmation.",
+    "riskOff": "A SPY break below 732.83 with rising VIX would mark risk-off confirmation.",
     "sentiment": "Calm but evidence-limited.",
-    "sentimentReadout": "VIX 14.82 is calm relative to the supplied structural frame; option flow is call-heavy with SPY 740 calls at $21.5M on 21.4× open interest.",
+    "sentimentReadout": "VIX 14.82 is calm relative to the supplied structural frame; breadth at 93.14% suggests broad participation.",
     "uncertainty": "Macro and event inputs are unverified, so conviction is capped."
   },
   "recommendations": [
@@ -909,61 +910,61 @@
       "direction": "hold",
       "horizon": "swing",
       "instrument": "SPY",
-      "invalidation": "A daily close below 736.47 invalidates the hold.",
-      "levels": "SPY spot 740.23; derived 50-day 736.47; derived 200-day 732.83; call wall 741, put wall 729.",
-      "rationale": "SPY holds above both moving averages with VIX at 14.82. Dealer gamma is positive with a flip near 728.27, and the heatmap shows 93% breadth. The active double-bottom pattern supports the hold thesis.",
-      "structuralAnchor": "SPY 740.23 tangled (50d 736.47, 200d 732.83).",
-      "trigger": "Hold while SPY remains above 736.47."
+      "invalidation": "A daily close below 736.47 invalidates the hold thesis.",
+      "levels": "SPY 740.23; 50-day support 736.47; 200-day support 732.83; call wall 741; put wall 729.",
+      "rationale": "SPY holds above both derived MAs with VIX at 14.82 and 93% breadth. Dealer gamma is positive with a pin-to-maxpain setup between 729-741 walls. Unusual SPY 740 call flow at 21.5M premium confirms near-term upside interest.",
+      "structuralAnchor": "SPY 740.23 tangled MAs (50d 736.47, 200d 732.83) with active double-bottom pattern.",
+      "trigger": "Hold while SPY remains above 736.47 with VIX below 18."
     },
     {
-      "confidence": 58,
+      "confidence": 62,
       "deepLink": "sector-research-lab.html",
       "direction": "add",
       "horizon": "swing",
-      "instrument": "XLK",
-      "invalidation": "A daily close below 165.00 invalidates the add.",
-      "levels": "XLK spot 167.56; reclaim urgency above 168.83 toward 173.22; invalidation below 165.00.",
-      "rationale": "Sector research lab directs rotation toward XLK as communications weakens. XLK shows the strongest 21-day momentum among tech ETFs at +6.83% with 93% market breadth. Price sits just below the 50-day, offering a defined reclaim entry.",
-      "structuralAnchor": "XLK 167.56 bear-stack (50d 168.83, 200d 173.22); mom21 +6.83%.",
-      "trigger": "Add on a daily close above 168.83 reclaiming the 50-day."
+      "instrument": "XLE",
+      "invalidation": "A daily close below 59.62 invalidates the add thesis.",
+      "levels": "XLE 62.08; 50-day resistance 63.03; 200-day support 59.62.",
+      "rationale": "XLE shows the strongest 252-day momentum at 43.22% with positive 5/21/63-day acceleration. The sector-research lab favors rotation toward tech over consumer, but XLE's momentum profile stands out as a distinct energy allocation.",
+      "structuralAnchor": "XLE 62.08 tangled MAs (50d 63.03, 200d 59.62) with 252-day momentum at 43.22%.",
+      "trigger": "Add on a daily close above 63.03 reclaiming the 50-day."
     },
     {
       "confidence": 52,
-      "deepLink": "real-assets-lab.html",
+      "deepLink": "swing-structure-lab.html",
       "direction": "trim",
-      "horizon": "swing",
-      "instrument": "GLD",
-      "invalidation": "A daily close above 340.00 invalidates the trim.",
-      "levels": "GLD spot 332.44; 50-day 351.68 overhead resistance; invalidation above 340.00.",
-      "rationale": "Real-assets lab scores GLD at 22.5 out of 100. Price is 5.5% below the 50-day and 14.9% below the 200-day with a bear-stack. The 5-day momentum at -1.99% confirms near-term weakness.",
-      "structuralAnchor": "GLD 332.44 bear-stack (50d 351.68, 200d 390.60); mom5 -1.99%.",
-      "trigger": "Trim while GLD remains below 340.00."
+      "horizon": "tactical",
+      "instrument": "SOXX",
+      "invalidation": "A daily close above 146.30 reclaiming the 50-day invalidates the trim.",
+      "levels": "SOXX 141.76; 50-day resistance 146.30; 200-day far above at 163.05.",
+      "rationale": "SOXX is 35% below its 52-week high with 63-day momentum at -25.62% and 126-day at -27.75%. The bear-stack and deep drawdown suggest reducing exposure until momentum stabilizes.",
+      "structuralAnchor": "SOXX 141.76 bear-stack (50d 146.30, 200d 163.05) with 63-day momentum at -25.62%.",
+      "trigger": "Trim on a daily close below 138.00 confirming continued bear-stack pressure."
     }
   ],
   "regime": {
-    "asymmetry": "Support is the 50-day 736.47; structural support is the 200-day 732.83; dealer gamma flip at 728.27 marks the downside boundary.",
+    "asymmetry": "Support is the derived 50-day 736.47; structural support is the 200-day 732.83; dealer put wall sits at 729.",
     "bias": "neutral",
     "crowdPsychology": "Calm volatility with measured participation; no independent sentiment score was available.",
-    "falsifiers": "A daily SPY close below 736.47 would weaken the current structure; a break below 732.83 would signal structural failure.",
+    "falsifiers": "A daily SPY close below 732.83 would break the 200-day and weaken the structure.",
     "levels": {
       "SPY": "SPY 740.23 tangled (50d 736.47, 200d 732.83)."
     },
     "macroCycle": "Macro-cycle direction is unverified in this run.",
-    "name": "Tangled Range",
+    "name": "Tangled Recovery",
     "note": "Use the current SPY 740.23 and VIX 14.82; do not infer an unverified catalyst.",
     "pricedIn": "The supplied data does not quantify a priced-in macro outcome.",
     "scoreNote": "Deterministic regime score 1; VIX 14.82.",
-    "structuralTrend": "SPY 740.23 tangled (50d 736.47, 200d 732.83) with an active double-bottom pattern.",
+    "structuralTrend": "SPY 740.23 tangled (50d 736.47, 200d 732.83) with an active Double bottom pattern.",
     "vix": {
-      "falsifier": "A material VIX rise accompanied by a SPY break below 736.47 would change the regime.",
+      "falsifier": "A material VIX rise accompanied by a SPY break below 732.83 would change the regime.",
       "level": 14.82,
       "regimeLabel": "VIX 14.8"
     }
   },
   "researchAgenda": {
     "contractVersion": "research-agenda-read/v1",
-    "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
-    "asOf": "2026-12-26T19:31:04.640Z",
+    "generationId": "generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681",
+    "asOf": "2026-12-26T21:31:05.228Z",
     "topics": [
       {
         "topicId": "geopolitical-supply-shock",
@@ -971,7 +972,7 @@
         "state": "unavailable",
         "reason": "RLAGENDA-CONTRACT-MISSING-MEMBER",
         "selectionReason": "mode-required",
-        "reviewId": "review-e18f81248093f0161821f2bbf92d1ea74ef908b7c98bc0265d2d5cccaa72714c",
+        "reviewId": "review-adbb861388895a7601cc2180e0958e0fbb25efaaf443f37fe8fdd23b3b312c7e",
         "dossierId": null,
         "outcome": "unavailable",
         "changeAssessment": "insufficient-evidence",
@@ -984,12 +985,12 @@
       {
         "topicId": "defense-earnings-acceleration",
         "mode": "cadence",
-        "state": "unavailable",
-        "reason": "topic-model-not-applicable",
-        "selectionReason": "cadence-elapsed",
-        "reviewId": "review-9cd544d6353f3d317154d19b998c0949e5c8029a55dd8890656edcd0d46f5c6d",
+        "state": "not-due",
+        "reason": "cadence-not-elapsed",
+        "selectionReason": "cadence-not-elapsed",
+        "reviewId": null,
         "dossierId": null,
-        "outcome": "unavailable",
+        "outcome": "not-due",
         "changeAssessment": "insufficient-evidence",
         "newestEvidenceAgeHours": null,
         "modelState": "unavailable",
@@ -1014,7 +1015,7 @@
         "supersedesDossierId": null
       }
     ],
-    "readFingerprint": "sha256:828dff5f5ef64e98357079477ea8701ba1b4fcc3bb49d337e916c3b5c1401d22"
+    "readFingerprint": "sha256:80ac36bc39d1f58f6222a50ea9726086145d68bb6d083e879932ea4d82c1e99b"
   },
   "rollUp": {
     "baselineCount": 0,
@@ -1248,7 +1249,7 @@
   "toolId": "market-brief",
   "toolReads": {
     "ai-capex-strategy-lab": {
-      "asOf": "2026-12-26T19:31:04.438Z",
+      "asOf": "2026-12-26T21:31:05.016Z",
       "deepLink": "ai-capex-strategy-lab.html",
       "id": "ai-capex-strategy-lab",
       "metrics": {
@@ -1584,22 +1585,22 @@
       "source": "owning-tool-functions"
     },
     "fx-regime-relative-value-lab": {
-      "asOf": "2026-12-26T19:31:04.449Z",
+      "asOf": "2026-12-26T21:31:05.030Z",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "id": "fx-regime-relative-value-lab",
       "metrics": {
         "approvedSourceCount": 0,
         "broadDollarState": "Indeterminate",
         "declaredSourceCount": 8,
-        "evidenceIdentity": "fxe-v1-668492ed",
+        "evidenceIdentity": "fxe-v1-be49b7d1",
         "evidenceState": "Evidence incomplete for a current recommendation",
         "horizon": "swing",
         "objective": "foreign-currency-strength",
-        "ownerDecisionId": "fxo-v1-73f29a8a",
+        "ownerDecisionId": "fxo-v1-fccd4d50",
         "projection": {
           "asOf": null,
           "availability": "unavailable",
-          "computedAt": "2026-12-26T19:31:04.449Z",
+          "computedAt": "2026-12-26T21:31:05.030Z",
           "contractVersion": "rl-tool-read/v1",
           "deepLink": "fx-regime-relative-value-lab.html#power",
           "freshUntil": null,
@@ -1622,14 +1623,14 @@
             "currencyStates": {},
             "educationalOnly": true,
             "evidenceCutoff": null,
-            "evidenceIdentity": "fxe-v1-668492ed",
+            "evidenceIdentity": "fxe-v1-be49b7d1",
             "executionAvailable": false,
             "freshUntil": null,
             "hedgeResearchState": "Indeterminate",
             "horizon": "swing",
             "invalidation": "No directional conclusion exists while minimum evidence is unavailable. Selection remains invalid until the exact rejected or unavailable criteria change under current evidence.",
             "objective": "foreign-currency-strength",
-            "ownerDecisionId": "fxo-v1-73f29a8a",
+            "ownerDecisionId": "fxo-v1-fccd4d50",
             "recommendationOutcome": {
               "confidencePct": null,
               "contractVersion": "rlfx-recommendation-outcome/v1",
@@ -1640,7 +1641,7 @@
               "educationalOnly": true,
               "evaluability": "non-recommendation",
               "evidenceCutoff": null,
-              "evidenceIdentity": "fxe-v1-668492ed",
+              "evidenceIdentity": "fxe-v1-be49b7d1",
               "executionAvailable": false,
               "horizon": "swing",
               "objective": "foreign-currency-strength",
@@ -1900,7 +1901,7 @@
           "approximateLocalReturn": 0.038893524054723905,
           "asOf": "2026-12-24T00:00:00.000Z",
           "benchmarkReturnOnDecompositionDates": -0.0547395511040526,
-          "computedAt": "2026-12-26T19:31:02.999Z",
+          "computedAt": "2026-12-26T21:31:03.864Z",
           "contractVersion": "rlfx-global-decomposition/v1",
           "currency": "INR",
           "freshUntil": null,
@@ -2505,7 +2506,7 @@
         "projection": {
           "asOf": "2026-12-24T00:00:00.000Z",
           "availability": "current",
-          "computedAt": "2026-12-26T19:31:02.999Z",
+          "computedAt": "2026-12-26T21:31:03.864Z",
           "contractVersion": "rl-tool-read/v1",
           "deepLink": "global-rotation-lab.html#simple",
           "freshUntil": null,
@@ -2523,7 +2524,7 @@
                 "approximateLocalReturn": 0.038893524054723905,
                 "asOf": "2026-12-24T00:00:00.000Z",
                 "benchmarkReturnOnDecompositionDates": -0.0547395511040526,
-                "computedAt": "2026-12-26T19:31:02.999Z",
+                "computedAt": "2026-12-26T21:31:03.864Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
@@ -3118,7 +3119,7 @@
               "usdLeadership": {
                 "asOf": "2026-12-24T00:00:00.000Z",
                 "benchmarkReturn": -0.05004408651622272,
-                "computedAt": "2026-12-26T19:31:02.999Z",
+                "computedAt": "2026-12-26T21:31:03.864Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -3705,7 +3706,7 @@
         "usdLeadership": {
           "asOf": "2026-12-24T00:00:00.000Z",
           "benchmarkReturn": -0.05004408651622272,
-          "computedAt": "2026-12-26T19:31:02.999Z",
+          "computedAt": "2026-12-26T21:31:03.864Z",
           "contractVersion": "rlfx-global-usd-leadership/v1",
           "freshUntil": null,
           "horizonSessions": 63,
@@ -4234,7 +4235,7 @@
       "state": "ready"
     },
     "market-heatmap-lab": {
-      "asOf": "2026-12-26T19:31:04.506Z",
+      "asOf": "2026-12-26T21:31:05.092Z",
       "deepLink": "market-heatmap-lab.html",
       "id": "market-heatmap-lab",
       "metrics": {
@@ -4368,12 +4369,12 @@
       "metrics": {
         "drivers": {
           "breadth": 0,
-          "btc63": -38.797427036462885,
+          "btc63": -39.20112187847729,
           "dbc63": -13.243408449659967,
           "gld63": -15.497826860820963,
           "goldSilverRatio63": 28.275623827738116,
           "qqq63": -8.391109270062891,
-          "tip63": 0.4608523232021655,
+          "tip63": 0.46084492800788635,
           "tlt63": 2.08862900989093,
           "uup63": 3.703701729069464,
           "xle63": 0.7321104237205889,
@@ -4527,7 +4528,7 @@
               {
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series.",
                 "label": "Duration / real-rate proxy",
-                "score": 51.84505302119547,
+                "score": 51.84502713801549,
                 "symbols": [
                   "TLT",
                   "TIP"
@@ -4559,7 +4560,7 @@
               {
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series.",
                 "label": "Duration / real-rate proxy",
-                "score": 51.84505302119547,
+                "score": 51.84502713801549,
                 "symbols": [
                   "TLT",
                   "TIP"
@@ -4635,20 +4636,20 @@
               {
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly.",
                 "label": "Volatility / drawdown",
-                "score": 42.23585980147989,
+                "score": 42.19015493884037,
                 "symbols": []
               }
             ],
             "maxDrawdown": 50.33,
             "model": "bitcoin",
-            "mom126": -35.85,
-            "mom21": 14.94,
-            "mom63": -38.8,
-            "riskPenalty": 14.44,
+            "mom126": -36.28,
+            "mom21": 14.18,
+            "mom63": -39.2,
+            "riskPenalty": 14.45,
             "score": 6.3,
             "ticker": "BTC-USD",
             "trend": "Downtrend",
-            "vol": 54.68
+            "vol": 54.71
           },
           "DBC": {
             "asOf": "2026-12-24T14:30:00.000Z",
@@ -4697,7 +4698,7 @@
               {
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series.",
                 "label": "Duration / real-rate proxy",
-                "score": 51.84505302119547,
+                "score": 51.84502713801549,
                 "symbols": [
                   "TLT",
                   "TIP"
@@ -4823,15 +4824,15 @@
       "source": "owning-tool-functions"
     },
     "research-agenda-lab": {
-      "asOf": "2026-12-26T19:31:04.640Z",
+      "asOf": "2026-12-26T21:31:05.228Z",
       "deepLink": "research-agenda-lab.html#power/geopolitical-supply-shock",
       "id": "research-agenda-lab",
       "metrics": {
         "agendaRead": {
-          "asOf": "2026-12-26T19:31:04.640Z",
+          "asOf": "2026-12-26T21:31:05.228Z",
           "contractVersion": "research-agenda-read/v1",
-          "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
-          "readFingerprint": "sha256:828dff5f5ef64e98357079477ea8701ba1b4fcc3bb49d337e916c3b5c1401d22",
+          "generationId": "generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681",
+          "readFingerprint": "sha256:80ac36bc39d1f58f6222a50ea9726086145d68bb6d083e879932ea4d82c1e99b",
           "topics": [
             {
               "changeAssessment": "insufficient-evidence",
@@ -4843,7 +4844,7 @@
               "outcome": "unavailable",
               "predecessorDossierId": null,
               "reason": "RLAGENDA-CONTRACT-MISSING-MEMBER",
-              "reviewId": "review-e18f81248093f0161821f2bbf92d1ea74ef908b7c98bc0265d2d5cccaa72714c",
+              "reviewId": "review-adbb861388895a7601cc2180e0958e0fbb25efaaf443f37fe8fdd23b3b312c7e",
               "selectionReason": "mode-required",
               "state": "unavailable",
               "supersedesDossierId": null,
@@ -4856,12 +4857,12 @@
               "mode": "cadence",
               "modelState": "unavailable",
               "newestEvidenceAgeHours": null,
-              "outcome": "unavailable",
+              "outcome": "not-due",
               "predecessorDossierId": null,
-              "reason": "topic-model-not-applicable",
-              "reviewId": "review-9cd544d6353f3d317154d19b998c0949e5c8029a55dd8890656edcd0d46f5c6d",
-              "selectionReason": "cadence-elapsed",
-              "state": "unavailable",
+              "reason": "cadence-not-elapsed",
+              "reviewId": null,
+              "selectionReason": "cadence-not-elapsed",
+              "state": "not-due",
               "supersedesDossierId": null,
               "topicId": "defense-earnings-acceleration"
             },
@@ -4884,18 +4885,18 @@
           ]
         },
         "contractVersion": "research-agenda-tool-read/v1",
-        "deferredTopicCount": 1,
-        "generationId": "generation-cd2f2ba179d6d9c4139eebb776aef5d57eeff153e9430a57a319d6c6db047a31",
-        "readFingerprint": "sha256:828dff5f5ef64e98357079477ea8701ba1b4fcc3bb49d337e916c3b5c1401d22",
+        "deferredTopicCount": 2,
+        "generationId": "generation-9e09cdacc3d2a11c470276059a92117a692f6c624d9b500fbfee52847a362681",
+        "readFingerprint": "sha256:80ac36bc39d1f58f6222a50ea9726086145d68bb6d083e879932ea4d82c1e99b",
         "reviewedTopicCount": 0,
-        "unavailableTopicCount": 2
+        "unavailableTopicCount": 1
       },
-      "read": "Geopolitical supply shock: the current outcome is unavailable. Defense earnings acceleration: the current outcome is unavailable. Food, grains and fertilizer: the current outcome is not due.",
+      "read": "Geopolitical supply shock: the current outcome is unavailable. Defense earnings acceleration: the current outcome is not due. Food, grains and fertilizer: the current outcome is not due.",
       "source": "research-agenda-current",
       "state": "unavailable"
     },
     "sector-research-lab": {
-      "asOf": "2026-12-26T19:31:02.899Z",
+      "asOf": "2026-12-26T21:31:03.762Z",
       "deepLink": "sector-research-lab.html",
       "id": "sector-research-lab",
       "metrics": {
@@ -5004,41 +5005,41 @@
   },
   "watchlistNotes": {
     "FBTC": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: FBTC 43.12, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: FBTC 43.12, bear-stack."
     },
     "FETH": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: FETH 15.65, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: FETH 15.65, bear-stack."
     },
     "FMTM": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: FMTM 37.63, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: FMTM 37.63, bear-stack."
     },
     "GLD": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: GLD 332.44, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: GLD 332.44, bear-stack."
     },
     "MSFT": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: MSFT 466.63, tangled."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: MSFT 466.63, tangled."
     },
     "QQQ": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: QQQ 680.84, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: QQQ 680.84, bear-stack."
     },
     "SOXX": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: SOXX 141.76, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: SOXX 141.76, bear-stack."
     },
     "SPCX": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: SPCX 155.15, n/a."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: SPCX 155.15, n/a."
     },
     "SPMO": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: SPMO 129.01, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: SPMO 129.01, bear-stack."
     },
     "VGT": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: VGT 108.91, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: VGT 108.91, bear-stack."
     },
     "XLE": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: XLE 62.08, tangled."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: XLE 62.08, tangled."
     },
     "XLK": {
-      "status": "Current snapshot 2026-12-26T20:00:00.000Z: XLK 167.56, bear-stack."
+      "status": "Current snapshot 2026-12-26T22:00:00.000Z: XLK 167.56, bear-stack."
     }
   },
-  "window": "pre-close"
+  "window": "after-hours"
 }

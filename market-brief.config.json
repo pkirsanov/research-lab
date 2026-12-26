@@ -570,7 +570,7 @@
         "policyId": "artifact-budget/v1",
         "maxBarsPerSymbolTradingDate": 200,
         "maxSymbolsPerRun": 48,
-        "maxNormalizedObservationBytes": 262144,
+        "maxNormalizedObservationBytes": 2097152,
         "rawBodyRetention": "hash-only"
     },
     "shock-transmission/resource-policy/v1": {

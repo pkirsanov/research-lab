@@ -1,0 +1,92 @@
+{
+  "contractVersion": "research-review/v1",
+  "reviewId": "review-1ac83a3e7e144398487cd4c18f7685e7cab6df727d6ea00bfcce5083a7d7928d",
+  "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
+  "topicId": "food-inputs-outlook",
+  "attemptedAt": "2026-12-26T15:31:17.498Z",
+  "validationState": "validated",
+  "historicalOnly": false,
+  "mode": "cadence",
+  "selectionReason": "cadence-elapsed",
+  "completePass": false,
+  "outcome": "unavailable",
+  "reason": "topic-model-not-applicable",
+  "newestEvidenceAgeHours": null,
+  "changeAssessment": "insufficient-evidence",
+  "sectionStates": [
+    {
+      "sectionId": "grains-outlook",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no public crop, grain production, inventory, trade, or weather observation was supplied in the frozen input; all three acquisition requirements are missing-or-stale with zero retained sources.",
+      "gaps": [
+        "No grains production, inventory, trade, or weather data present.",
+        "No committed public bar for any agriculture proxy."
+      ]
+    },
+    {
+      "sectionId": "fertilizer-inputs",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no nitrogen, phosphate, potash, ammonia price, natural gas feedstock cost, or export restriction data was supplied.",
+      "gaps": [
+        "No fertilizer price or feedstock cost observation present.",
+        "No export restriction event named in the input."
+      ]
+    },
+    {
+      "sectionId": "input-cost-transmission",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: without fertilizer or grain input cost data, no transmission path from input costs to crop economics can be assessed.",
+      "gaps": [
+        "No input cost observation to trace transmission."
+      ]
+    },
+    {
+      "sectionId": "declared-catalysts",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no catalyst event, date, or source was supplied in the frozen input for grains or fertilizer.",
+      "gaps": [
+        "No catalyst named in the input."
+      ]
+    },
+    {
+      "sectionId": "move-ranges",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no price level, range, or chart point for any grains or fertilizer instrument was supplied.",
+      "gaps": [
+        "No price level or range data present."
+      ]
+    },
+    {
+      "sectionId": "invalidations",
+      "status": "unavailable",
+      "interpretation": "The declared invalidation condition (input-observation-superseded) cannot be evaluated because no prior crop or fertilizer observation exists in the input to be superseded.",
+      "gaps": [
+        "No prior observation to test for supersession."
+      ]
+    },
+    {
+      "sectionId": "source-ledger",
+      "status": "unavailable",
+      "interpretation": "The evidence bundle contains zero retained sources, zero independent origin groups, and zero corroborated material claims; all three material claims are uncorroborated and unsupported on freshness.",
+      "gaps": [
+        "Zero retained sources in the bundle.",
+        "Zero corroborated claims."
+      ]
+    },
+    {
+      "sectionId": "predecessor-change-assessment",
+      "status": "unavailable",
+      "interpretation": "No prior dossier exists (priorDossier is null), so no change assessment against a predecessor is possible.",
+      "gaps": [
+        "No prior dossier to compare against."
+      ]
+    }
+  ],
+  "evidenceIds": [],
+  "modelSnapshotRef": null,
+  "chartState": "unavailable",
+  "triggerStates": "unavailable",
+  "invalidationStates": "unavailable",
+  "dossierRef": null,
+  "predecessorDossierRef": null
+}

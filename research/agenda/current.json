@@ -1,11 +1,11 @@
 {
   "contractVersion": "research-agenda-current/v1",
-  "updatedAt": "2026-11-09T19:32:02.400Z",
+  "updatedAt": "2026-12-26T15:31:17.498Z",
   "generationRef": {
-    "path": "research/agenda/generations/generation-d10a92128f8c7824ae95a775922c1a89241f5c697f24644afb5788820b1dc036.json",
-    "sha256": "sha256:5154c84cbb08eadbfc06a2612dd8bd3d747b165e9f7c5820f470b0c6dd8969f8",
+    "path": "research/agenda/generations/generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1.json",
+    "sha256": "sha256:f97d29a790ebad5494e1af36564a3b4919bc9e54e66fcc4cf9dab0ab7e360ba5",
     "contractVersion": "research-generation/v1",
-    "generationId": "generation-d10a92128f8c7824ae95a775922c1a89241f5c697f24644afb5788820b1dc036",
+    "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
     "topicId": null,
     "historicalOnly": false
   },
@@ -14,10 +14,10 @@
       "topicId": "geopolitical-supply-shock",
       "state": "unavailable",
       "reviewRef": {
-        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-d10a92128f8c7824ae95a775922c1a89241f5c697f24644afb5788820b1dc036.json",
-        "sha256": "sha256:fccb4d0c819c7e71588d6995ac8cb34f9575ce717367779d5a3cf8126a7cb9d8",
+        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1.json",
+        "sha256": "sha256:e52aa68f3524659c345c9a118050a00046580b8e01716a8a10077cfbbed59963",
         "contractVersion": "research-review/v1",
-        "generationId": "generation-d10a92128f8c7824ae95a775922c1a89241f5c697f24644afb5788820b1dc036",
+        "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
         "topicId": "geopolitical-supply-shock",
         "historicalOnly": false
       },
@@ -25,14 +25,21 @@
     },
     {
       "topicId": "defense-earnings-acceleration",
-      "state": "not-due",
+      "state": "deferred",
       "reviewRef": null,
       "dossierRef": null
     },
     {
       "topicId": "food-inputs-outlook",
-      "state": "not-due",
-      "reviewRef": null,
+      "state": "unavailable",
+      "reviewRef": {
+        "path": "research/agenda/reviews/food-inputs-outlook/generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1.json",
+        "sha256": "sha256:833703fa1f5bdd9ac33a064082d6363d86e1e3b350bd9bc38bc5eee6b5078c3a",
+        "contractVersion": "research-review/v1",
+        "generationId": "generation-e72f84564a3e1b696c1ee2e91ec8692f3a534133112679196bc689e5d9590bc1",
+        "topicId": "food-inputs-outlook",
+        "historicalOnly": false
+      },
       "dossierRef": null
     }
   ]

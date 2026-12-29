@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29T20:00:00.000Z",
+  "asOf": "2026-12-29T22:00:00.000Z",
   "attention": [
     {
       "contractVersion": "decision-attention/v1",
@@ -450,7 +450,7 @@
       "title": "Leadership is still being scored offshore and in real assets while US breadth barely holds the line: global rotation ranks EWS (Singapore) at 92.5/100 far ahead of the US-heavy ACWI and the real-assets composite leads with crypto and broad commodities (ETH-USD 79.4, DBC/PDBC 74.4) as gold stays weak (39.3) and silver weaker (19.4) — a where-is-the-bid migration that now coincides with a thinning domestic cushion but still resolves only to relative-strength scores, so no scoreable tactical call is published"
     }
   ],
-  "generatedAt": "2026-12-29T20:16:49.168Z",
+  "generatedAt": "2026-12-29T22:03:41.657Z",
   "groups": [
     {
       "breadth": {
@@ -857,7 +857,7 @@
         "trigger": "Deploy hedges on a confirmed break below the 735 put wall."
       }
     ],
-    "sessionDate": "2026-12-29",
+    "sessionDate": "2026-12-30",
     "thesis": "SPY 737.41 sits tangled between 50d 735.35 and 200d 733.67 with VIX 15.64; dealer gamma positive with walls at 735/740 and flip at 732.74, keeping the tape range-bound into the close of 2026-12-29."
   },
   "psychology": {

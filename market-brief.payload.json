@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30T22:00:00.000Z",
+  "asOf": "2026-12-30T20:00:00.000Z",
   "attention": [
     {
       "contractVersion": "decision-attention/v1",
@@ -654,7 +654,7 @@
       "title": "Leadership is still being scored offshore and in real assets while US breadth barely holds the line: global rotation ranks EWS (Singapore) at 92.5/100 far ahead of the US-heavy ACWI and the real-assets composite leads with crypto and broad commodities (ETH-USD 79.4, DBC/PDBC 74.4) as gold stays weak (39.3) and silver weaker (19.4) — a where-is-the-bid migration that now coincides with a thinning domestic cushion but still resolves only to relative-strength scores, so no scoreable tactical call is published"
     }
   ],
-  "generatedAt": "2026-12-30T21:31:49.662Z",
+  "generatedAt": "2026-12-30T21:53:13.341Z",
   "groups": [
     {
       "breadth": {
@@ -1050,7 +1050,7 @@
         "trigger": "Maintain the hedge while SPY remains below the gamma flip at 732.54."
       }
     ],
-    "sessionDate": "2026-12-31",
+    "sessionDate": "2026-12-30",
     "thesis": "SPY 729.61 sits in a bear-stack with 50d at 736.68 and 200d at 738.10 overhead; VIX 16.82 is calm but leadership is narrow at 6.45% breadth, and options flow is put-heavy. The structural picture favors caution into 2026-12-31."
   },
   "psychology": {

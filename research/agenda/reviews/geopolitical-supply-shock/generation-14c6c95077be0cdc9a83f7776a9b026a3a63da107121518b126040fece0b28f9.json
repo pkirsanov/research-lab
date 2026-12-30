@@ -1,0 +1,89 @@
+{
+  "contractVersion": "research-review/v1",
+  "reviewId": "review-ea73d6ccf40ca846c7ffc309d9b1b5bf96bb46cf849f0d5074edb03bb65feba8",
+  "generationId": "generation-14c6c95077be0cdc9a83f7776a9b026a3a63da107121518b126040fece0b28f9",
+  "topicId": "geopolitical-supply-shock",
+  "attemptedAt": "2026-12-30T15:32:30.463Z",
+  "validationState": "validated",
+  "historicalOnly": false,
+  "mode": "every-generation",
+  "selectionReason": "mode-required",
+  "completePass": false,
+  "outcome": "unavailable",
+  "reason": "RLAGENDA-CONTRACT-MISSING-MEMBER",
+  "newestEvidenceAgeHours": null,
+  "changeAssessment": "insufficient-evidence",
+  "sectionStates": [
+    {
+      "sectionId": "actor-reaction-functions",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no official policy statements or verified actor declarations were acquired within the 24-hour freshness window; all three material claims are uncorroborated and unsupported.",
+      "gaps": [
+        "No official-policy-and-statements source retained; actor-state claims for United States, Iran, Houthis, Gulf exporters, Oman mediators, shipping insurers, and OPEC buffer producers cannot be assessed."
+      ]
+    },
+    {
+      "sectionId": "escalation-scenario-tree",
+      "status": "unavailable",
+      "interpretation": "The definition supplies structural priors (staged-reopening 0.3, managed-coercion 0.5, escalation 0.2) but no current evidence triggers entry or invalidation conditions; scenario probabilities cannot be updated.",
+      "gaps": [
+        "No measured-maritime-flow or official-policy evidence to confirm or deny entry triggers (transit-restriction-observed, insured-capacity-tightens) or invalidations (transit-normalizes, insurance-normalizes)."
+      ]
+    },
+    {
+      "sectionId": "physical-and-insured-flow-state",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no measured transit, loading, delay, or insured-capacity observation was acquired for Hormuz, Bab el-Mandeb, or the Red Sea within the 24-hour window.",
+      "gaps": [
+        "measured-maritime-flow requirement state is missing-or-stale; physical-flow and insured-flow claims are uncorroborated and unsupported."
+      ]
+    },
+    {
+      "sectionId": "channel-transmission",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no energy or input balance data (inventory, production, export, or policy response) was acquired for oil, refined products, LNG, fertilizer, aluminum, or shipping within the 72-hour window.",
+      "gaps": [
+        "energy-and-input-balances requirement state is missing-or-stale; transmission-input claim is uncorroborated and unsupported."
+      ]
+    },
+    {
+      "sectionId": "us-listed-proxy-sensitivity",
+      "status": "unavailable",
+      "interpretation": "Committed daily bars for declared proxies (BNO, USO, XLE, MPC, PSX, XOM, CVX, COP, DBA, DBC, XLB, XLI) are available as of 2026-12-29T23:59:59.000Z, but without current flow-state or channel-shock inputs the sensitivity model cannot produce a calibrated output.",
+      "gaps": [
+        "Proxy bars exist but no current physical-flow or insured-flow state is available to drive the transmission model."
+      ]
+    },
+    {
+      "sectionId": "triggers-and-invalidations",
+      "status": "unavailable",
+      "interpretation": "No trigger or invalidation condition can be evaluated because the required physical-flow, insured-flow, and policy-response observations are all missing or stale.",
+      "gaps": [
+        "transit-restriction-observed, insured-capacity-tightens, inventory-response-confirmed, transit-normalizes, insurance-normalizes, and evidence-stales cannot be assessed."
+      ]
+    },
+    {
+      "sectionId": "source-ledger",
+      "status": "unavailable",
+      "interpretation": "Three of four source requirements are missing-or-stale; only committed-public-bars is reused and current; zero independent origins and zero corroborated material claims exist in the bundle.",
+      "gaps": [
+        "official-policy-and-statements, measured-maritime-flow, and energy-and-input-balances all lack retained sources."
+      ]
+    },
+    {
+      "sectionId": "predecessor-change-assessment",
+      "status": "unavailable",
+      "interpretation": "No prior dossier exists (priorDossier is null); no change assessment can be produced.",
+      "gaps": [
+        "priorDossier is null; no predecessor output to compare against."
+      ]
+    }
+  ],
+  "evidenceIds": [],
+  "modelSnapshotRef": null,
+  "chartState": "unavailable",
+  "triggerStates": "unavailable",
+  "invalidationStates": "unavailable",
+  "dossierRef": null,
+  "predecessorDossierRef": null
+}

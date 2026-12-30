@@ -1,0 +1,96 @@
+{
+  "contractVersion": "research-review/v1",
+  "reviewId": "review-ca35b2fcc945cfa98ba000afbf5ea200f117957f74b6e8a0b7f17c3d9086ad06",
+  "generationId": "generation-ec46c0230b15869155c8221a34a69af58284e0675e9ad7f96311526e5978f5ce",
+  "topicId": "geopolitical-supply-shock",
+  "attemptedAt": "2026-12-30T12:01:07.360Z",
+  "validationState": "validated",
+  "historicalOnly": false,
+  "mode": "every-generation",
+  "selectionReason": "mode-required",
+  "completePass": false,
+  "outcome": "unavailable",
+  "reason": "RLAGENDA-CONTRACT-MISSING-MEMBER",
+  "newestEvidenceAgeHours": null,
+  "changeAssessment": "insufficient-evidence",
+  "sectionStates": [
+    {
+      "sectionId": "actor-reaction-functions",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no official policy statements or verified actor declarations were acquired for the United States, Iran, Oman mediators, Gulf exporters, Houthis, shipping insurers, or OPEC buffer producers within the 24-hour freshness window.",
+      "gaps": [
+        "official-policy-and-statements requirement state is missing-or-stale with zero retained sources",
+        "no verified actor-state claims available for any declared actor"
+      ]
+    },
+    {
+      "sectionId": "escalation-scenario-tree",
+      "status": "unavailable",
+      "interpretation": "The structural scenario tree (staged-reopening prior 0.3, managed-coercion prior 0.5, escalation prior 0.2) is defined but no current evidence supports updating or confirming any branch; all three material claims are uncorroborated and unsupported.",
+      "gaps": [
+        "no observed trigger fired: transit-restriction-observed, insured-capacity-tightens, and inventory-response-confirmed all lack supporting evidence",
+        "no independent origin groups corroborate any scenario node"
+      ]
+    },
+    {
+      "sectionId": "physical-and-insured-flow-state",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no measured maritime transit, loading, delay, or insured-capacity observation was acquired for Hormuz, Bab el-Mandeb, or the Red Sea within the 24-hour freshness window.",
+      "gaps": [
+        "measured-maritime-flow requirement state is missing-or-stale",
+        "physical-flow and insured-flow claim coverage is unsupported"
+      ]
+    },
+    {
+      "sectionId": "channel-transmission",
+      "status": "unavailable",
+      "interpretation": "Insufficient evidence: no confirmed inventory, production, export, or policy-response data was acquired for oil, refined products, LNG, fertilizer, aluminum, or shipping channels within the 72-hour freshness window.",
+      "gaps": [
+        "energy-and-input-balances requirement state is missing-or-stale",
+        "transmission-input claim coverage is unsupported"
+      ]
+    },
+    {
+      "sectionId": "us-listed-proxy-sensitivity",
+      "status": "unavailable",
+      "interpretation": "Committed daily bars for declared proxies (BNO, USO, XLE, MPC, PSX, XOM, CVX, COP, DBA, DBC, XLB, XLI) are available as of 2026-12-29T23:59:59.000Z, but without current flow-state or channel-shock evidence the sensitivity model cannot be calibrated to a live scenario.",
+      "gaps": [
+        "committed-public-bars are reused but no upstream flow or transmission evidence exists to activate proxy sensitivity ranges"
+      ]
+    },
+    {
+      "sectionId": "triggers-and-invalidations",
+      "status": "unavailable",
+      "interpretation": "None of the three declared triggers (transit-restriction-observed, insured-capacity-tightens, inventory-response-confirmed) has a supporting observation; none of the three invalidations (transit-normalizes, insurance-normalizes, evidence-stales) can be confirmed or denied.",
+      "gaps": [
+        "all trigger conditions lack observed evidence",
+        "evidence-stales invalidation is itself active because no supporting observation remains inside the 24-hour freshness window"
+      ]
+    },
+    {
+      "sectionId": "source-ledger",
+      "status": "unavailable",
+      "interpretation": "The evidence bundle contains zero retained sources, zero independent origin groups, and three rejected material claims; the source ledger is empty.",
+      "gaps": [
+        "retainedSourceCount is 0",
+        "independentOriginCount is 0",
+        "all three material claims are rejected"
+      ]
+    },
+    {
+      "sectionId": "predecessor-change-assessment",
+      "status": "unavailable",
+      "interpretation": "No prior dossier exists (priorDossier is null), so no change assessment against a predecessor is possible.",
+      "gaps": [
+        "priorDossier is null"
+      ]
+    }
+  ],
+  "evidenceIds": [],
+  "modelSnapshotRef": null,
+  "chartState": "unavailable",
+  "triggerStates": "unavailable",
+  "invalidationStates": "unavailable",
+  "dossierRef": null,
+  "predecessorDossierRef": null
+}

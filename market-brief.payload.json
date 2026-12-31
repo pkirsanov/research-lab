@@ -167,92 +167,6 @@
     "trendEvidence": "SPY 729.61 bear-stack (50d 736.68, 200d 738.10); intraday tape reads Trend day down under Mixed control with VWAP at 730.98.",
     "whatWouldChangeIt": "A daily SPY close above 738.10 would break the bear-stack and shift the backdrop constructive."
   },
-  "budget": {
-    "byField": [
-      {
-        "chars": 0,
-        "path": "headline"
-      },
-      {
-        "chars": 29,
-        "path": "dataAsOf.labels.bars"
-      },
-      {
-        "chars": 8,
-        "path": "dataAsOf.labels.macro"
-      },
-      {
-        "chars": 58,
-        "path": "attention[].headline"
-      },
-      {
-        "chars": 0,
-        "path": "attention[].what"
-      },
-      {
-        "chars": 48,
-        "path": "attention[].escalationTrigger"
-      },
-      {
-        "chars": 46,
-        "path": "attention[].invalidation"
-      },
-      {
-        "chars": 17,
-        "path": "crossAsset.legs[].label"
-      },
-      {
-        "chars": 77,
-        "path": "crossAsset.legs[].withheld"
-      },
-      {
-        "chars": 295,
-        "path": "crossAsset.dark[].reason"
-      },
-      {
-        "chars": 90,
-        "path": "crossAsset.dark[].withheld"
-      },
-      {
-        "chars": 107,
-        "path": "crossAsset.dark[].substitutionRefusal"
-      },
-      {
-        "chars": 83,
-        "path": "changed[].line"
-      },
-      {
-        "chars": 13,
-        "path": "rollUp.line"
-      },
-      {
-        "chars": 0,
-        "path": "trackRecord.line"
-      }
-    ],
-    "caps": {
-      "decisionCard": 300,
-      "detail": 700,
-      "headline": 140,
-      "total": 3000
-    },
-    "cards": [
-      {
-        "chars": 152,
-        "path": "attention[0]"
-      }
-    ],
-    "contractVersion": "budget-measurement/v1",
-    "detail": [
-      {
-        "chars": 207,
-        "path": "attention[0].rationale"
-      }
-    ],
-    "disclosedTotal": 51338,
-    "total": 871,
-    "violations": []
-  },
   "changed": [
     {
       "cur": {
@@ -5184,5 +5098,91 @@
       "status": "Current snapshot 2026-12-30T22:00:00.000Z: XLK 165.25, bear-stack."
     }
   },
-  "window": "after-hours"
+  "window": "after-hours",
+  "budget": {
+    "contractVersion": "budget-measurement/v1",
+    "total": 871,
+    "byField": [
+      {
+        "path": "headline",
+        "chars": 0
+      },
+      {
+        "path": "dataAsOf.labels.bars",
+        "chars": 29
+      },
+      {
+        "path": "dataAsOf.labels.macro",
+        "chars": 8
+      },
+      {
+        "path": "attention[].headline",
+        "chars": 58
+      },
+      {
+        "path": "attention[].what",
+        "chars": 0
+      },
+      {
+        "path": "attention[].escalationTrigger",
+        "chars": 48
+      },
+      {
+        "path": "attention[].invalidation",
+        "chars": 46
+      },
+      {
+        "path": "crossAsset.legs[].label",
+        "chars": 17
+      },
+      {
+        "path": "crossAsset.legs[].withheld",
+        "chars": 77
+      },
+      {
+        "path": "crossAsset.dark[].reason",
+        "chars": 295
+      },
+      {
+        "path": "crossAsset.dark[].withheld",
+        "chars": 90
+      },
+      {
+        "path": "crossAsset.dark[].substitutionRefusal",
+        "chars": 107
+      },
+      {
+        "path": "changed[].line",
+        "chars": 83
+      },
+      {
+        "path": "rollUp.line",
+        "chars": 13
+      },
+      {
+        "path": "trackRecord.line",
+        "chars": 0
+      }
+    ],
+    "disclosedTotal": 50814,
+    "caps": {
+      "headline": 140,
+      "decisionCard": 300,
+      "total": 3000,
+      "detail": 700
+    },
+    "cards": [
+      {
+        "path": "attention[0]",
+        "chars": 152
+      }
+    ],
+    "detail": [
+      {
+        "path": "attention[0].rationale",
+        "chars": 207
+      }
+    ],
+    "violations": []
+  }
 }

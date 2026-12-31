@@ -240,6 +240,25 @@ export function dropCausalElevations(payload, findings) {
   }));
 }
 
+/**
+ * The composer (build-attention-items.mjs) is the writer that re-measures the output budget through
+ * rlcockpit (F-017-06). This gate's --drop-* repair paths rewrite the payload AFTER the composer has
+ * measured, so a withheld row leaves the persisted budget describing content that is no longer in the
+ * file — the exact stale-figure defect the selftest refuses. Re-measure here so a repair leaves the
+ * budget describing the payload it actually writes. Mirrors the composer exactly: drop the old budget
+ * block, measure the remainder, persist the fresh measurement. A non-v2 payload or a missing policy is
+ * left untouched, matching the composer's own guard.
+ */
+function remeasureBudgetAfterRepair(payload) {
+  if (!payload || payload.contractVersion !== BRIEF_PAYLOAD_BUDGET_CONTRACT) return payload;
+  const budgetPolicy = loadJson('market-brief.config.json')?.['output-budget/v1'];
+  if (!budgetPolicy || typeof budgetPolicy !== 'object') return payload;
+  const subject = JSON.parse(JSON.stringify(payload));
+  delete subject.budget;
+  subject.budget = RLCOCKPIT.measureDefaultVisible(subject, budgetPolicy);
+  return subject;
+}
+
 /* ── The §9 events contract on the publish path ──────────────────────────────────────────────────
    notes/market-brief.md pins the events block at `{ event, when, type, consensus, impliedMovePct,
    scenarios:[{ name, prob, expectedEffect }], psychologyNote }`. Twenty-one payload revisions carry
@@ -1109,6 +1128,7 @@ function main() {
 
   if (unscoreable.length && repair) {
     payload = dropUnscoreableActions(payload, unscoreable);
+    payload = remeasureBudgetAfterRepair(payload);
     writeFileSync(resolve(ROOT, payloadPath), JSON.stringify(payload, null, 2) + '\n');
     console.error(`[brief-contract] D16 withheld ${unscoreable.length} unscoreable call(s) from ${payloadPath} — the rest of the brief still publishes`);
   }
@@ -1118,6 +1138,7 @@ function main() {
   const ineligibleCausalElevations = causalPlanEligible ? [] : findCausalElevations(payload);
   if (ineligibleCausalElevations.length && repairCausal) {
     payload = dropCausalElevations(payload, ineligibleCausalElevations);
+    payload = remeasureBudgetAfterRepair(payload);
     writeFileSync(resolve(ROOT, payloadPath), JSON.stringify(payload, null, 2) + '\n');
     for (const finding of ineligibleCausalElevations) {
       console.error(`[brief-contract] causal low-noise withheld ${finding.field}[${finding.index}] because causal-rotation-lab is not plan-eligible`);

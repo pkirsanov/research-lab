@@ -1,6 +1,6 @@
 {
   "contractVersion": "public-owner-reads/v1",
-  "generatedAt": "2026-12-31T12:01:03.145Z",
+  "generatedAt": "2026-12-31T15:31:15.512Z",
   "asOf": "2026-12-31",
   "source": "committed same-origin snapshots via rlmetrics",
   "tickers": [
@@ -574,13 +574,13 @@
     "options-structure-lab": {
       "MSFT": {
         "state": "current",
-        "read": "Options imply a 1.5% move by 2026-12-31.",
-        "asOf": "2026-12-30T00:00:00.000Z",
+        "read": "Options imply a 1.6% move by 2026-12-31.",
+        "asOf": "2026-12-31T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "impliedVol": 0.287975,
-          "impliedMovePct": 1.5073,
+          "impliedVol": 0.29995,
+          "impliedMovePct": 1.57,
           "expiry": "2026-12-31",
           "daysToExpiry": 1,
           "atTheMoneyContracts": 4
@@ -590,13 +590,13 @@
       },
       "QQQ": {
         "state": "current",
-        "read": "Options imply a 1.1% move by 2026-12-31.",
-        "asOf": "2026-12-30T00:00:00.000Z",
+        "read": "Options imply a 1.6% move by 2026-12-31.",
+        "asOf": "2026-12-31T00:00:00.000Z",
         "provenance": "same-origin-snapshot",
         "gapReason": null,
         "metrics": {
-          "impliedVol": 0.21785,
-          "impliedMovePct": 1.1403,
+          "impliedVol": 0.31235,
+          "impliedMovePct": 1.6349,
           "expiry": "2026-12-31",
           "daysToExpiry": 1,
           "atTheMoneyContracts": 4

@@ -1,335 +1,335 @@
 {
-  "asOf": "2026-12-31T12:30:00.000Z",
-  "generatedAt": "2026-12-31T13:00:22.612Z",
-  "window": "pre-market",
+  "asOf": "2026-12-31T16:00:00.000Z",
+  "generatedAt": "2026-12-31T15:31:15.420Z",
+  "window": "morning",
   "marketClosed": false,
   "nextSessionDate": "2026-12-31",
   "dataFreshness": {
     "bars": {
-      "updated": "2026-12-31T12:00:54.671Z",
+      "updated": "2026-12-31T15:31:07.746Z",
       "symbolCount": 289,
       "expectedSessionDate": "2026-12-30",
       "refreshDate": "2026-12-31",
-      "refreshWindow": "pre-market",
+      "refreshWindow": "morning",
       "freshSymbolCount": 289,
       "carriedSymbolCount": 0,
       "missingSymbolCount": 0
     },
     "options": {
-      "updated": "2026-12-31T13:00:16.655Z",
+      "updated": "2026-12-31T15:31:09.619Z",
       "symbolCount": 22,
       "expectedSessionDate": null,
       "refreshDate": "2026-12-31",
-      "refreshWindow": null,
+      "refreshWindow": "morning",
       "freshSymbolCount": 22,
       "carriedSymbolCount": 0,
       "missingSymbolCount": 0
     }
   },
   "regime": {
-    "band": "VIX 17.9",
+    "band": "VIX 17.6",
     "score": 0,
-    "vix": 17.88,
+    "vix": 17.56,
     "fearGreed": null
   },
   "bench": {
-    "px": 729.61,
-    "mom126": -1.6,
-    "mom252": 7.25,
-    "ma50Dist": -0.69,
-    "ma200Dist": -0.6,
-    "maStack": "tangled",
-    "pctFrom52wHigh": -6.05
+    "px": 724.85,
+    "mom126": -2.12,
+    "mom252": 6.68,
+    "ma50Dist": -1.22,
+    "ma200Dist": -1.29,
+    "maStack": "bear-stack",
+    "pctFrom52wHigh": -6.66
   },
   "names": {
     "MSFT": {
-      "px": 462.17,
-      "mom5": 0.71,
-      "mom21": -5.14,
-      "mom63": -9.72,
-      "mom126": 20.73,
-      "mom252": -4.33,
-      "ma50Dist": -5.86,
-      "ma200Dist": 2.69,
+      "px": 457.68,
+      "mom5": -0.55,
+      "mom21": -3.74,
+      "mom63": -10.58,
+      "mom126": 17.66,
+      "mom252": -5.33,
+      "ma50Dist": -6.49,
+      "ma200Dist": 1.62,
       "maStack": "tangled",
-      "pctFrom52wHigh": -16.69
+      "pctFrom52wHigh": -17.49
     },
     "QQQ": {
-      "px": 669.63,
-      "mom5": 0.07,
-      "mom21": 1.92,
-      "mom63": -9.32,
-      "mom126": -7.4,
-      "mom252": 8.41,
-      "ma50Dist": 0.07,
-      "ma200Dist": -2.65,
+      "px": 663.76,
+      "mom5": -1.99,
+      "mom21": -0.76,
+      "mom63": -10.39,
+      "mom126": -6.59,
+      "mom252": 7.71,
+      "ma50Dist": -0.65,
+      "ma200Dist": -3.55,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -11.7
+      "pctFrom52wHigh": -12.47
     },
     "SPMO": {
-      "px": 127.06,
-      "mom5": -0.58,
-      "mom21": 0.74,
-      "mom63": -16,
-      "mom126": -17.89,
-      "mom252": 6.19,
-      "ma50Dist": -1.78,
-      "ma200Dist": -8.68,
+      "px": 126.22,
+      "mom5": -1.96,
+      "mom21": -2,
+      "mom63": -17.19,
+      "mom126": -16,
+      "mom252": 5.73,
+      "ma50Dist": -2.2,
+      "ma200Dist": -9.31,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -21.11
+      "pctFrom52wHigh": -21.63
     },
     "FMTM": {
-      "px": 37.6,
-      "mom5": 0.59,
-      "mom21": -0.07,
-      "mom63": -3.37,
-      "mom126": -10.87,
-      "mom252": 15.42,
-      "ma50Dist": -0.21,
-      "ma200Dist": -2.86,
+      "px": 37.37,
+      "mom5": -0.25,
+      "mom21": -1.35,
+      "mom63": -3.97,
+      "mom126": -7.65,
+      "mom252": 15.46,
+      "ma50Dist": -0.72,
+      "ma200Dist": -3.48,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -13.63
+      "pctFrom52wHigh": -14.15
     },
     "XLK": {
-      "px": 165.25,
-      "mom5": 0.31,
-      "mom21": 2.26,
-      "mom63": -15.45,
-      "mom126": -10.73,
-      "mom252": 13.87,
-      "ma50Dist": -1.43,
-      "ma200Dist": -4.85,
+      "px": 163.77,
+      "mom5": -1.82,
+      "mom21": -0.92,
+      "mom63": -17.08,
+      "mom126": -9.07,
+      "mom252": 13.2,
+      "ma50Dist": -2.06,
+      "ma200Dist": -5.77,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -18.07
+      "pctFrom52wHigh": -18.8
     },
     "VGT": {
-      "px": 107.5,
-      "mom5": 0.35,
-      "mom21": 1.41,
-      "mom63": -14.4,
-      "mom126": -8.12,
-      "mom252": 13.16,
-      "ma50Dist": -1.78,
-      "ma200Dist": -4.17,
+      "px": 106.53,
+      "mom5": -1.7,
+      "mom21": -1.51,
+      "mom63": -16.07,
+      "mom126": -6.91,
+      "mom252": 12.46,
+      "ma50Dist": -2.43,
+      "ma200Dist": -5.1,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -17.12
+      "pctFrom52wHigh": -17.87
     },
     "SOXX": {
-      "px": 137.82,
-      "mom5": -1.98,
-      "mom21": 0.09,
-      "mom63": -27.18,
-      "mom126": -30.9,
-      "mom252": 35.86,
-      "ma50Dist": -4.72,
-      "ma200Dist": -15.7,
+      "px": 136.33,
+      "mom5": -4.75,
+      "mom21": -5.74,
+      "mom63": -28.93,
+      "mom126": -27.62,
+      "mom252": 34.57,
+      "ma50Dist": -5.36,
+      "ma200Dist": -16.67,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -36.74
+      "pctFrom52wHigh": -37.42
     },
     "SPCX": {
-      "px": 151,
-      "mom5": 0.43,
-      "mom21": 9.48,
-      "mom63": 0.09,
-      "mom126": -4.15,
+      "px": 150.63,
+      "mom5": -2.76,
+      "mom21": 9.55,
+      "mom63": 1.73,
+      "mom126": -7.02,
       "mom252": null,
-      "ma50Dist": 6.39,
+      "ma50Dist": 6.09,
       "ma200Dist": null,
       "maStack": "n/a",
-      "pctFrom52wHigh": -28.57
+      "pctFrom52wHigh": -28.74
     },
     "FBTC": {
-      "px": 41.95,
-      "mom5": 2.69,
-      "mom21": -17.13,
-      "mom63": -42.25,
-      "mom126": -19.68,
-      "mom252": -44.72,
-      "ma50Dist": -22.43,
-      "ma200Dist": -30.94,
+      "px": 43.83,
+      "mom5": 6.86,
+      "mom21": -16.57,
+      "mom63": -40.46,
+      "mom126": -18.11,
+      "mom252": -42.75,
+      "ma50Dist": -18.12,
+      "ma200Dist": -27.73,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -50.72
+      "pctFrom52wHigh": -48.51
     },
     "FETH": {
-      "px": 15.51,
-      "mom5": 2.31,
-      "mom21": -4.44,
-      "mom63": -41.63,
-      "mom126": -3.6,
-      "mom252": -46.85,
-      "ma50Dist": -15.15,
-      "ma200Dist": -24.84,
+      "px": 16.22,
+      "mom5": 7.06,
+      "mom21": -3.42,
+      "mom63": -39.68,
+      "mom126": -4.25,
+      "mom252": -45,
+      "ma50Dist": -10.48,
+      "ma200Dist": -21.26,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -54.07
+      "pctFrom52wHigh": -51.97
     },
     "GLD": {
-      "px": 322.23,
-      "mom5": -2.26,
-      "mom21": -2.99,
-      "mom63": -15.39,
-      "mom126": -13.05,
-      "mom252": -19.16,
-      "ma50Dist": -7.48,
-      "ma200Dist": -17.06,
+      "px": 328.1,
+      "mom5": -0.97,
+      "mom21": -0.76,
+      "mom63": -14.28,
+      "mom126": -13.23,
+      "mom252": -17.75,
+      "ma50Dist": -5.53,
+      "ma200Dist": -15.41,
       "maStack": "bear-stack",
-      "pctFrom52wHigh": -35.02
+      "pctFrom52wHigh": -33.84
     },
     "XLE": {
-      "px": 62.67,
-      "mom5": 1.99,
-      "mom21": 1.4,
-      "mom63": 2.58,
-      "mom126": 20.17,
-      "mom252": 44.19,
-      "ma50Dist": -0.15,
-      "ma200Dist": 4.94,
+      "px": 62.92,
+      "mom5": 2.25,
+      "mom21": 0.4,
+      "mom63": 1.03,
+      "mom126": 19.73,
+      "mom252": 43.68,
+      "ma50Dist": 0.4,
+      "ma200Dist": 5.31,
       "maStack": "tangled",
-      "pctFrom52wHigh": -9.9
+      "pctFrom52wHigh": -9.53
     }
   },
   "sectors": {
     "XLK": {
-      "rsMom1m": 2.38,
-      "rsMom3m": -11.43,
-      "rsMom6m": -9.13,
-      "rsRatio": 99.48,
-      "rsMom": 100.77,
+      "rsMom1m": 0.68,
+      "rsMom3m": -12.27,
+      "rsMom6m": -6.95,
+      "rsRatio": 99.46,
+      "rsMom": 100.55,
       "quad": "I",
-      "accel": 0.51,
+      "accel": -0.01,
       "rrgState": "Improving ↑",
       "rotation": "into",
       "maStack": "bear-stack",
-      "ma200Dist": -4.85
+      "ma200Dist": -5.77
     },
     "XLC": {
-      "rsMom1m": 5.26,
-      "rsMom3m": 7.53,
-      "rsMom6m": 6.62,
-      "rsRatio": 101.43,
-      "rsMom": 99.41,
+      "rsMom1m": 4.43,
+      "rsMom3m": 8.53,
+      "rsMom6m": 6.5,
+      "rsRatio": 101.36,
+      "rsMom": 99.47,
       "quad": "W",
-      "accel": -0.88,
+      "accel": -0.78,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 3.51
+      "ma200Dist": 2.75
     },
     "XLY": {
-      "rsMom1m": -1.82,
-      "rsMom3m": 12.39,
-      "rsMom6m": 1.71,
-      "rsRatio": 100.61,
-      "rsMom": 98.86,
+      "rsMom1m": -2.16,
+      "rsMom3m": 12.19,
+      "rsMom6m": 2.1,
+      "rsRatio": 100.53,
+      "rsMom": 99.08,
       "quad": "W",
-      "accel": -0.19,
+      "accel": 0.26,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 2.24
+      "ma200Dist": 1.26
     },
     "XLP": {
-      "rsMom1m": -2.31,
-      "rsMom3m": 14.43,
-      "rsMom6m": 9.14,
-      "rsRatio": 100.29,
-      "rsMom": 99.01,
+      "rsMom1m": -0.4,
+      "rsMom3m": 15.24,
+      "rsMom6m": 7.18,
+      "rsRatio": 100.32,
+      "rsMom": 99.2,
       "quad": "W",
-      "accel": -0.84,
+      "accel": -0.33,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 4.88
+      "ma200Dist": 4.52
     },
     "XLE": {
-      "rsMom1m": 1.52,
-      "rsMom3m": 6.6,
-      "rsMom6m": 21.78,
-      "rsRatio": 100.27,
-      "rsMom": 101.1,
+      "rsMom1m": 2.01,
+      "rsMom3m": 5.84,
+      "rsMom6m": 21.85,
+      "rsRatio": 100.6,
+      "rsMom": 101.5,
       "quad": "L",
-      "accel": 1.72,
+      "accel": 2.48,
       "rrgState": "Leading",
       "rotation": "into",
       "maStack": "tangled",
-      "ma200Dist": 4.94
+      "ma200Dist": 5.31
     },
     "XLF": {
-      "rsMom1m": -2.03,
-      "rsMom3m": 8.22,
-      "rsMom6m": 3.54,
-      "rsRatio": 100.29,
-      "rsMom": 99.24,
+      "rsMom1m": -1.09,
+      "rsMom3m": 8.27,
+      "rsMom6m": 1.91,
+      "rsRatio": 100.27,
+      "rsMom": 99.31,
       "quad": "W",
-      "accel": -0.53,
+      "accel": -0.27,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 2.34
+      "ma200Dist": 1.66
     },
     "XLV": {
-      "rsMom1m": -0.89,
-      "rsMom3m": 11.74,
-      "rsMom6m": 15.76,
-      "rsRatio": 100.45,
-      "rsMom": 99.42,
+      "rsMom1m": 1.58,
+      "rsMom3m": 13.57,
+      "rsMom6m": 12.93,
+      "rsRatio": 100.48,
+      "rsMom": 99.58,
       "quad": "W",
-      "accel": -0.77,
+      "accel": -0.24,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": 10.91
+      "ma200Dist": 10.39
     },
     "XLI": {
-      "rsMom1m": 1.02,
-      "rsMom3m": 4.89,
-      "rsMom6m": -6.29,
-      "rsRatio": 101.06,
-      "rsMom": 98.92,
+      "rsMom1m": -0.28,
+      "rsMom3m": 3.73,
+      "rsMom6m": -6.93,
+      "rsRatio": 100.9,
+      "rsMom": 99.07,
       "quad": "W",
-      "accel": 1.25,
+      "accel": 1.98,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": -2.05
+      "ma200Dist": -3
     },
     "XLB": {
-      "rsMom1m": -4.32,
-      "rsMom3m": 5.73,
-      "rsMom6m": -0.86,
-      "rsRatio": 99.77,
-      "rsMom": 98.98,
-      "quad": "A",
-      "accel": -0.38,
-      "rrgState": "Lagging",
-      "rotation": "neutral",
+      "rsMom1m": -2.24,
+      "rsMom3m": 7.23,
+      "rsMom6m": -1.86,
+      "rsRatio": 100.01,
+      "rsMom": 99.43,
+      "quad": "W",
+      "accel": 0.32,
+      "rrgState": "Weakening ↓",
+      "rotation": "out",
       "maStack": "tangled",
-      "ma200Dist": -2.51
+      "ma200Dist": -2.17
     },
     "XLRE": {
-      "rsMom1m": 2.49,
-      "rsMom3m": 13.33,
-      "rsMom6m": 3.68,
-      "rsRatio": 100.89,
-      "rsMom": 98.3,
+      "rsMom1m": 3.51,
+      "rsMom3m": 13.94,
+      "rsMom6m": 2.31,
+      "rsRatio": 100.85,
+      "rsMom": 98.48,
       "quad": "W",
-      "accel": -2.21,
+      "accel": -1.7,
       "rrgState": "Weakening ↓",
       "rotation": "out",
       "maStack": "bull-stack",
-      "ma200Dist": 3.26
+      "ma200Dist": 2.47
     },
     "XLU": {
-      "rsMom1m": -0.35,
-      "rsMom3m": 13.94,
-      "rsMom6m": -0.85,
+      "rsMom1m": -0.15,
+      "rsMom3m": 13.49,
+      "rsMom6m": -2.96,
       "rsRatio": 100.55,
-      "rsMom": 98.68,
+      "rsMom": 98.93,
       "quad": "W",
-      "accel": -0.81,
+      "accel": -0.05,
       "rrgState": "Weakening ↓",
       "rotation": "out",
-      "maStack": "tangled",
-      "ma200Dist": -0.68
+      "maStack": "bear-stack",
+      "ma200Dist": -1.18
     }
   },
   "groups": [
@@ -340,18 +340,18 @@
       "deepLink": "sector-research-lab.html",
       "read": {
         "etf": "MAGS",
-        "px": 65.69,
-        "rsMom1m": -1.7,
-        "rsMom3m": -3.46,
-        "rsMom6m": 2.34,
-        "rsRatio": 99.36,
-        "rsMom": 101.3,
+        "px": 65.28,
+        "rsMom1m": -2.02,
+        "rsMom3m": -2.92,
+        "rsMom6m": 3.37,
+        "rsRatio": 99.39,
+        "rsMom": 101.46,
         "quad": "I",
-        "accel": 2.65,
+        "accel": 2.37,
         "rrgState": "Improving ↑",
         "rotation": "into",
-        "maStack": "tangled",
-        "ma200Dist": -1
+        "maStack": "bear-stack",
+        "ma200Dist": -1.65
       },
       "breadth": {
         "n": 7,
@@ -363,88 +363,88 @@
       },
       "members": {
         "AAPL": {
-          "px": 339.98,
-          "mom5": -0.46,
-          "mom21": -3.96,
-          "mom63": 2.17,
-          "mom126": 15.68,
-          "mom252": 24.62,
-          "ma50Dist": -1.62,
-          "ma200Dist": 8.52,
+          "px": 338.49,
+          "mom5": -1.15,
+          "mom21": -3.62,
+          "mom63": 2.55,
+          "mom126": 9.85,
+          "mom252": 24.38,
+          "ma50Dist": -2.05,
+          "ma200Dist": 7.9,
           "maStack": "tangled",
-          "pctFrom52wHigh": -5.18
+          "pctFrom52wHigh": -5.59
         },
         "MSFT": {
-          "px": 462.17,
-          "mom5": 0.71,
-          "mom21": -5.14,
-          "mom63": -9.72,
-          "mom126": 20.73,
-          "mom252": -4.33,
-          "ma50Dist": -5.86,
-          "ma200Dist": 2.69,
+          "px": 457.68,
+          "mom5": -0.55,
+          "mom21": -3.74,
+          "mom63": -10.58,
+          "mom126": 17.66,
+          "mom252": -5.33,
+          "ma50Dist": -6.49,
+          "ma200Dist": 1.62,
           "maStack": "tangled",
-          "pctFrom52wHigh": -16.69
+          "pctFrom52wHigh": -17.49
         },
         "NVDA": {
-          "px": 136.67,
-          "mom5": 1.29,
-          "mom21": -10.27,
-          "mom63": -40.06,
-          "mom126": -30.64,
-          "mom252": -27.1,
-          "ma50Dist": -15.86,
-          "ma200Dist": -30.6,
+          "px": 135.58,
+          "mom5": -3.71,
+          "mom21": -13.32,
+          "mom63": -41.18,
+          "mom126": -30.22,
+          "mom252": -27.42,
+          "ma50Dist": -15.7,
+          "ma200Dist": -31.07,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -42.78
+          "pctFrom52wHigh": -43.24
         },
         "AMZN": {
-          "px": 271.84,
-          "mom5": -0.36,
-          "mom21": 5.06,
-          "mom63": 9.11,
-          "mom126": 12.47,
-          "mom252": 17.14,
-          "ma50Dist": 5.06,
-          "ma200Dist": 7.94,
+          "px": 269.65,
+          "mom5": -1.31,
+          "mom21": 2.73,
+          "mom63": 8.63,
+          "mom126": 11.12,
+          "mom252": 15.96,
+          "ma50Dist": 4.16,
+          "ma200Dist": 6.96,
           "maStack": "bull-stack",
-          "pctFrom52wHigh": -4.29
+          "pctFrom52wHigh": -5.06
         },
         "GOOGL": {
-          "px": 282.05,
-          "mom5": -2.71,
-          "mom21": -4.37,
-          "mom63": -17.96,
-          "mom126": -21.8,
-          "mom252": -9.8,
-          "ma50Dist": -2.39,
-          "ma200Dist": -15.35,
+          "px": 280.33,
+          "mom5": -3.14,
+          "mom21": -6.48,
+          "mom63": -17.06,
+          "mom126": -22,
+          "mom252": -10.44,
+          "ma50Dist": -2.58,
+          "ma200Dist": -15.83,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -29.81
+          "pctFrom52wHigh": -30.23
         },
         "META": {
-          "px": 705.19,
-          "mom5": -3.67,
-          "mom21": 11.41,
-          "mom63": -2.68,
-          "mom126": 15.23,
-          "mom252": 7.42,
-          "ma50Dist": 8.72,
-          "ma200Dist": 11.91,
+          "px": 699.4,
+          "mom5": -4.22,
+          "mom21": 8.02,
+          "mom63": -3.58,
+          "mom126": 20.17,
+          "mom252": 5.37,
+          "ma50Dist": 7.81,
+          "ma200Dist": 10.93,
           "maStack": "bull-stack",
-          "pctFrom52wHigh": -9.24
+          "pctFrom52wHigh": -9.99
         },
         "TSLA": {
-          "px": 387.54,
-          "mom5": -1.18,
-          "mom21": -6.33,
-          "mom63": 9.22,
-          "mom126": -8.88,
-          "mom252": -15.69,
-          "ma50Dist": 0.81,
-          "ma200Dist": 2.31,
+          "px": 386.11,
+          "mom5": -2.01,
+          "mom21": -9.03,
+          "mom63": 9.04,
+          "mom126": -1.86,
+          "mom252": -15.03,
+          "ma50Dist": 0.38,
+          "ma200Dist": 1.95,
           "maStack": "tangled",
-          "pctFrom52wHigh": -14.72
+          "pctFrom52wHigh": -14.51
         }
       }
     },
@@ -455,63 +455,63 @@
       "deepLink": "sector-research-lab.html",
       "read": {
         "etf": "SOXX",
-        "px": 137.82,
-        "rsMom1m": 0.22,
-        "rsMom3m": -23.16,
-        "rsMom6m": -29.3,
-        "rsRatio": 99.22,
-        "rsMom": 100.34,
+        "px": 136.33,
+        "rsMom1m": -4.14,
+        "rsMom3m": -24.11,
+        "rsMom6m": -25.51,
+        "rsRatio": 99.21,
+        "rsMom": 100.01,
         "quad": "I",
-        "accel": 0.35,
+        "accel": -0.45,
         "rrgState": "Improving ↑",
         "rotation": "into",
         "maStack": "bear-stack",
-        "ma200Dist": -15.7
+        "ma200Dist": -16.67
       },
       "breadth": {
         "n": 12,
         "bullStacked": 0,
         "above50": 1,
         "above200": 3,
-        "upMom": 6,
+        "upMom": 3,
         "label": "0/12 bull-stacked"
       },
       "members": {
         "NVDA": {
-          "px": 136.67,
-          "mom5": 1.29,
-          "mom21": -10.27,
-          "mom63": -40.06,
-          "mom126": -30.64,
-          "mom252": -27.1,
-          "ma50Dist": -15.86,
-          "ma200Dist": -30.6,
+          "px": 135.58,
+          "mom5": -3.71,
+          "mom21": -13.32,
+          "mom63": -41.18,
+          "mom126": -30.22,
+          "mom252": -27.42,
+          "ma50Dist": -15.7,
+          "ma200Dist": -31.07,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -42.78
+          "pctFrom52wHigh": -43.24
         },
         "AVGO": {
-          "px": 393.69,
-          "mom5": 1.22,
-          "mom21": 21.62,
-          "mom63": 12.31,
-          "mom126": 6.98,
-          "mom252": 13.51,
-          "ma50Dist": 15.33,
-          "ma200Dist": 6.66,
+          "px": 387.94,
+          "mom5": -2.93,
+          "mom21": 13.69,
+          "mom63": 13.1,
+          "mom126": 8.02,
+          "mom252": 11.7,
+          "ma50Dist": 13.29,
+          "ma200Dist": 5,
           "maStack": "tangled",
-          "pctFrom52wHigh": -17.82
+          "pctFrom52wHigh": -19.02
         },
         "AMD": {
-          "px": 473.05,
-          "mom5": -0.54,
-          "mom21": 10.58,
-          "mom63": -22.67,
-          "mom126": -12.54,
-          "mom252": 119.4,
-          "ma50Dist": -1.76,
-          "ma200Dist": 2.32,
+          "px": 464.2,
+          "mom5": -4.8,
+          "mom21": 0.11,
+          "mom63": -24.61,
+          "mom126": -10.35,
+          "mom252": 115.57,
+          "ma50Dist": -3.32,
+          "ma200Dist": 0.12,
           "maStack": "tangled",
-          "pctFrom52wHigh": -27.16
+          "pctFrom52wHigh": -28.52
         },
         "TSM": {
           "px": 341.38,
@@ -526,100 +526,100 @@
           "pctFrom52wHigh": -29.73
         },
         "QCOM": {
-          "px": 160.38,
-          "mom5": -0.87,
-          "mom21": -5.54,
-          "mom63": -12.37,
-          "mom126": -10.87,
-          "mom252": -5.56,
-          "ma50Dist": -3.4,
-          "ma200Dist": -6.77,
+          "px": 160.13,
+          "mom5": -2.47,
+          "mom21": -5.65,
+          "mom63": -11.57,
+          "mom126": -8.14,
+          "mom252": -5.82,
+          "ma50Dist": -3.38,
+          "ma200Dist": -7,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -35.17
+          "pctFrom52wHigh": -35.27
         },
         "TXN": {
-          "px": 287.08,
-          "mom5": -1.64,
-          "mom21": 0.93,
-          "mom63": 3,
-          "mom126": -2.83,
-          "mom252": 66.96,
-          "ma50Dist": -0.61,
-          "ma200Dist": 4.79,
+          "px": 284.76,
+          "mom5": -3.05,
+          "mom21": -3.47,
+          "mom63": 1.72,
+          "mom126": -1.87,
+          "mom252": 65.86,
+          "ma50Dist": -1.47,
+          "ma200Dist": 3.77,
           "maStack": "tangled",
-          "pctFrom52wHigh": -12.74
+          "pctFrom52wHigh": -13.44
         },
         "AMAT": {
-          "px": 291.13,
-          "mom5": -2.94,
-          "mom21": -12.21,
-          "mom63": -42.98,
-          "mom126": -55.16,
-          "mom252": 11.24,
-          "ma50Dist": -14.99,
-          "ma200Dist": -34.02,
+          "px": 287.79,
+          "mom5": -4.74,
+          "mom21": -16.72,
+          "mom63": -45.55,
+          "mom126": -52.15,
+          "mom252": 11.26,
+          "ma50Dist": -15.39,
+          "ma200Dist": -34.73,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -59.63
+          "pctFrom52wHigh": -60.09
         },
         "LRCX": {
-          "px": 175.84,
-          "mom5": -2.35,
-          "mom21": -11.09,
-          "mom63": -46.39,
-          "mom126": -54.94,
-          "mom252": 0.44,
-          "ma50Dist": -15.08,
-          "ma200Dist": -36.67,
+          "px": 173.73,
+          "mom5": -4.16,
+          "mom21": -16,
+          "mom63": -48.84,
+          "mom126": -50.43,
+          "mom252": 0.43,
+          "ma50Dist": -15.37,
+          "ma200Dist": -37.37,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -59.31
+          "pctFrom52wHigh": -59.8
         },
         "KLAC": {
-          "px": 137.29,
-          "mom5": -0.8,
-          "mom21": -5.95,
-          "mom63": -29.46,
-          "mom126": -48.29,
-          "mom252": 9.5,
-          "ma50Dist": -6.01,
-          "ma200Dist": -24.12,
+          "px": 135.28,
+          "mom5": -3.76,
+          "mom21": -11.38,
+          "mom63": -32.37,
+          "mom126": -42.42,
+          "mom252": 9.35,
+          "ma50Dist": -7.05,
+          "ma200Dist": -25.2,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -54.38
+          "pctFrom52wHigh": -55.04
         },
         "MU": {
-          "px": 698.22,
-          "mom5": -9.76,
-          "mom21": 1.14,
-          "mom63": -34.42,
-          "mom126": -32.33,
-          "mom252": 137.41,
-          "ma50Dist": -8.72,
-          "ma200Dist": -14.24,
+          "px": 689.88,
+          "mom5": -10.51,
+          "mom21": -5.68,
+          "mom63": -37.11,
+          "mom126": -29.25,
+          "mom252": 135.97,
+          "ma50Dist": -9.32,
+          "ma200Dist": -15.38,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -42.44
+          "pctFrom52wHigh": -43.12
         },
         "MRVL": {
-          "px": 157.96,
-          "mom5": -2.21,
-          "mom21": 8.99,
-          "mom63": -40.2,
-          "mom126": -41.91,
-          "mom252": 84.5,
-          "ma50Dist": -5.55,
-          "ma200Dist": -20.16,
+          "px": 155.81,
+          "mom5": -5.33,
+          "mom21": 1.39,
+          "mom63": -41.87,
+          "mom126": -36.45,
+          "mom252": 79.89,
+          "ma50Dist": -5.88,
+          "ma200Dist": -21.38,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -50.06
+          "pctFrom52wHigh": -50.74
         },
         "ADI": {
-          "px": 354.56,
-          "mom5": -0.57,
-          "mom21": 1.37,
-          "mom63": -10.34,
-          "mom126": -8.28,
-          "mom252": 30.2,
-          "ma50Dist": -4.59,
-          "ma200Dist": -6.21,
+          "px": 352.92,
+          "mom5": -2.68,
+          "mom21": -4.11,
+          "mom63": -12.5,
+          "mom126": -5.85,
+          "mom252": 29.97,
+          "ma50Dist": -4.82,
+          "ma200Dist": -6.69,
           "maStack": "bear-stack",
-          "pctFrom52wHigh": -19.92
+          "pctFrom52wHigh": -20.29
         }
       }
     }
@@ -627,50 +627,50 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-31T13:00:20.377Z",
+      "asOf": "2026-12-31T15:31:13.869Z",
       "read": "Rotate toward XLE as XLRE weakens.",
       "metrics": {
         "into": {
           "ticker": "XLE",
-          "rsMom1m": 1.52,
-          "rsMom3m": 6.6,
-          "rsMom6m": 21.78,
-          "rsRatio": 100.27,
-          "rsMom": 101.1,
+          "rsMom1m": 2.01,
+          "rsMom3m": 5.84,
+          "rsMom6m": 21.85,
+          "rsRatio": 100.6,
+          "rsMom": 101.5,
           "quad": "L",
-          "accel": 1.72,
+          "accel": 2.48,
           "rrgState": "Leading",
           "rotation": "into",
           "maStack": "tangled",
-          "ma200Dist": 4.94
+          "ma200Dist": 5.31
         },
         "out": {
           "ticker": "XLRE",
-          "rsMom1m": 2.49,
-          "rsMom3m": 13.33,
-          "rsMom6m": 3.68,
-          "rsRatio": 100.89,
-          "rsMom": 98.3,
+          "rsMom1m": 3.51,
+          "rsMom3m": 13.94,
+          "rsMom6m": 2.31,
+          "rsRatio": 100.85,
+          "rsMom": 98.48,
           "quad": "W",
-          "accel": -2.21,
+          "accel": -1.7,
           "rrgState": "Weakening ↓",
           "rotation": "out",
           "maStack": "bull-stack",
-          "ma200Dist": 3.26
+          "ma200Dist": 2.47
         },
         "leader": {
           "ticker": "XLP",
-          "rsMom1m": -2.31,
-          "rsMom3m": 14.43,
-          "rsMom6m": 9.14,
-          "rsRatio": 100.29,
-          "rsMom": 99.01,
+          "rsMom1m": -0.4,
+          "rsMom3m": 15.24,
+          "rsMom6m": 7.18,
+          "rsRatio": 100.32,
+          "rsMom": 99.2,
           "quad": "W",
-          "accel": -0.84,
+          "accel": -0.33,
           "rrgState": "Weakening ↓",
           "rotation": "out",
           "maStack": "tangled",
-          "ma200Dist": 4.88
+          "ma200Dist": 4.52
         },
         "count": 11,
         "benchmark": "SPY"
@@ -680,61 +680,61 @@
     },
     "etf-momentum-lab": {
       "id": "etf-momentum-lab",
-      "asOf": "2026-12-30T14:30:00.000Z",
-      "read": "JMOM leads the default 6M balanced ETF ranking at -7.54% momentum; 13 funds scored.",
+      "asOf": "2026-12-31T14:30:00.000Z",
+      "read": "JMOM leads the default 6M balanced ETF ranking at -6.9% momentum; 13 funds scored.",
       "metrics": {
         "leader": "JMOM",
-        "signal": -7.54,
+        "signal": -6.9,
         "ranked": [
           {
             "ticker": "JMOM",
-            "signal": -7.54,
-            "score": 0.0289,
-            "annVol": 21.61,
-            "sharpeGeometric": 0.436,
-            "sharpeArithmetic": 0.506,
+            "signal": -6.9,
+            "score": 0.0351,
+            "annVol": 21.6,
+            "sharpeGeometric": 0.452,
+            "sharpeArithmetic": 0.521,
             "volatilityDrag": 2.34,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "QQQ",
-            "signal": -7.4,
-            "score": -0.0086,
+            "signal": -6.59,
+            "score": -0.0032,
             "annVol": 24.42,
-            "sharpeGeometric": 0.179,
-            "sharpeArithmetic": 0.288,
+            "sharpeGeometric": 0.177,
+            "sharpeArithmetic": 0.286,
             "volatilityDrag": 2.99,
-            "asOf": "2026-12-30T14:30:00.000Z"
-          },
-          {
-            "ticker": "VGT",
-            "signal": -8.12,
-            "score": -0.027,
-            "annVol": 30.14,
-            "sharpeGeometric": 0.305,
-            "sharpeArithmetic": 0.43,
-            "volatilityDrag": 4.54,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "PDP",
-            "signal": -10.8,
-            "score": -0.0381,
-            "annVol": 27.43,
-            "sharpeGeometric": 0.258,
-            "sharpeArithmetic": 0.375,
-            "volatilityDrag": 3.77,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "signal": -7.48,
+            "score": -0.011,
+            "annVol": 27.41,
+            "sharpeGeometric": 0.295,
+            "sharpeArithmetic": 0.408,
+            "volatilityDrag": 3.76,
+            "asOf": "2026-12-31T14:30:00.000Z"
+          },
+          {
+            "ticker": "VGT",
+            "signal": -6.91,
+            "score": -0.0183,
+            "annVol": 30.13,
+            "sharpeGeometric": 0.306,
+            "sharpeArithmetic": 0.431,
+            "volatilityDrag": 4.54,
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "VFMO",
-            "signal": -13.59,
-            "score": -0.0533,
-            "annVol": 25.15,
-            "sharpeGeometric": 0.198,
-            "sharpeArithmetic": 0.309,
+            "signal": -11.36,
+            "score": -0.0355,
+            "annVol": 25.14,
+            "sharpeGeometric": 0.219,
+            "sharpeArithmetic": 0.329,
             "volatilityDrag": 3.17,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           }
         ],
         "scored": 13,
@@ -746,94 +746,94 @@
     },
     "global-rotation-lab": {
       "id": "global-rotation-lab",
-      "asOf": "2026-12-30T14:30:00.000Z",
-      "read": "INDA (India) leads global rotation at 68.9/100 versus ACWI; EWC is next.",
+      "asOf": "2026-12-31T14:30:00.000Z",
+      "read": "INDA (India) leads global rotation at 78.6/100 versus ACWI; EWU is next.",
       "metrics": {
         "benchmark": "ACWI",
         "leader": {
           "ticker": "INDA",
           "country": "India",
-          "score": 68.9,
-          "rel21": -3.88,
-          "rel63": 14.49,
-          "rel126": 7.24,
-          "trend": "Mixed",
-          "vol": 14.95,
+          "score": 78.6,
+          "rel21": -1.24,
+          "rel63": 16.18,
+          "rel126": 7.46,
+          "trend": "Constructive",
+          "vol": 14.87,
           "maxDrawdown": 16.75,
-          "asOf": "2026-12-30T14:30:00.000Z"
+          "asOf": "2026-12-31T14:30:00.000Z"
         },
         "ranked": [
           {
             "ticker": "INDA",
             "country": "India",
-            "score": 68.9,
-            "rel21": -3.88,
-            "rel63": 14.49,
-            "rel126": 7.24,
-            "trend": "Mixed",
-            "vol": 14.95,
+            "score": 78.6,
+            "rel21": -1.24,
+            "rel63": 16.18,
+            "rel126": 7.46,
+            "trend": "Constructive",
+            "vol": 14.87,
             "maxDrawdown": 16.75,
-            "asOf": "2026-12-30T14:30:00.000Z"
-          },
-          {
-            "ticker": "EWC",
-            "country": "Canada",
-            "score": 57.8,
-            "rel21": 1.14,
-            "rel63": 4.38,
-            "rel126": 3.99,
-            "trend": "Mixed",
-            "vol": 18.62,
-            "maxDrawdown": 12.37,
-            "asOf": "2026-12-30T14:30:00.000Z"
-          },
-          {
-            "ticker": "EWG",
-            "country": "Germany",
-            "score": 52.1,
-            "rel21": 1.59,
-            "rel63": 3.45,
-            "rel126": 2.08,
-            "trend": "Mixed",
-            "vol": 20.28,
-            "maxDrawdown": 14.54,
-            "asOf": "2026-12-30T14:30:00.000Z"
-          },
-          {
-            "ticker": "EPHE",
-            "country": "Philippines",
-            "score": 52.1,
-            "rel21": 1.77,
-            "rel63": 1.75,
-            "rel126": -5.52,
-            "trend": "Mixed",
-            "vol": 19,
-            "maxDrawdown": 26.22,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "EWU",
             "country": "United Kingdom",
-            "score": 51.6,
-            "rel21": -0.18,
-            "rel63": 4.58,
-            "rel126": 4.24,
+            "score": 61,
+            "rel21": 1.33,
+            "rel63": 6.81,
+            "rel126": 2.51,
             "trend": "Mixed",
-            "vol": 17.85,
+            "vol": 17.64,
             "maxDrawdown": 9.92,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
+          },
+          {
+            "ticker": "EWC",
+            "country": "Canada",
+            "score": 58.9,
+            "rel21": 1.88,
+            "rel63": 4.8,
+            "rel126": 4.11,
+            "trend": "Mixed",
+            "vol": 18.62,
+            "maxDrawdown": 12.37,
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "EWW",
             "country": "Mexico",
-            "score": 50.4,
-            "rel21": -2.25,
-            "rel63": 5.58,
-            "rel126": -1.63,
+            "score": 55.8,
+            "rel21": 0.07,
+            "rel63": 8.55,
+            "rel126": -0.85,
             "trend": "Mixed",
-            "vol": 19.71,
+            "vol": 19.37,
             "maxDrawdown": 14.83,
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
+          },
+          {
+            "ticker": "EPHE",
+            "country": "Philippines",
+            "score": 54.1,
+            "rel21": 2.96,
+            "rel63": 2.96,
+            "rel126": -6.46,
+            "trend": "Mixed",
+            "vol": 18.91,
+            "maxDrawdown": 26.22,
+            "asOf": "2026-12-31T14:30:00.000Z"
+          },
+          {
+            "ticker": "EWG",
+            "country": "Germany",
+            "score": 52.6,
+            "rel21": 1.81,
+            "rel63": 4.43,
+            "rel126": -0.63,
+            "trend": "Mixed",
+            "vol": 20.18,
+            "maxDrawdown": 14.54,
+            "asOf": "2026-12-31T14:30:00.000Z"
           }
         ],
         "scored": 13,
@@ -843,7 +843,7 @@
           "horizonSessions": 63,
           "observationSet": {
             "contractVersion": "rlfx-observation-set/v1",
-            "setId": "set-v1-50140d7b",
+            "setId": "set-v1-a40be03b",
             "purpose": "global-usd-leadership",
             "horizonSessions": 63,
             "legs": [
@@ -853,7 +853,7 @@
                 "subject": "INDA",
                 "orientation": "etf",
                 "adjustment": "adjusted-close",
-                "validDateCount": 501
+                "validDateCount": 502
               },
               {
                 "legId": "benchmark",
@@ -861,17 +861,10 @@
                 "subject": "ACWI",
                 "orientation": "benchmark",
                 "adjustment": "adjusted-close",
-                "validDateCount": 501
+                "validDateCount": 502
               }
             ],
             "alignedRows": [
-              {
-                "date": "2026-09-30",
-                "values": {
-                  "etf": 46.68000030517578,
-                  "benchmark": 157.69029235839844
-                }
-              },
               {
                 "date": "2026-10-01",
                 "values": {
@@ -1312,13 +1305,20 @@
                   "etf": 51.130001068115234,
                   "benchmark": 149.8800048828125
                 }
+              },
+              {
+                "date": "2026-12-31",
+                "values": {
+                  "etf": 51.36000061035156,
+                  "benchmark": 149.15499877929688
+                }
               }
             ],
             "coverage": {
               "requiredRowCount": 64,
-              "commonRowCount": 501,
+              "commonRowCount": 502,
               "earliestCommonDate": "2024-12-31",
-              "latestCommonDate": "2026-12-30",
+              "latestCommonDate": "2026-12-31",
               "unmatchedNewerDates": {
                 "etf": [],
                 "benchmark": []
@@ -1337,11 +1337,11 @@
             },
             "state": "aligned"
           },
-          "usdEtfReturn": 0.09532992146201957,
-          "benchmarkReturn": -0.04952928527670375,
-          "usdRelativeReturn": 0.14485920673872332,
-          "asOf": "2026-12-30T00:00:00.000Z",
-          "computedAt": "2026-12-31T13:00:20.468Z",
+          "usdEtfReturn": 0.10785159478370598,
+          "benchmarkReturn": -0.05394815821783783,
+          "usdRelativeReturn": 0.1617997530015438,
+          "asOf": "2026-12-31T00:00:00.000Z",
+          "computedAt": "2026-12-31T15:31:13.982Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1351,7 +1351,7 @@
           "horizonSessions": 63,
           "observationSet": {
             "contractVersion": "rlfx-observation-set/v1",
-            "setId": "set-v1-360db315",
+            "setId": "set-v1-3a72b3d5",
             "purpose": "global-decomposition",
             "horizonSessions": 63,
             "legs": [
@@ -1361,7 +1361,7 @@
                 "subject": "INDA",
                 "orientation": "etf",
                 "adjustment": "adjusted-close",
-                "validDateCount": 501
+                "validDateCount": 502
               },
               {
                 "legId": "benchmark",
@@ -1369,7 +1369,7 @@
                 "subject": "ACWI",
                 "orientation": "benchmark",
                 "adjustment": "adjusted-close",
-                "validDateCount": 501
+                "validDateCount": 502
               },
               {
                 "legId": "fx",
@@ -1381,14 +1381,6 @@
               }
             ],
             "alignedRows": [
-              {
-                "date": "2026-09-24",
-                "values": {
-                  "etf": 47.560001373291016,
-                  "benchmark": 158.9913787841797,
-                  "fx": 0.010399193783206577
-                }
-              },
               {
                 "date": "2026-09-28",
                 "values": {
@@ -1892,19 +1884,25 @@
                   "benchmark": 149.8800048828125,
                   "fx": 0.010686900287694761
                 }
+              },
+              {
+                "date": "2026-12-31",
+                "values": {
+                  "etf": 51.36000061035156,
+                  "benchmark": 149.15499877929688,
+                  "fx": 0.010686043817410444
+                }
               }
             ],
             "coverage": {
               "requiredRowCount": 64,
-              "commonRowCount": 262,
+              "commonRowCount": 263,
               "earliestCommonDate": "2025-11-10",
-              "latestCommonDate": "2026-12-30",
+              "latestCommonDate": "2026-12-31",
               "unmatchedNewerDates": {
                 "etf": [],
                 "benchmark": [],
-                "fx": [
-                  "2026-12-31"
-                ]
+                "fx": []
               },
               "duplicateDatesDropped": {
                 "etf": 0,
@@ -1922,17 +1920,17 @@
             },
             "state": "aligned"
           },
-          "usdReturnOnDecompositionDates": 0.0750630696329011,
-          "benchmarkReturnOnDecompositionDates": -0.05730734566265561,
-          "usdRelativeReturnOnDecompositionDates": 0.1323704152955567,
-          "fxReturn": 0.027666231679689846,
-          "approximateLocalReturn": 0.046120847890216865,
-          "approximateLocalRelativeReturn": 0.10342819355287247,
-          "translation": 0.028942221742684238,
-          "interaction": 0.0012759900629944745,
+          "usdReturnOnDecompositionDates": 0.09067743563235076,
+          "benchmarkReturnOnDecompositionDates": -0.0595172693407553,
+          "usdRelativeReturnOnDecompositionDates": 0.15019470497310605,
+          "fxReturn": 0.025663560828644627,
+          "approximateLocalReturn": 0.06338713520365369,
+          "approximateLocalRelativeReturn": 0.12290440454440898,
+          "translation": 0.027290300428697067,
+          "interaction": 0.0016267396000524876,
           "relationship": "Joint Support",
-          "asOf": "2026-12-30T00:00:00.000Z",
-          "computedAt": "2026-12-31T13:00:20.468Z",
+          "asOf": "2026-12-31T00:00:00.000Z",
+          "computedAt": "2026-12-31T15:31:13.982Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1942,7 +1940,7 @@
           "contractVersion": "rl-tool-read/v1",
           "id": "global-rotation-lab",
           "availability": "current",
-          "asOf": "2026-12-30T00:00:00.000Z",
+          "asOf": "2026-12-31T00:00:00.000Z",
           "read": "India leads the equity-only research queue",
           "metrics": {
             "contractVersion": "rlfx-global-tool-read/v1",
@@ -1952,23 +1950,16 @@
               "ticker": "INDA",
               "country": "India",
               "currency": "INR",
-              "score": 68.88011362443298,
+              "score": 78.58097709766919,
               "usdLeadership": {
-                "asOf": "2026-12-30T00:00:00.000Z",
-                "benchmarkReturn": -0.04952928527670375,
-                "computedAt": "2026-12-31T13:00:20.468Z",
+                "asOf": "2026-12-31T00:00:00.000Z",
+                "benchmarkReturn": -0.05394815821783783,
+                "computedAt": "2026-12-31T15:31:13.982Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
                 "observationSet": {
                   "alignedRows": [
-                    {
-                      "date": "2026-09-30",
-                      "values": {
-                        "benchmark": 157.69029235839844,
-                        "etf": 46.68000030517578
-                      }
-                    },
                     {
                       "date": "2026-10-01",
                       "values": {
@@ -2409,17 +2400,24 @@
                         "benchmark": 149.8800048828125,
                         "etf": 51.130001068115234
                       }
+                    },
+                    {
+                      "date": "2026-12-31",
+                      "values": {
+                        "benchmark": 149.15499877929688,
+                        "etf": 51.36000061035156
+                      }
                     }
                   ],
                   "contractVersion": "rlfx-observation-set/v1",
                   "coverage": {
-                    "commonRowCount": 501,
+                    "commonRowCount": 502,
                     "duplicateDatesDropped": {
                       "benchmark": 0,
                       "etf": 0
                     },
                     "earliestCommonDate": "2024-12-31",
-                    "latestCommonDate": "2026-12-30",
+                    "latestCommonDate": "2026-12-31",
                     "requiredRowCount": 64,
                     "unmatchedNewerDates": {
                       "benchmark": [],
@@ -2434,7 +2432,7 @@
                       "observationId": "INDA",
                       "orientation": "etf",
                       "subject": "INDA",
-                      "validDateCount": 501
+                      "validDateCount": 502
                     },
                     {
                       "adjustment": "adjusted-close",
@@ -2442,7 +2440,7 @@
                       "observationId": "ACWI",
                       "orientation": "benchmark",
                       "subject": "ACWI",
-                      "validDateCount": 501
+                      "validDateCount": 502
                     }
                   ],
                   "lineage": {
@@ -2453,38 +2451,30 @@
                     "uniqueRelationshipIds": []
                   },
                   "purpose": "global-usd-leadership",
-                  "setId": "set-v1-50140d7b",
+                  "setId": "set-v1-a40be03b",
                   "state": "aligned"
                 },
                 "state": "ready",
-                "usdEtfReturn": 0.09532992146201957,
-                "usdRelativeReturn": 0.14485920673872332
+                "usdEtfReturn": 0.10785159478370598,
+                "usdRelativeReturn": 0.1617997530015438
               },
               "decomposition": {
-                "approximateLocalRelativeReturn": 0.10342819355287247,
-                "approximateLocalReturn": 0.046120847890216865,
-                "asOf": "2026-12-30T00:00:00.000Z",
-                "benchmarkReturnOnDecompositionDates": -0.05730734566265561,
-                "computedAt": "2026-12-31T13:00:20.468Z",
+                "approximateLocalRelativeReturn": 0.12290440454440898,
+                "approximateLocalReturn": 0.06338713520365369,
+                "asOf": "2026-12-31T00:00:00.000Z",
+                "benchmarkReturnOnDecompositionDates": -0.0595172693407553,
+                "computedAt": "2026-12-31T15:31:13.982Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
-                "fxReturn": 0.027666231679689846,
+                "fxReturn": 0.025663560828644627,
                 "horizonSessions": 63,
-                "interaction": 0.0012759900629944745,
+                "interaction": 0.0016267396000524876,
                 "limitations": [
                   "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
                 ],
                 "observationSet": {
                   "alignedRows": [
-                    {
-                      "date": "2026-09-24",
-                      "values": {
-                        "benchmark": 158.9913787841797,
-                        "etf": 47.560001373291016,
-                        "fx": 0.010399193783206577
-                      }
-                    },
                     {
                       "date": "2026-09-28",
                       "values": {
@@ -2988,25 +2978,31 @@
                         "etf": 51.130001068115234,
                         "fx": 0.010686900287694761
                       }
+                    },
+                    {
+                      "date": "2026-12-31",
+                      "values": {
+                        "benchmark": 149.15499877929688,
+                        "etf": 51.36000061035156,
+                        "fx": 0.010686043817410444
+                      }
                     }
                   ],
                   "contractVersion": "rlfx-observation-set/v1",
                   "coverage": {
-                    "commonRowCount": 262,
+                    "commonRowCount": 263,
                     "duplicateDatesDropped": {
                       "benchmark": 0,
                       "etf": 0,
                       "fx": 0
                     },
                     "earliestCommonDate": "2025-11-10",
-                    "latestCommonDate": "2026-12-30",
+                    "latestCommonDate": "2026-12-31",
                     "requiredRowCount": 64,
                     "unmatchedNewerDates": {
                       "benchmark": [],
                       "etf": [],
-                      "fx": [
-                        "2026-12-31"
-                      ]
+                      "fx": []
                     }
                   },
                   "horizonSessions": 63,
@@ -3017,7 +3013,7 @@
                       "observationId": "INDA",
                       "orientation": "etf",
                       "subject": "INDA",
-                      "validDateCount": 501
+                      "validDateCount": 502
                     },
                     {
                       "adjustment": "adjusted-close",
@@ -3025,7 +3021,7 @@
                       "observationId": "ACWI",
                       "orientation": "benchmark",
                       "subject": "ACWI",
-                      "validDateCount": 501
+                      "validDateCount": 502
                     },
                     {
                       "adjustment": "adjusted-close",
@@ -3045,21 +3041,21 @@
                     "uniqueRelationshipIds": []
                   },
                   "purpose": "global-decomposition",
-                  "setId": "set-v1-360db315",
+                  "setId": "set-v1-3a72b3d5",
                   "state": "aligned"
                 },
                 "relationship": "Joint Support",
                 "state": "ready",
-                "translation": 0.028942221742684238,
-                "usdRelativeReturnOnDecompositionDates": 0.1323704152955567,
-                "usdReturnOnDecompositionDates": 0.0750630696329011
+                "translation": 0.027290300428697067,
+                "usdRelativeReturnOnDecompositionDates": 0.15019470497310605,
+                "usdReturnOnDecompositionDates": 0.09067743563235076
               }
             },
             "unavailableStates": [],
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-31T13:00:20.468Z",
+          "computedAt": "2026-12-31T15:31:13.982Z",
           "freshUntil": null
         }
       },
@@ -3068,27 +3064,27 @@
     },
     "real-assets-lab": {
       "id": "real-assets-lab",
-      "asOf": "2026-12-30T14:30:00.000Z",
-      "read": "BNO leads real assets at 40.2/100; GLD 18, BTC 4.1, SLV 0.",
+      "asOf": "2026-12-31T14:30:00.000Z",
+      "read": "BNO leads real assets at 40.3/100; GLD 20.4, BTC 2.1, SLV 0.",
       "metrics": {
         "leader": {
           "ticker": "BNO",
           "model": "energy",
-          "score": 40.2,
+          "score": 40.3,
           "trend": "Mixed",
-          "mom21": -3.94,
-          "mom63": -5.03,
-          "mom126": 44.81,
-          "vol": 47.3,
+          "mom21": -2.78,
+          "mom63": -4.31,
+          "mom126": 51.84,
+          "vol": 47.86,
           "maxDrawdown": 23.78,
-          "riskPenalty": 10.53,
+          "riskPenalty": 10.75,
           "confirmations": [
             {
               "label": "Energy equities",
               "symbols": [
                 "XLE"
               ],
-              "score": 57.173134504229736,
+              "score": 52.85678698643161,
               "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
             },
             {
@@ -3102,27 +3098,27 @@
               "detail": "Share of commodity vehicles with positive medium-term trends."
             }
           ],
-          "asOf": "2026-12-30T14:30:00.000Z"
+          "asOf": "2026-12-31T14:30:00.000Z"
         },
         "ranked": [
           {
             "ticker": "BNO",
             "model": "energy",
-            "score": 40.2,
+            "score": 40.3,
             "trend": "Mixed",
-            "mom21": -3.94,
-            "mom63": -5.03,
-            "mom126": 44.81,
-            "vol": 47.3,
+            "mom21": -2.78,
+            "mom63": -4.31,
+            "mom126": 51.84,
+            "vol": 47.86,
             "maxDrawdown": 23.78,
-            "riskPenalty": 10.53,
+            "riskPenalty": 10.75,
             "confirmations": [
               {
                 "label": "Energy equities",
                 "symbols": [
                   "XLE"
                 ],
-                "score": 57.173134504229736,
+                "score": 52.85678698643161,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3136,26 +3132,26 @@
                 "detail": "Share of commodity vehicles with positive medium-term trends."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "USO",
             "model": "energy",
-            "score": 28.3,
+            "score": 35.4,
             "trend": "Mixed",
-            "mom21": -5.21,
-            "mom63": -10.54,
-            "mom126": 26.18,
-            "vol": 47.05,
+            "mom21": -4.53,
+            "mom63": -8.65,
+            "mom126": 31.8,
+            "vol": 47.56,
             "maxDrawdown": 24.86,
-            "riskPenalty": 10.68,
+            "riskPenalty": 10.88,
             "confirmations": [
               {
                 "label": "Energy equities",
                 "symbols": [
                   "XLE"
                 ],
-                "score": 57.173134504229736,
+                "score": 52.85678698643161,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3169,17 +3165,50 @@
                 "detail": "Share of commodity vehicles with positive medium-term trends."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
+          },
+          {
+            "ticker": "CPER",
+            "model": "industrial",
+            "score": 33.1,
+            "trend": "Mixed",
+            "mom21": 8.84,
+            "mom63": -8.68,
+            "mom126": -3.24,
+            "vol": 29.02,
+            "maxDrawdown": 24.04,
+            "riskPenalty": 6.18,
+            "confirmations": [
+              {
+                "label": "Commodity breadth",
+                "symbols": [
+                  "DBC",
+                  "CPER",
+                  "DBA"
+                ],
+                "score": 0,
+                "detail": "Broad participation tests whether the metals move is isolated."
+              },
+              {
+                "label": "Industrial cycle",
+                "symbols": [
+                  "XLI"
+                ],
+                "score": 46.39814148930317,
+                "detail": "Industrial-equity direction proxies cyclical demand confirmation."
+              }
+            ],
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "PDBC",
             "model": "broad",
-            "score": 19.3,
+            "score": 21.7,
             "trend": "Downtrend",
-            "mom21": -3.52,
-            "mom63": -12.57,
-            "mom126": 6.94,
-            "vol": 19.9,
+            "mom21": -2.78,
+            "mom63": -11.37,
+            "mom126": 9.23,
+            "vol": 20.25,
             "maxDrawdown": 17.04,
             "riskPenalty": 3,
             "confirmations": [
@@ -3198,30 +3227,30 @@
                 "symbols": [
                   "UUP"
                 ],
-                "score": 20.455369984241003,
+                "score": 23.73222751267687,
                 "detail": "A weaker dollar supports a broad basket at the margin."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "IAU",
             "model": "gold",
-            "score": 18.1,
+            "score": 20.6,
             "trend": "Downtrend",
-            "mom21": -2.97,
-            "mom63": -15.36,
-            "mom126": -12.98,
-            "vol": 25.25,
+            "mom21": -0.72,
+            "mom63": -14.22,
+            "mom126": -13.16,
+            "vol": 25.21,
             "maxDrawdown": 24.68,
-            "riskPenalty": 7.59,
+            "riskPenalty": 7.58,
             "confirmations": [
               {
                 "label": "Inverse USD",
                 "symbols": [
                   "UUP"
                 ],
-                "score": 20.455369984241003,
+                "score": 23.73222751267687,
                 "detail": "A weaker dollar is the modeled gold tailwind."
               },
               {
@@ -3230,30 +3259,30 @@
                   "TLT",
                   "TIP"
                 ],
-                "score": 53.1778447365018,
+                "score": 50.69188808442877,
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           {
             "ticker": "GLD",
             "model": "gold",
-            "score": 18,
+            "score": 20.4,
             "trend": "Downtrend",
-            "mom21": -2.99,
-            "mom63": -15.39,
-            "mom126": -13.05,
-            "vol": 25.37,
+            "mom21": -0.76,
+            "mom63": -14.28,
+            "mom126": -13.23,
+            "vol": 25.33,
             "maxDrawdown": 24.72,
-            "riskPenalty": 7.65,
+            "riskPenalty": 7.63,
             "confirmations": [
               {
                 "label": "Inverse USD",
                 "symbols": [
                   "UUP"
                 ],
-                "score": 20.455369984241003,
+                "score": 23.73222751267687,
                 "detail": "A weaker dollar is the modeled gold tailwind."
               },
               {
@@ -3262,65 +3291,32 @@
                   "TLT",
                   "TIP"
                 ],
-                "score": 53.1778447365018,
+                "score": 50.69188808442877,
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
-          },
-          {
-            "ticker": "CPER",
-            "model": "industrial",
-            "score": 17.4,
-            "trend": "Downtrend",
-            "mom21": -1.3,
-            "mom63": -18.17,
-            "mom126": -12.52,
-            "vol": 24.56,
-            "maxDrawdown": 24.04,
-            "riskPenalty": 4.61,
-            "confirmations": [
-              {
-                "label": "Commodity breadth",
-                "symbols": [
-                  "DBC",
-                  "CPER",
-                  "DBA"
-                ],
-                "score": 0,
-                "detail": "Broad participation tests whether the metals move is isolated."
-              },
-              {
-                "label": "Industrial cycle",
-                "symbols": [
-                  "XLI"
-                ],
-                "score": 52.92068222271465,
-                "detail": "Industrial-equity direction proxies cyclical demand confirmation."
-              }
-            ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           }
         ],
         "specific": {
           "GLD": {
             "ticker": "GLD",
             "model": "gold",
-            "score": 18,
+            "score": 20.4,
             "trend": "Downtrend",
-            "mom21": -2.99,
-            "mom63": -15.39,
-            "mom126": -13.05,
-            "vol": 25.37,
+            "mom21": -0.76,
+            "mom63": -14.28,
+            "mom126": -13.23,
+            "vol": 25.33,
             "maxDrawdown": 24.72,
-            "riskPenalty": 7.65,
+            "riskPenalty": 7.63,
             "confirmations": [
               {
                 "label": "Inverse USD",
                 "symbols": [
                   "UUP"
                 ],
-                "score": 20.455369984241003,
+                "score": 23.73222751267687,
                 "detail": "A weaker dollar is the modeled gold tailwind."
               },
               {
@@ -3329,23 +3325,23 @@
                   "TLT",
                   "TIP"
                 ],
-                "score": 53.1778447365018,
+                "score": 50.69188808442877,
                 "detail": "TLT direction plus TIP-vs-TLT is a rough rate mix, not a direct real-yield series."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           "SLV": {
             "ticker": "SLV",
             "model": "silver",
             "score": 0,
             "trend": "Downtrend",
-            "mom21": -6.13,
-            "mom63": -33.19,
-            "mom126": -32.03,
-            "vol": 43.21,
+            "mom21": -1.14,
+            "mom63": -29.89,
+            "mom126": -29.89,
+            "vol": 43.89,
             "maxDrawdown": 41.98,
-            "riskPenalty": 14.68,
+            "riskPenalty": 14.95,
             "confirmations": [
               {
                 "label": "Gold/silver ratio direction",
@@ -3361,7 +3357,7 @@
                 "symbols": [
                   "GLD"
                 ],
-                "score": 0,
+                "score": 2.398367760885563,
                 "detail": "Gold strength confirms the monetary-metal side of silver."
               },
               {
@@ -3369,36 +3365,36 @@
                 "symbols": [
                   "XLI"
                 ],
-                "score": 52.92068222271465,
+                "score": 46.39814148930317,
                 "detail": "Industrials proxy the cyclical-demand side of silver."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           "BTC-USD": {
             "ticker": "BTC-USD",
             "model": "bitcoin",
-            "score": 4.1,
+            "score": 2.1,
             "trend": "Downtrend",
-            "mom21": 8.68,
-            "mom63": -34.49,
-            "mom126": -36.52,
-            "vol": 55.15,
+            "mom21": 7.4,
+            "mom63": -35.27,
+            "mom126": -37.27,
+            "vol": 55.04,
             "maxDrawdown": 50.33,
-            "riskPenalty": 14.62,
+            "riskPenalty": 14.58,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
                 "symbols": [
                   "QQQ"
                 ],
-                "score": 20.86450392862318,
+                "score": 17.52294161948018,
                 "detail": "Growth-equity direction is a liquid risk-appetite proxy; no on-chain input is used."
               },
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 41.507123848917146,
+                "score": 41.68079735594373,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
@@ -3409,39 +3405,39 @@
             "model": "bitcoin",
             "score": 0,
             "trend": "Downtrend",
-            "mom21": -17.07,
-            "mom63": -42.33,
-            "mom126": -19.71,
-            "vol": 45.79,
+            "mom21": -16.67,
+            "mom63": -40.6,
+            "mom126": -18.3,
+            "vol": 46.07,
             "maxDrawdown": 49.48,
-            "riskPenalty": 10.77,
+            "riskPenalty": 10.88,
             "confirmations": [
               {
                 "label": "Equity risk appetite",
                 "symbols": [
                   "QQQ"
                 ],
-                "score": 20.86450392862318,
+                "score": 17.52294161948018,
                 "detail": "Growth-equity direction is a liquid risk-appetite proxy; no on-chain input is used."
               },
               {
                 "label": "Volatility / drawdown",
                 "symbols": [],
-                "score": 56.92279514673114,
+                "score": 56.479883000709286,
                 "detail": "Bitcoin's own realized volatility and drawdown reduce the score directly."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           "DBC": {
             "ticker": "DBC",
             "model": "broad",
-            "score": 14.2,
+            "score": 16.7,
             "trend": "Downtrend",
-            "mom21": -6.33,
-            "mom63": -14.88,
-            "mom126": 4.01,
-            "vol": 20.26,
+            "mom21": -5.55,
+            "mom63": -13.71,
+            "mom126": 6.36,
+            "vol": 20.6,
             "maxDrawdown": 19.33,
             "riskPenalty": 3.52,
             "confirmations": [
@@ -3460,30 +3456,30 @@
                 "symbols": [
                   "UUP"
                 ],
-                "score": 20.455369984241003,
+                "score": 23.73222751267687,
                 "detail": "A weaker dollar supports a broad basket at the margin."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           },
           "USO": {
             "ticker": "USO",
             "model": "energy",
-            "score": 28.3,
+            "score": 35.4,
             "trend": "Mixed",
-            "mom21": -5.21,
-            "mom63": -10.54,
-            "mom126": 26.18,
-            "vol": 47.05,
+            "mom21": -4.53,
+            "mom63": -8.65,
+            "mom126": 31.8,
+            "vol": 47.56,
             "maxDrawdown": 24.86,
-            "riskPenalty": 10.68,
+            "riskPenalty": 10.88,
             "confirmations": [
               {
                 "label": "Energy equities",
                 "symbols": [
                   "XLE"
                 ],
-                "score": 57.173134504229736,
+                "score": 52.85678698643161,
                 "detail": "Energy-equity direction confirms or diverges from the oil-linked price trend."
               },
               {
@@ -3497,22 +3493,22 @@
                 "detail": "Share of commodity vehicles with positive medium-term trends."
               }
             ],
-            "asOf": "2026-12-30T14:30:00.000Z"
+            "asOf": "2026-12-31T14:30:00.000Z"
           }
         },
         "scored": 14,
         "horizon": "swing",
         "drivers": {
-          "uup63": 4.136248202206261,
-          "tlt63": 3.4565473767453225,
-          "tip63": 0.7982239762466925,
-          "qqq63": -9.323358742840583,
-          "xle63": 2.582328421522706,
-          "xli63": 0.8762046668143952,
-          "gld63": -15.389661252796117,
-          "btc63": -34.49496916891992,
-          "dbc63": -14.88242423069287,
-          "goldSilverRatio63": 26.6367285824606,
+          "uup63": 3.6774881482252386,
+          "tlt63": 1.942394268587222,
+          "tip63": 0.13601899972290887,
+          "qqq63": -10.392658681766342,
+          "xle63": 1.0284433151153793,
+          "xli63": -1.0805575532090494,
+          "gld63": -14.280489671734331,
+          "btc63": -35.26821221522711,
+          "dbc63": -13.709922965246301,
+          "goldSilverRatio63": 22.2627972578443,
           "breadth": 0
         }
       },
@@ -3684,28 +3680,28 @@
     },
     "options-structure-lab": {
       "id": "options-structure-lab",
-      "asOf": "2026-12-30T16:00:00.000Z",
-      "read": "SPY sits in negative dealer gamma with the flip near 730; call wall 730, put wall 725, front expected move ±10.53.",
+      "asOf": "2026-12-31T10:15:29.000Z",
+      "read": "SPY sits in negative dealer gamma with the flip near 729.11; call wall 730, put wall 725, front expected move ±6.28.",
       "deepLink": "options-structure-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
       "metrics": {
         "symbol": "SPY",
-        "spot": 727.08,
+        "spot": 726.37,
         "regime": "negative",
-        "flipLevel": 730,
-        "signedNetGEX": -2150879763.0127,
+        "flipLevel": 729.11,
+        "signedNetGEX": -2357371961.4692,
         "callWall": 730,
         "putWall": 725,
-        "expectedMove": 10.53,
-        "atmIV": 0.3914,
+        "expectedMove": 6.28,
+        "atmIV": 0.2336,
         "expiriesPriced": 3
       }
     },
     "gamma-trading-lab": {
       "id": "gamma-trading-lab",
-      "asOf": "2026-12-30T16:00:00.000Z",
-      "read": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 730, walls 725/730.",
+      "asOf": "2026-12-31T10:15:29.000Z",
+      "read": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 729.11, walls 725/730.",
       "deepLink": "gamma-trading-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
@@ -3715,9 +3711,9 @@
         "scenario": "range-break-watch",
         "conviction": "patient",
         "hold": "same-session-fade",
-        "signedNetGEX": -2150879763.01,
+        "signedNetGEX": -2357371961.47,
         "flipPresent": true,
-        "flip": 730,
+        "flip": 729.11,
         "callWall": 730,
         "putWall": 725,
         "oviState": "unavailable",
@@ -3726,68 +3722,68 @@
     },
     "options-flow-feed-lab": {
       "id": "options-flow-feed-lab",
-      "asOf": "2026-12-30T16:00:00.000Z",
-      "read": "Option flow is put-heavy (leaning bearish / hedged) across 12 tickers: 1605 contracts clear the $250k premium bar inside 30 days; the most unusual is TSLA 385 calls at $39.0M on 38.3× its open interest.",
+      "asOf": "2026-12-31T10:15:31.000Z",
+      "read": "Option flow is balanced across 12 tickers: 413 contracts clear the $250k premium bar inside 30 days; the most unusual is TSLA 390 calls at $4.1M on 4.7× its open interest.",
       "deepLink": "options-flow-feed-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
       "metrics": {
         "tickers": 12,
-        "contractsFlagged": 1605,
+        "contractsFlagged": 413,
         "windowDays": 30,
         "premiumThreshold": 250000,
-        "lean": "put-heavy (leaning bearish / hedged)",
-        "callPremium": 966912195.5,
-        "putPremium": 3290273744,
-        "callFraction": 0.2271,
+        "lean": "balanced",
+        "callPremium": 242902973.5,
+        "putPremium": 282913509.5,
+        "callFraction": 0.462,
         "netPremium": null,
-        "consideredCount": 23474,
-        "clearedCount": 797,
-        "clearedFraction": 0.034,
-        "maxScore": 90,
+        "consideredCount": 21302,
+        "clearedCount": 202,
+        "clearedFraction": 0.0095,
+        "maxScore": 92,
         "top": [
           {
             "ticker": "TSLA",
             "type": "C",
-            "strike": 385,
+            "strike": 390,
             "dte": 0,
-            "volume": 152408,
-            "openInterest": 3983,
-            "volOI": 38.2646,
-            "premium": 39016448,
-            "iv": 63.18,
+            "volume": 45317,
+            "openInterest": 9646,
+            "volOI": 4.698,
+            "premium": 4078530,
+            "iv": 48.26,
+            "score": 92
+          },
+          {
+            "ticker": "SPY",
+            "type": "P",
+            "strike": 725,
+            "dte": 0,
+            "volume": 150274,
+            "openInterest": 19407,
+            "volOI": 7.7433,
+            "premium": 18709113,
+            "iv": 24.05,
             "score": 90
           },
           {
-            "ticker": "AVGO",
+            "ticker": "QQQ",
             "type": "P",
-            "strike": 395,
+            "strike": 665,
             "dte": 0,
-            "volume": 10625,
-            "openInterest": 1194,
-            "volOI": 8.8987,
-            "premium": 1556562.5,
-            "iv": 41.35,
-            "score": 86
-          },
-          {
-            "ticker": "AAPL",
-            "type": "P",
-            "strike": 340,
-            "dte": 0,
-            "volume": 83528,
-            "openInterest": 6597,
-            "volOI": 12.6615,
-            "premium": 2965244,
-            "iv": 14.69,
-            "score": 85
+            "volume": 73395,
+            "openInterest": 16354,
+            "volOI": 4.4879,
+            "premium": 12880822.5,
+            "iv": 30.74,
+            "score": 90
           }
         ]
       }
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-31T13:00:22.084Z",
+      "asOf": "2026-12-31T15:31:15.220Z",
       "read": "The AI-capex universe is dated 2026-06-30, 185 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3866,15 +3862,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-31T13:00:22.119Z",
+      "asOf": "2026-12-31T15:31:15.233Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-b595ac01",
-        "evidenceIdentity": "fxe-v1-0ac37ff9",
+        "ownerDecisionId": "fxo-v1-5a0499a2",
+        "evidenceIdentity": "fxe-v1-0914a1a2",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -3997,8 +3993,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-b595ac01",
-            "evidenceIdentity": "fxe-v1-0ac37ff9",
+            "ownerDecisionId": "fxo-v1-5a0499a2",
+            "evidenceIdentity": "fxe-v1-0914a1a2",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4118,7 +4114,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-0ac37ff9",
+              "evidenceIdentity": "fxe-v1-0914a1a2",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4143,7 +4139,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-31T13:00:22.119Z",
+          "computedAt": "2026-12-31T15:31:15.233Z",
           "freshUntil": null
         }
       }
@@ -4169,7 +4165,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-31T13:00:22.301Z",
+      "asOf": "2026-12-31T15:31:15.286Z",
       "read": "Leadership is narrow — 6.45% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4251,8 +4247,8 @@
     },
     "intraday-tape-lab": {
       "id": "intraday-tape-lab",
-      "asOf": "2026-12-30T21:00:00.000Z",
-      "read": "SPY's session is a Trend day · down auction under Mixed control, with VWAP at 730.95.",
+      "asOf": "2026-12-31T15:31:14.000Z",
+      "read": "SPY's session is a Trend day · down auction under Mixed control, with VWAP at 726.41.",
       "deepLink": "intraday-tape-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
@@ -4260,13 +4256,13 @@
         "symbol": "SPY",
         "sessionType": "Trend day · down",
         "control": "Mixed",
-        "vwap": 730.95,
+        "vwap": 726.41,
         "poc": null,
         "valueAreaHigh": null,
         "valueAreaLow": null,
-        "gapPct": 0.02,
+        "gapPct": -0.18,
         "sessions": 5,
-        "barsToday": 79
+        "barsToday": 14
       }
     },
     "causal-rotation-lab": {
@@ -4315,13 +4311,13 @@
       "id": "options-flow-feed-lab",
       "deepLink": "options-flow-feed-lab.html",
       "status": "fresh-headless",
-      "reason": "Option flow is put-heavy (leaning bearish / hedged) across 12 tickers: 1605 contracts clear the $250k premium bar inside 30 days; the most unusual is TSLA 385 calls at $39.0M on 38.3× its open interest."
+      "reason": "Option flow is balanced across 12 tickers: 413 contracts clear the $250k premium bar inside 30 days; the most unusual is TSLA 390 calls at $4.1M on 4.7× its open interest."
     },
     {
       "id": "intraday-tape-lab",
       "deepLink": "intraday-tape-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY's session is a Trend day · down auction under Mixed control, with VWAP at 730.95."
+      "reason": "SPY's session is a Trend day · down auction under Mixed control, with VWAP at 726.41."
     },
     {
       "id": "swing-structure-lab",
@@ -4333,13 +4329,13 @@
       "id": "options-structure-lab",
       "deepLink": "options-structure-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY sits in negative dealer gamma with the flip near 730; call wall 730, put wall 725, front expected move ±10.53."
+      "reason": "SPY sits in negative dealer gamma with the flip near 729.11; call wall 730, put wall 725, front expected move ±6.28."
     },
     {
       "id": "gamma-trading-lab",
       "deepLink": "gamma-trading-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 730, walls 725/730."
+      "reason": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 729.11, walls 725/730."
     },
     {
       "id": "sector-research-lab",
@@ -4351,13 +4347,13 @@
       "id": "global-rotation-lab",
       "deepLink": "global-rotation-lab.html",
       "status": "fresh-headless",
-      "reason": "INDA (India) leads global rotation at 68.9/100 versus ACWI; EWC is next."
+      "reason": "INDA (India) leads global rotation at 78.6/100 versus ACWI; EWU is next."
     },
     {
       "id": "real-assets-lab",
       "deepLink": "real-assets-lab.html",
       "status": "fresh-headless",
-      "reason": "BNO leads real assets at 40.2/100; GLD 18, BTC 4.1, SLV 0."
+      "reason": "BNO leads real assets at 40.3/100; GLD 20.4, BTC 2.1, SLV 0."
     },
     {
       "id": "bond-regime-lab",
@@ -4387,7 +4383,7 @@
       "id": "etf-momentum-lab",
       "deepLink": "etf-momentum-lab.html",
       "status": "fresh-headless",
-      "reason": "JMOM leads the default 6M balanced ETF ranking at -7.54% momentum; 13 funds scored."
+      "reason": "JMOM leads the default 6M balanced ETF ranking at -6.9% momentum; 13 funds scored."
     },
     {
       "id": "strategy-self-improvement-lab",
@@ -4482,17 +4478,17 @@
   ],
   "tracked": {
     "FBTC": {
-      "asOf": "2026-12-30",
-      "px": 41.95,
+      "asOf": "2026-12-31",
+      "px": 43.83,
       "maStack": "bear-stack",
-      "ma200Dist": -30.94,
+      "ma200Dist": -27.73,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 85.12,
         "low52w": 38.05,
-        "ma20": 41.74,
-        "ma50": 54.08,
-        "ma200": 60.75
+        "ma20": 41.34,
+        "ma50": 53.52,
+        "ma200": 60.64
       },
       "flags": {
         "callOpen": false,
@@ -4502,17 +4498,17 @@
       }
     },
     "FETH": {
-      "asOf": "2026-12-30",
-      "px": 15.51,
+      "asOf": "2026-12-31",
+      "px": 16.22,
       "maStack": "bear-stack",
-      "ma200Dist": -24.84,
+      "ma200Dist": -21.26,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 33.77,
         "low52w": 13.46,
-        "ma20": 14.95,
-        "ma50": 18.28,
-        "ma200": 20.63
+        "ma20": 14.93,
+        "ma50": 18.12,
+        "ma200": 20.6
       },
       "flags": {
         "callOpen": false,
@@ -4522,17 +4518,17 @@
       }
     },
     "FMTM": {
-      "asOf": "2026-12-30",
-      "px": 37.6,
+      "asOf": "2026-12-31",
+      "px": 37.37,
       "maStack": "bear-stack",
-      "ma200Dist": -2.86,
+      "ma200Dist": -3.48,
       "rrgState": "Weakening ↓",
       "levels": {
         "high52w": 43.53,
         "low52w": 32.05,
-        "ma20": 37.39,
-        "ma50": 37.67,
-        "ma200": 38.7
+        "ma20": 37.34,
+        "ma50": 37.64,
+        "ma200": 38.72
       },
       "flags": {
         "callOpen": false,
@@ -4542,17 +4538,17 @@
       }
     },
     "GLD": {
-      "asOf": "2026-12-30",
-      "px": 322.23,
+      "asOf": "2026-12-31",
+      "px": 328.1,
       "maStack": "bear-stack",
-      "ma200Dist": -17.06,
+      "ma200Dist": -15.41,
       "rrgState": "Lagging",
       "levels": {
         "high52w": 495.9,
         "low52w": 322.23,
-        "ma20": 336.54,
-        "ma50": 348.29,
-        "ma200": 388.52
+        "ma20": 336.17,
+        "ma50": 347.3,
+        "ma200": 387.86
       },
       "flags": {
         "callOpen": false,
@@ -4562,17 +4558,17 @@
       }
     },
     "MSFT": {
-      "asOf": "2026-12-30",
-      "px": 462.17,
+      "asOf": "2026-12-31",
+      "px": 457.68,
       "maStack": "tangled",
-      "ma200Dist": 2.69,
+      "ma200Dist": 1.62,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 554.73,
         "low52w": 351.49,
-        "ma20": 453.24,
-        "ma50": 490.92,
-        "ma200": 450.06
+        "ma20": 452.3,
+        "ma50": 489.46,
+        "ma200": 450.37
       },
       "flags": {
         "callOpen": false,
@@ -4582,17 +4578,17 @@
       }
     },
     "QQQ": {
-      "asOf": "2026-12-30",
-      "px": 669.63,
+      "asOf": "2026-12-31",
+      "px": 663.76,
       "maStack": "bear-stack",
-      "ma200Dist": -2.65,
+      "ma200Dist": -3.55,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 758.34,
         "low52w": 556.12,
-        "ma20": 658.49,
-        "ma50": 669.18,
-        "ma200": 687.83
+        "ma20": 658.42,
+        "ma50": 668.12,
+        "ma200": 688.15
       },
       "flags": {
         "callOpen": false,
@@ -4602,17 +4598,17 @@
       }
     },
     "SOXX": {
-      "asOf": "2026-12-30",
-      "px": 137.82,
+      "asOf": "2026-12-31",
+      "px": 136.33,
       "maStack": "bear-stack",
-      "ma200Dist": -15.7,
+      "ma200Dist": -16.67,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 217.86,
         "low52w": 100.06,
-        "ma20": 138.53,
-        "ma50": 144.65,
-        "ma200": 163.49
+        "ma20": 138.3,
+        "ma50": 144.05,
+        "ma200": 163.61
       },
       "flags": {
         "callOpen": true,
@@ -4622,16 +4618,16 @@
       }
     },
     "SPCX": {
-      "asOf": "2026-12-30",
-      "px": 151,
+      "asOf": "2026-12-31",
+      "px": 150.63,
       "maStack": "n/a",
       "ma200Dist": null,
       "rrgState": "Weakening ↓",
       "levels": {
         "high52w": 211.39,
         "low52w": 108.27,
-        "ma20": 145.89,
-        "ma50": 141.93,
+        "ma20": 146.43,
+        "ma50": 141.98,
         "ma200": null
       },
       "flags": {
@@ -4642,17 +4638,17 @@
       }
     },
     "SPMO": {
-      "asOf": "2026-12-30",
-      "px": 127.06,
+      "asOf": "2026-12-31",
+      "px": 126.22,
       "maStack": "bear-stack",
-      "ma200Dist": -8.68,
-      "rrgState": "Improving ↑",
+      "ma200Dist": -9.31,
+      "rrgState": "Lagging",
       "levels": {
         "high52w": 161.05,
         "low52w": 107.27,
-        "ma20": 126.59,
-        "ma50": 129.37,
-        "ma200": 139.13
+        "ma20": 126.5,
+        "ma50": 129.06,
+        "ma200": 139.18
       },
       "flags": {
         "callOpen": false,
@@ -4662,17 +4658,17 @@
       }
     },
     "VGT": {
-      "asOf": "2026-12-30",
-      "px": 107.5,
+      "asOf": "2026-12-31",
+      "px": 106.53,
       "maStack": "bear-stack",
-      "ma200Dist": -4.17,
+      "ma200Dist": -5.1,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 129.71,
         "low52w": 83.33,
-        "ma20": 105.56,
-        "ma50": 109.45,
-        "ma200": 112.17
+        "ma20": 105.52,
+        "ma50": 109.18,
+        "ma200": 112.25
       },
       "flags": {
         "callOpen": false,
@@ -4682,17 +4678,17 @@
       }
     },
     "XLE": {
-      "asOf": "2026-12-30",
-      "px": 62.67,
+      "asOf": "2026-12-31",
+      "px": 62.92,
       "maStack": "tangled",
-      "ma200Dist": 4.94,
+      "ma200Dist": 5.31,
       "rrgState": "Leading",
       "levels": {
         "high52w": 69.56,
         "low52w": 43.55,
-        "ma20": 60.88,
-        "ma50": 62.77,
-        "ma200": 59.72
+        "ma20": 60.87,
+        "ma50": 62.67,
+        "ma200": 59.75
       },
       "flags": {
         "callOpen": true,
@@ -4702,17 +4698,17 @@
       }
     },
     "XLK": {
-      "asOf": "2026-12-30",
-      "px": 165.25,
+      "asOf": "2026-12-31",
+      "px": 163.77,
       "maStack": "bear-stack",
-      "ma200Dist": -4.85,
+      "ma200Dist": -5.77,
       "rrgState": "Improving ↑",
       "levels": {
         "high52w": 201.69,
         "low52w": 127.01,
         "ma20": 161.94,
-        "ma50": 167.65,
-        "ma200": 173.67
+        "ma50": 167.22,
+        "ma200": 173.8
       },
       "flags": {
         "callOpen": true,
@@ -4730,12 +4726,12 @@
       "rates": {
         "driver": "TLT",
         "declaredByUniverse": true,
-        "closes": 501,
+        "closes": 502,
         "sessions": 5,
-        "changePct": -0.89,
-        "long63Pct": 3.46,
+        "changePct": -2.05,
+        "long63Pct": 1.94,
         "long63Source": "real-assets-lab.metrics.drivers.tlt63",
-        "asOf": "2026-12-30T14:30:00.000Z"
+        "asOf": "2026-12-31T14:30:00.000Z"
       },
       "dollar": {
         "reason": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
@@ -4756,12 +4752,12 @@
       "energy": {
         "driver": "USO",
         "declaredByUniverse": true,
-        "closes": 501,
+        "closes": 502,
         "sessions": 5,
-        "changePct": -8.61,
-        "long63Pct": -10.54,
+        "changePct": -0.31,
+        "long63Pct": -8.65,
         "long63Source": "realTrailingPct(bars,63)",
-        "asOf": "2026-12-30T14:30:00.000Z"
+        "asOf": "2026-12-31T14:30:00.000Z"
       },
       "credit": {
         "pairId": "jnk-lqd",

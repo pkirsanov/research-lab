@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-31T22:00:00.000Z",
-  "generatedAt": "2026-12-31T21:31:06.295Z",
-  "window": "after-hours",
+  "asOf": "2026-12-31T20:00:00.000Z",
+  "generatedAt": "2026-12-31T21:45:20.178Z",
+  "window": "pre-close",
   "marketClosed": false,
-  "nextSessionDate": "2027-01-01",
+  "nextSessionDate": "2026-12-31",
   "dataFreshness": {
     "bars": {
       "updated": "2026-12-31T21:31:01.981Z",
@@ -16,11 +16,11 @@
       "missingSymbolCount": 0
     },
     "options": {
-      "updated": "2026-12-31T21:31:05.015Z",
+      "updated": "2026-12-31T21:45:18.096Z",
       "symbolCount": 22,
       "expectedSessionDate": null,
       "refreshDate": "2026-12-31",
-      "refreshWindow": "after-hours",
+      "refreshWindow": null,
       "freshSymbolCount": 22,
       "carriedSymbolCount": 0,
       "missingSymbolCount": 0
@@ -627,7 +627,7 @@
   "toolReads": {
     "sector-research-lab": {
       "id": "sector-research-lab",
-      "asOf": "2026-12-31T21:31:05.877Z",
+      "asOf": "2026-12-31T21:45:19.295Z",
       "read": "Rotate toward XLE as XLRE weakens.",
       "metrics": {
         "into": {
@@ -1341,7 +1341,7 @@
           "benchmarkReturn": -0.06318507264842455,
           "usdRelativeReturn": 0.16521267143970209,
           "asOf": "2026-12-31T00:00:00.000Z",
-          "computedAt": "2026-12-31T21:31:05.890Z",
+          "computedAt": "2026-12-31T21:45:19.306Z",
           "freshUntil": null
         },
         "decomposition": {
@@ -1930,7 +1930,7 @@
           "interaction": 0.001483273994120014,
           "relationship": "Joint Support",
           "asOf": "2026-12-31T00:00:00.000Z",
-          "computedAt": "2026-12-31T21:31:05.890Z",
+          "computedAt": "2026-12-31T21:45:19.306Z",
           "freshUntil": null,
           "limitations": [
             "Approximate local return excludes fees, withholding, tracking, and close-timing differences."
@@ -1954,7 +1954,7 @@
               "usdLeadership": {
                 "asOf": "2026-12-31T00:00:00.000Z",
                 "benchmarkReturn": -0.06318507264842455,
-                "computedAt": "2026-12-31T21:31:05.890Z",
+                "computedAt": "2026-12-31T21:45:19.306Z",
                 "contractVersion": "rlfx-global-usd-leadership/v1",
                 "freshUntil": null,
                 "horizonSessions": 63,
@@ -2463,7 +2463,7 @@
                 "approximateLocalReturn": 0.057796889684320174,
                 "asOf": "2026-12-31T00:00:00.000Z",
                 "benchmarkReturnOnDecompositionDates": -0.06869981503686462,
-                "computedAt": "2026-12-31T21:31:05.890Z",
+                "computedAt": "2026-12-31T21:45:19.306Z",
                 "contractVersion": "rlfx-global-decomposition/v1",
                 "currency": "INR",
                 "freshUntil": null,
@@ -3055,7 +3055,7 @@
             "educationalOnly": true
           },
           "deepLink": "global-rotation-lab.html#simple",
-          "computedAt": "2026-12-31T21:31:05.890Z",
+          "computedAt": "2026-12-31T21:45:19.306Z",
           "freshUntil": null
         }
       },
@@ -3689,27 +3689,27 @@
     "options-structure-lab": {
       "id": "options-structure-lab",
       "asOf": "2026-12-31T16:00:00.000Z",
-      "read": "SPY sits in negative dealer gamma with the flip near 727.67; call wall 725, put wall 720, front expected move ±4.68.",
+      "read": "SPY sits in negative dealer gamma with the flip near 727.7; call wall 725, put wall 720, front expected move ±5.02.",
       "deepLink": "options-structure-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
       "metrics": {
         "symbol": "SPY",
-        "spot": 722.57,
+        "spot": 722.17,
         "regime": "negative",
-        "flipLevel": 727.67,
-        "signedNetGEX": -1902505919.4405,
+        "flipLevel": 727.7,
+        "signedNetGEX": -1948603552.6128,
         "callWall": 725,
         "putWall": 720,
-        "expectedMove": 4.68,
-        "atmIV": 0.175,
+        "expectedMove": 5.02,
+        "atmIV": 0.1877,
         "expiriesPriced": 3
       }
     },
     "gamma-trading-lab": {
       "id": "gamma-trading-lab",
       "asOf": "2026-12-31T16:00:00.000Z",
-      "read": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 727.67, walls 720/725.",
+      "read": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 727.7, walls 720/725.",
       "deepLink": "gamma-trading-lab.html",
       "source": "owning-tool-functions",
       "state": "ready",
@@ -3719,9 +3719,9 @@
         "scenario": "range-break-watch",
         "conviction": "patient",
         "hold": "same-session-fade",
-        "signedNetGEX": -1902505919.44,
+        "signedNetGEX": -1948603552.61,
         "flipPresent": true,
-        "flip": 727.67,
+        "flip": 727.7,
         "callWall": 725,
         "putWall": 720,
         "oviState": "unavailable",
@@ -3745,7 +3745,7 @@
         "putPremium": 1538233262.5,
         "callFraction": 0.5087,
         "netPremium": null,
-        "consideredCount": 21290,
+        "consideredCount": 21308,
         "clearedCount": 818,
         "clearedFraction": 0.0384,
         "maxScore": 90,
@@ -3791,7 +3791,7 @@
     },
     "ai-capex-strategy-lab": {
       "id": "ai-capex-strategy-lab",
-      "asOf": "2026-12-31T21:31:06.099Z",
+      "asOf": "2026-12-31T21:45:19.694Z",
       "read": "The AI-capex universe is dated 2026-06-30, 185 days old and past its quarterly refresh; a superseded set of supplier assumptions is not shown as a current view.",
       "metrics": {
         "state": "unavailable",
@@ -3870,15 +3870,15 @@
     },
     "fx-regime-relative-value-lab": {
       "id": "fx-regime-relative-value-lab",
-      "asOf": "2026-12-31T21:31:06.110Z",
+      "asOf": "2026-12-31T21:45:19.723Z",
       "read": "The available evidence does not support a complete attributable recommendation. No FX evidence source is approved for use, so the broad-dollar, event, forward-carry, policy-rate-proxy, positioning, reer-value, spot families are all withheld and no currency regime or listed vehicle is published.",
       "deepLink": "fx-regime-relative-value-lab.html#power",
       "source": "owning-tool-functions",
       "state": "unavailable",
       "metrics": {
         "state": "unavailable",
-        "ownerDecisionId": "fxo-v1-a05110fa",
-        "evidenceIdentity": "fxe-v1-34f9d15c",
+        "ownerDecisionId": "fxo-v1-0371c220",
+        "evidenceIdentity": "fxe-v1-8964be86",
         "objective": "foreign-currency-strength",
         "subjectId": "JPY",
         "horizon": "swing",
@@ -4001,8 +4001,8 @@
           "read": "The available evidence does not support a complete attributable recommendation.",
           "metrics": {
             "contractVersion": "rlfx-tool-read/v2",
-            "ownerDecisionId": "fxo-v1-a05110fa",
-            "evidenceIdentity": "fxe-v1-34f9d15c",
+            "ownerDecisionId": "fxo-v1-0371c220",
+            "evidenceIdentity": "fxe-v1-8964be86",
             "state": "unavailable",
             "objective": "foreign-currency-strength",
             "subjectId": "JPY",
@@ -4122,7 +4122,7 @@
                 "REQUIRED_FACT_MISSING",
                 "TRACKING_EVIDENCE_INCOMPLETE"
               ],
-              "evidenceIdentity": "fxe-v1-34f9d15c",
+              "evidenceIdentity": "fxe-v1-8964be86",
               "evidenceCutoff": null,
               "provenance": [],
               "ownerDeepLink": "fx-regime-relative-value-lab.html#power",
@@ -4147,7 +4147,7 @@
             "executionAvailable": false
           },
           "deepLink": "fx-regime-relative-value-lab.html#power",
-          "computedAt": "2026-12-31T21:31:06.110Z",
+          "computedAt": "2026-12-31T21:45:19.723Z",
           "freshUntil": null
         }
       }
@@ -4173,7 +4173,7 @@
     },
     "market-heatmap-lab": {
       "id": "market-heatmap-lab",
-      "asOf": "2026-12-31T21:31:06.161Z",
+      "asOf": "2026-12-31T21:45:19.863Z",
       "read": "Leadership is narrow — 18.71% of 134 constituents are positive against a 60% broad-market threshold.",
       "deepLink": "market-heatmap-lab.html",
       "source": "owning-tool-functions",
@@ -4337,13 +4337,13 @@
       "id": "options-structure-lab",
       "deepLink": "options-structure-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY sits in negative dealer gamma with the flip near 727.67; call wall 725, put wall 720, front expected move ±4.68."
+      "reason": "SPY sits in negative dealer gamma with the flip near 727.7; call wall 725, put wall 720, front expected move ±5.02."
     },
     {
       "id": "gamma-trading-lab",
       "deepLink": "gamma-trading-lab.html",
       "status": "fresh-headless",
-      "reason": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 727.67, walls 720/725."
+      "reason": "SPY dealers are negative gamma — playbook range-break-watch, conviction patient; flip 727.7, walls 720/725."
     },
     {
       "id": "sector-research-lab",
@@ -4719,7 +4719,7 @@
         "ma200": 174.24
       },
       "flags": {
-        "callOpen": true,
+        "callOpen": false,
         "gammaFlipProximity": false,
         "persistenceGateMet": false,
         "earningsWithinWindow": false

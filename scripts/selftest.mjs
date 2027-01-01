@@ -7660,7 +7660,7 @@ try {
   const scope2Source = calendarModule.parseNyseCalendarSource(read('data/calendars/xnys/source/nyse-hours-calendar.reviewed.json'));
   const scope2Calendar = calendarModule.materializeXNYSCalendar(scope2Source, 'sha256:' + '0'.repeat(64));
   const scope2Coverage = calendarModule.validateCalendarCoverage(scope2Calendar);
-  assert(scope2Coverage.rowCount === 365 && scope2Coverage.openDates === 251, 'Feature 002 Scope 02 materializeXNYSCalendar enumerates every 2026 civil date with the reviewed open/closed split');
+  assert(scope2Coverage.rowCount === 730 && scope2Coverage.openDates === 502, 'Feature 002 Scope 02 materializeXNYSCalendar enumerates every covered civil date with the reviewed open/closed split');
   const scope2Holiday = scope2Calendar.rows.find((row) => row.tradingDate === '2026-07-03');
   const scope2Weekend = scope2Calendar.rows.find((row) => row.tradingDate === '2026-07-04');
   assert(scope2Holiday.dateState === 'holiday' && scope2Holiday.closureCode === 'independence-day-observed' && scope2Weekend.dateState === 'weekend', 'Feature 002 Scope 02 materialized calendar marks the reviewed observed holiday and the weekend without a getDay() fallback');

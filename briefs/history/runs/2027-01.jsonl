@@ -1,1 +1,2 @@
 {"canonicalMonth":"2027-01","contractVersion":"brief-run-history-row/v1","runFingerprint":"sha256:305fb51617d8e3408d95c938d97c413977e692ff2bd8cf8f76276218442755ea","runId":"dist-2027-01-01-pre-market-305fb51617d8","state":"published","validation":"passed","window":"pre-market"}
+{"canonicalMonth":"2027-01","contractVersion":"brief-run-history-row/v1","runFingerprint":"sha256:f7fa3f4c15735928b8096317dd07ec4fa2149b490028c74b039d06a3da317058","runId":"dist-2027-01-01-after-hours-f7fa3f4c1573","state":"published","validation":"passed","window":"after-hours"}

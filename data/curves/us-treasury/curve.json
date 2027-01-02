@@ -1,6 +1,6 @@
 {
   "contractVersion": "official-curve-artifact/v1",
-  "generatedAt": "2027-01-02T01:01:09.191Z",
+  "generatedAt": "2027-01-02T02:19:00.687Z",
   "freshnessPolicy": {
     "policyId": "observed-cadence/v1",
     "cadenceWindowRows": 10,
@@ -2051,7 +2051,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2027-01-02T01:01:09.191Z",
+          "retrievedAt": "2027-01-02T02:19:00.687Z",
           "contentSha256": "sha256:2ca0e9841bcb371989dee08a9734464fbb96f64741e3e222b7c932aadec73ac4",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",
@@ -3854,7 +3854,7 @@
             }
           },
           "sourcePublishedAt": null,
-          "retrievedAt": "2027-01-02T01:01:09.191Z",
+          "retrievedAt": "2027-01-02T02:19:00.687Z",
           "contentSha256": "sha256:4970867c5ea3545c9a8336d9a6ca39485eca4d7d0a16f20703ae8f707a576541",
           "retentionMode": "normalized-facts-and-hash",
           "freshnessState": "current",

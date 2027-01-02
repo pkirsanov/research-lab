@@ -1,11 +1,11 @@
 {
   "contractVersion": "research-agenda-current/v1",
-  "updatedAt": "2027-01-01T21:31:25.369Z",
+  "updatedAt": "2027-01-02T12:01:13.593Z",
   "generationRef": {
-    "path": "research/agenda/generations/generation-a277a4b45a010b3ec0e91bb0cc19813f5351cc7e159339886af8cf563434d129.json",
-    "sha256": "sha256:0b4c4a4d5d1f37cd98d725322663f8522d43ff42d9188e4a58d1f37db9409947",
+    "path": "research/agenda/generations/generation-3e4889b013549aa74cdc43a750a9be9c7b8d1eca4df6eebdda138ec1675f37f3.json",
+    "sha256": "sha256:57c6928fd9b9da8e2f054d0c1c021930803f3b7918dd6b08840b7ef30e13e4fa",
     "contractVersion": "research-generation/v1",
-    "generationId": "generation-a277a4b45a010b3ec0e91bb0cc19813f5351cc7e159339886af8cf563434d129",
+    "generationId": "generation-3e4889b013549aa74cdc43a750a9be9c7b8d1eca4df6eebdda138ec1675f37f3",
     "topicId": null,
     "historicalOnly": false
   },
@@ -14,10 +14,10 @@
       "topicId": "geopolitical-supply-shock",
       "state": "unavailable",
       "reviewRef": {
-        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-a277a4b45a010b3ec0e91bb0cc19813f5351cc7e159339886af8cf563434d129.json",
-        "sha256": "sha256:4842fea7876bb2c0d1a2237e4985fe3bdcd5a0b325356a3cdd965a5f4d2e9acc",
+        "path": "research/agenda/reviews/geopolitical-supply-shock/generation-3e4889b013549aa74cdc43a750a9be9c7b8d1eca4df6eebdda138ec1675f37f3.json",
+        "sha256": "sha256:7f5e2035bafbfb3a6a352c0e5c8b7e83043f6887b37cd3cbd2ab2ebb7d64c924",
         "contractVersion": "research-review/v1",
-        "generationId": "generation-a277a4b45a010b3ec0e91bb0cc19813f5351cc7e159339886af8cf563434d129",
+        "generationId": "generation-3e4889b013549aa74cdc43a750a9be9c7b8d1eca4df6eebdda138ec1675f37f3",
         "topicId": "geopolitical-supply-shock",
         "historicalOnly": false
       },
